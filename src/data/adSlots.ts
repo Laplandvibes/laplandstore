@@ -53,8 +53,10 @@ import { DEFAULT_PREMIUM_SPOTS } from '../shared/PremiumSpotGrid';
  * kaksi (fi = / ja en = /en/home/), ja `url` kantoi `dest`-parametrin
  * englanninkieliseen. 19.11.2026: keloa.fi on Shopifyssa yhdellä kieliversiolla
  * juuressa, /en/home/ on 404 ⇒ `url` ja `urlFi` vievät molemmat Workerin
- * oletuspohjaan (keloa.fi/). Kun Keloa julkaisee kieliversion, lisää dest takaisin
- * vasta mitattuna (HTTP 200).
+ * oletuspohjaan (keloa.fi/). 1.12.2026: Keloa julkaisi suomenkielisen version
+ * (oma hreflang: en = keloa.fi/, fi = keloa.fi/fi; mitattu 200, /fi:ssä
+ * "Lisää ostoskoriin", juuressa "Add to cart") ⇒ `urlFi` kantaa taas dest-
+ * parametrin keloa.fi/fi-sivulle, muut kielet juureen (englanti).
  */
 const KELOA: Partner = {
   name: 'Keloa',
@@ -62,7 +64,7 @@ const KELOA: Partner = {
   taglineEn: 'Handmade eyewear from birch bark and reindeer antler',
   taglineSv: 'Handgjorda glasögon av näver och renhorn',
   url: 'https://go.laplandvibes.com/go/keloa?sid=laplandstore_home_main_partner',
-  urlFi: 'https://go.laplandvibes.com/go/keloa?sid=laplandstore_home_main_partner',
+  urlFi: 'https://go.laplandvibes.com/go/keloa?sid=laplandstore_home_main_partner&dest=https%3A%2F%2Fkeloa.fi%2Ffi',
   photoSrc: '/images/partners/keloa-atelier.webp',
   imageSrc: '/images/partners/keloa-atelier.webp',
   logoSrc: '/images/partners/keloa.png',
