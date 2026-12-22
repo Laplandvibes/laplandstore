@@ -371,22 +371,16 @@ export default function KalevalaRail({
           }`}
         >
         <ul
-          className="flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin]"
-          style={{
-            maskImage:
-              'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
-            WebkitMaskImage:
-              'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
-          }}
+          className="grid grid-cols-2 lg:grid-cols-4 gap-4 py-3"
         >
-          {picks.products.map((p) => {
+          {picks.products.slice(0, 4).map((p) => {
             // shop → English → Finnish. `urls` only ever holds store views that
             // genuinely exist (the sync drops the partner's mislabelled ones).
             const dest = p.urls[shop] ?? p.urls.en ?? p.urls.fi
             const placement = `${sid}_${p.sku}`
             const href = linkFor(dest, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-[11rem]">
+              <li key={p.sku} className="w-full">
                 <a
                   href={href}
                   target="_blank"
