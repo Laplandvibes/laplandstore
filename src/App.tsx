@@ -1,8 +1,8 @@
 import { useEffect, lazy, Suspense, type ReactNode } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import Footer from './shared/Footer';
-import CookieBanner from './shared/CookieBanner';
-import { initConsent } from './lib/consent';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import Nav from './components/Nav';
 import NewsletterPopup from './components/NewsletterPopup';
 const Home = lazy(() => import('./pages/Home'))
@@ -167,11 +167,6 @@ function MainOrDiv({ children }: { children?: ReactNode }) {
 }
 
 function LocaleSync({ lang }: { lang: 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv' }) {
-  // 🔴 Kumppaniskriptit ladataan vasta suostumuksen jälkeen. Ks. lib/consent.ts:
-  // GYG:n tagi oli aiemmin index.htmlissä ehdoitta ja seurasi myös hylkäyksen
-  // jälkeen.
-  useEffect(() => initConsent(), []);
-
   useEffect(() => {
     const map: Record<typeof lang, string> = { en: 'en-US', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', 'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN', ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE' };
     document.documentElement.lang = map[lang];
@@ -280,7 +275,7 @@ export default function App() {
         </Suspense>
       </MainOrDiv>
       <Footer pillarLinks={pillars} editorialNote={note} dict={footerDict(lang)} />
-      <CookieBanner consentKey="laplandstore_cookie_consent" lang={lang} />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
       <AppPromoNudge />
     </div>
