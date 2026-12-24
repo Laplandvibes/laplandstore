@@ -21,9 +21,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'What products are genuinely made in Lapland?',
       aPlain:
-        'Genuinely Lappish products are crafted in Finnish Lapland from local materials and traditions: reindeer leather and antler items, hand-forged puukko knives, carved juniper and curly-birch woodware, woollen knits, Sámi-inspired silver jewellery and Arctic food products such as cloudberry preserve, lingonberry preserve, birch syrup and herbal teas. Each boutique listed here is independently verified, with sources on file.',
+        'Genuinely Lappish products are crafted in Finnish Lapland from local materials and traditions: reindeer leather and antler items, puukko knives, carved juniper and curly-birch woodware, woollen knits, Sámi-inspired silver jewellery and Arctic food products such as cloudberry preserve, lingonberry preserve, birch syrup and herbal teas. Of the shops on this page, at least Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik and Kuukkeli Shop make products of their own. In the others, ask who made the item and where.',
       aHtml:
-        'Genuinely Lappish products are crafted in Finnish Lapland from local materials and traditions: reindeer leather and antler items, hand-forged puukko knives, carved juniper and curly-birch woodware, woollen knits, Sámi-inspired silver jewellery and Arctic food products such as cloudberry preserve, lingonberry preserve, birch syrup and herbal teas. Each boutique listed here is independently verified, with sources on file.',
+        'Genuinely Lappish products are crafted in Finnish Lapland from local materials and traditions: reindeer leather and antler items, puukko knives, carved juniper and curly-birch woodware, woollen knits, Sámi-inspired silver jewellery and Arctic food products such as cloudberry preserve, lingonberry preserve, birch syrup and herbal teas. Of the shops on this page, at least Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik and Kuukkeli Shop make products of their own. In the others, ask who made the item and where.',
     },
     {
       q: 'Do you ship Lapland products internationally?',
@@ -42,23 +42,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'How do I know a product is authentically Sámi (the Sámi Duodji mark)?',
       aPlain:
-        'Look for the Sámi Duodji trademark. It is a registered label of authenticity, administered by the Sámi Duodji organisation, that certifies an item was made by a Sámi craftsperson according to traditional methods. The mark helps distinguish genuine Sámi handicraft from mass-produced imitations sold as souvenirs.',
+        'Look for the Sámi Duodji trademark. It is a label of authenticity managed by the Saami Council, and it tells you that an item was made by a Sámi craftsperson using traditional methods. The mark helps distinguish genuine Sámi handicraft from mass-produced imitations sold as souvenirs.',
       aHtml:
-        'Look for the Sámi Duodji trademark. It is a registered label of authenticity, administered by the Sámi Duodji organisation, that certifies an item was made by a Sámi craftsperson according to traditional methods. The mark helps distinguish genuine Sámi handicraft from mass-produced imitations sold as souvenirs.',
+        'Look for the Sámi Duodji trademark. It is a label of authenticity managed by the Saami Council, and it tells you that an item was made by a Sámi craftsperson using traditional methods. The mark helps distinguish genuine Sámi handicraft from mass-produced imitations sold as souvenirs.',
     },
     {
       q: 'What are popular Lapland food products to buy?',
       aPlain:
-        'Popular edible souvenirs include cloudberry and lingonberry preserves, birch syrup, dried and smoked reindeer meat, Arctic herbal teas, rye and other local breads, and chocolates flavoured with northern berries. They travel well and keep, which makes them practical gifts to bring home.',
+        'Popular edible souvenirs include cloudberry and lingonberry preserves, birch syrup, Arctic herbal teas, rye and other local breads, and chocolates flavoured with northern berries. They travel well and keep, which makes them practical gifts to bring home.',
       aHtml:
-        'Popular edible souvenirs include cloudberry and lingonberry preserves, birch syrup, dried and smoked reindeer meat, Arctic herbal teas, rye and other local breads, and chocolates flavoured with northern berries. They travel well and keep, which makes them practical gifts to bring home.',
+        'Popular edible souvenirs include cloudberry and lingonberry preserves, birch syrup, Arctic herbal teas, rye and other local breads, and chocolates flavoured with northern berries. They travel well and keep, which makes them practical gifts to bring home.',
     },
     {
       q: 'Why buy from local Lapland makers?',
       aPlain:
-        'Buying from local makers keeps the money with the craftsperson and the region, and you get an item with a known origin. Every boutique on this page is a Lapland-based business, listed with its sources on file.',
+        'Buying from local makers keeps the money with the craftsperson and the region, and you get an item with a known origin. Every shop on this page has a store in Lapland.',
       aHtml:
-        'Buying from local makers keeps the money with the craftsperson and the region, and you get an item with a known origin. Every boutique on this page is a Lapland-based business, listed with its sources on file.',
+        'Buying from local makers keeps the money with the craftsperson and the region, and you get an item with a known origin. Every shop on this page has a store in Lapland.',
     },
   ],
 
@@ -66,9 +66,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Mitkä tuotteet ovat aidosti Lapissa tehtyjä?',
       aPlain:
-        'Aidosti lappilaiset tuotteet valmistetaan Suomen Lapissa paikallisista materiaaleista ja perinteistä: poronnahka- ja sarviesineet, käsin taotut puukot, kataja- ja visakoivuesineet, villaneuleet, saamelaisvaikutteiset hopeakorut sekä arktiset elintarvikkeet kuten lakkahillo, puolukkahillo, koivusiirappi ja yrttiteet. Jokainen tässä esitelty putiikki on käsin valittu, lähteet näkyvillä.',
+        'Aidosti lappilaiset tuotteet valmistetaan Suomen Lapissa paikallisista materiaaleista ja perinteistä: poronnahka- ja sarviesineet, puukot, kataja- ja visakoivuesineet, villaneuleet, saamelaisvaikutteiset hopeakorut sekä arktiset elintarvikkeet kuten lakkahillo, puolukkahillo, koivusiirappi ja yrttiteet. Tämän sivun putiikeista omia tuotteita tekevät ainakin Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik ja Kuukkeli Shop. Muissa kannattaa kysyä, kuka tuotteen on tehnyt ja missä.',
       aHtml:
-        'Aidosti lappilaiset tuotteet valmistetaan Suomen Lapissa paikallisista materiaaleista ja perinteistä: poronnahka- ja sarviesineet, käsin taotut puukot, kataja- ja visakoivuesineet, villaneuleet, saamelaisvaikutteiset hopeakorut sekä arktiset elintarvikkeet kuten lakkahillo, puolukkahillo, koivusiirappi ja yrttiteet. Jokainen tässä esitelty putiikki on käsin valittu, lähteet näkyvillä.',
+        'Aidosti lappilaiset tuotteet valmistetaan Suomen Lapissa paikallisista materiaaleista ja perinteistä: poronnahka- ja sarviesineet, puukot, kataja- ja visakoivuesineet, villaneuleet, saamelaisvaikutteiset hopeakorut sekä arktiset elintarvikkeet kuten lakkahillo, puolukkahillo, koivusiirappi ja yrttiteet. Tämän sivun putiikeista omia tuotteita tekevät ainakin Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik ja Kuukkeli Shop. Muissa kannattaa kysyä, kuka tuotteen on tehnyt ja missä.',
     },
     {
       q: 'Toimitetaanko Lapin tuotteita ulkomaille?',
@@ -87,23 +87,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Mistä tiedän, että tuote on aidosti saamelainen (Sámi Duodji -merkki)?',
       aPlain:
-        'Etsi Sámi Duodji -tavaramerkki. Se on Sámi Duodji -järjestön hallinnoima rekisteröity aitousmerkki, joka todistaa, että esineen on tehnyt saamelainen käsityöläinen perinteisin menetelmin. Merkki auttaa erottamaan aidon saamelaiskäsityön matkamuistoiksi myytävistä massatuotetuista jäljitelmistä.',
+        'Etsi Sámi Duodji -tavaramerkki. Se on Saamelaisneuvoston hallinnoima aitousmerkki, joka kertoo, että esineen on tehnyt saamelainen käsityöläinen perinteisin menetelmin. Merkki auttaa erottamaan aidon saamelaiskäsityön matkamuistoiksi myytävistä massatuotetuista jäljitelmistä.',
       aHtml:
-        'Etsi Sámi Duodji -tavaramerkki. Se on Sámi Duodji -järjestön hallinnoima rekisteröity aitousmerkki, joka todistaa, että esineen on tehnyt saamelainen käsityöläinen perinteisin menetelmin. Merkki auttaa erottamaan aidon saamelaiskäsityön matkamuistoiksi myytävistä massatuotetuista jäljitelmistä.',
+        'Etsi Sámi Duodji -tavaramerkki. Se on Saamelaisneuvoston hallinnoima aitousmerkki, joka kertoo, että esineen on tehnyt saamelainen käsityöläinen perinteisin menetelmin. Merkki auttaa erottamaan aidon saamelaiskäsityön matkamuistoiksi myytävistä massatuotetuista jäljitelmistä.',
     },
     {
       q: 'Mitä Lapin elintarvikkeita kannattaa ostaa mukaan?',
       aPlain:
-        'Suosittuja syötäviä matkamuistoja ovat lakka- ja puolukkahillot, koivusiirappi, kuivattu ja savustettu poronliha, arktiset yrttiteet, ruisleipä ja muut paikalliset leivät sekä pohjoisen marjoilla maustetut suklaat. Ne säilyvät ja kestävät matkan, joten ne ovat käteviä tuliaisia.',
+        'Suosittuja syötäviä matkamuistoja ovat lakka- ja puolukkahillot, koivusiirappi, arktiset yrttiteet, ruisleipä ja muut paikalliset leivät sekä pohjoisen marjoilla maustetut suklaat. Ne säilyvät ja kestävät matkan, joten ne ovat käteviä tuliaisia.',
       aHtml:
-        'Suosittuja syötäviä matkamuistoja ovat lakka- ja puolukkahillot, koivusiirappi, kuivattu ja savustettu poronliha, arktiset yrttiteet, ruisleipä ja muut paikalliset leivät sekä pohjoisen marjoilla maustetut suklaat. Ne säilyvät ja kestävät matkan, joten ne ovat käteviä tuliaisia.',
+        'Suosittuja syötäviä matkamuistoja ovat lakka- ja puolukkahillot, koivusiirappi, arktiset yrttiteet, ruisleipä ja muut paikalliset leivät sekä pohjoisen marjoilla maustetut suklaat. Ne säilyvät ja kestävät matkan, joten ne ovat käteviä tuliaisia.',
     },
     {
       q: 'Miksi ostaa paikallisilta lappilaisilta tekijöiltä?',
       aPlain:
-        'Paikalliselta tekijältä ostaminen pitää rahan käsityöläisellä ja alueella, ja saat esineen, jonka alkuperä tunnetaan. Jokainen tämän sivun putiikki on lappilainen yritys, ja lähteet ovat näkyvillä.',
+        'Paikalliselta tekijältä ostaminen pitää rahan käsityöläisellä ja alueella, ja saat esineen, jonka alkuperä tunnetaan. Jokaisella tämän sivun putiikilla on myymälä Lapissa.',
       aHtml:
-        'Paikalliselta tekijältä ostaminen pitää rahan käsityöläisellä ja alueella, ja saat esineen, jonka alkuperä tunnetaan. Jokainen tämän sivun putiikki on lappilainen yritys, ja lähteet ovat näkyvillä.',
+        'Paikalliselta tekijältä ostaminen pitää rahan käsityöläisellä ja alueella, ja saat esineen, jonka alkuperä tunnetaan. Jokaisella tämän sivun putiikilla on myymälä Lapissa.',
     },
   ],
 
@@ -111,9 +111,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Welche Produkte werden tatsächlich in Lappland hergestellt?',
       aPlain:
-        'Echte lappländische Produkte werden in Finnisch-Lappland aus regionalen Materialien und nach überlieferten Traditionen gefertigt: Artikel aus Rentierleder und Geweih, handgeschmiedete Puukko-Messer, Holzwaren aus Wacholder und Maserbirke, Strickwaren aus Wolle, von der samischen Kultur inspirierter Silberschmuck sowie arktische Lebensmittel wie Moltebeerenkonfitüre, Preiselbeermarmelade, Birkensirup und Kräutertees. Jede hier aufgeführte Boutique wird redaktionell geprüft, die Quellen sind dokumentiert.',
+        'Echte lappländische Produkte werden in Finnisch-Lappland aus regionalen Materialien und nach überlieferten Traditionen gefertigt: Artikel aus Rentierleder und Geweih, Puukko-Messer, Holzwaren aus Wacholder und Maserbirke, Strickwaren aus Wolle, von der samischen Kultur inspirierter Silberschmuck sowie arktische Lebensmittel wie Moltebeerenkonfitüre, Preiselbeermarmelade, Birkensirup und Kräutertees. Von den Läden auf dieser Seite stellen zumindest Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik und Kuukkeli Shop eigene Produkte her. Fragen Sie in den anderen am besten nach, wer das Stück gefertigt hat und wo.',
       aHtml:
-        'Echte lappländische Produkte werden in Finnisch-Lappland aus regionalen Materialien und nach überlieferten Traditionen gefertigt: Artikel aus Rentierleder und Geweih, handgeschmiedete Puukko-Messer, Holzwaren aus Wacholder und Maserbirke, Strickwaren aus Wolle, von der samischen Kultur inspirierter Silberschmuck sowie arktische Lebensmittel wie Moltebeerenkonfitüre, Preiselbeermarmelade, Birkensirup und Kräutertees. Jede hier aufgeführte Boutique wird redaktionell geprüft, die Quellen sind dokumentiert.',
+        'Echte lappländische Produkte werden in Finnisch-Lappland aus regionalen Materialien und nach überlieferten Traditionen gefertigt: Artikel aus Rentierleder und Geweih, Puukko-Messer, Holzwaren aus Wacholder und Maserbirke, Strickwaren aus Wolle, von der samischen Kultur inspirierter Silberschmuck sowie arktische Lebensmittel wie Moltebeerenkonfitüre, Preiselbeermarmelade, Birkensirup und Kräutertees. Von den Läden auf dieser Seite stellen zumindest Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik und Kuukkeli Shop eigene Produkte her. Fragen Sie in den anderen am besten nach, wer das Stück gefertigt hat und wo.',
     },
     {
       q: 'Versenden Sie Lappland-Produkte ins Ausland?',
@@ -132,23 +132,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Woran erkenne ich ein authentisch samisches Produkt (das Sámi-Duodji-Zeichen)?',
       aPlain:
-        'Achten Sie auf das Sámi-Duodji-Markenzeichen. Es ist ein eingetragenes Echtheitszeichen, das von der Organisation Sámi Duodji verwaltet wird und bestätigt, dass ein Stück von einer samischen Handwerkerin oder einem samischen Handwerker nach traditionellen Methoden gefertigt wurde. Das Zeichen hilft, echtes samisches Handwerk von massenhaft produzierten Nachahmungen zu unterscheiden.',
+        'Achten Sie auf das Sámi-Duodji-Markenzeichen. Es ist ein Echtheitszeichen, das der Saamirat (Saami Council) verwaltet. Es zeigt, dass ein Stück von einer samischen Handwerkerin oder einem samischen Handwerker nach traditionellen Methoden gefertigt wurde. Das Zeichen hilft, echtes samisches Handwerk von massenhaft produzierten Nachahmungen zu unterscheiden.',
       aHtml:
-        'Achten Sie auf das Sámi-Duodji-Markenzeichen. Es ist ein eingetragenes Echtheitszeichen, das von der Organisation Sámi Duodji verwaltet wird und bestätigt, dass ein Stück von einer samischen Handwerkerin oder einem samischen Handwerker nach traditionellen Methoden gefertigt wurde. Das Zeichen hilft, echtes samisches Handwerk von massenhaft produzierten Nachahmungen zu unterscheiden.',
+        'Achten Sie auf das Sámi-Duodji-Markenzeichen. Es ist ein Echtheitszeichen, das der Saamirat (Saami Council) verwaltet. Es zeigt, dass ein Stück von einer samischen Handwerkerin oder einem samischen Handwerker nach traditionellen Methoden gefertigt wurde. Das Zeichen hilft, echtes samisches Handwerk von massenhaft produzierten Nachahmungen zu unterscheiden.',
     },
     {
       q: 'Welche Lebensmittel aus Lappland sind beliebte Mitbringsel?',
       aPlain:
-        'Beliebte essbare Souvenirs sind Moltebeeren- und Preiselbeerkonfitüre, Birkensirup, getrocknetes und geräuchertes Rentierfleisch, arktische Kräutertees, Roggen- und andere regionale Brote sowie Schokolade mit nordischen Beeren. Sie sind haltbar und überstehen die Reise gut, was sie zu praktischen Geschenken macht.',
+        'Beliebte essbare Souvenirs sind Moltebeeren- und Preiselbeerkonfitüre, Birkensirup, arktische Kräutertees, Roggen- und andere regionale Brote sowie Schokolade mit nordischen Beeren. Sie sind haltbar und überstehen die Reise gut, was sie zu praktischen Geschenken macht.',
       aHtml:
-        'Beliebte essbare Souvenirs sind Moltebeeren- und Preiselbeerkonfitüre, Birkensirup, getrocknetes und geräuchertes Rentierfleisch, arktische Kräutertees, Roggen- und andere regionale Brote sowie Schokolade mit nordischen Beeren. Sie sind haltbar und überstehen die Reise gut, was sie zu praktischen Geschenken macht.',
+        'Beliebte essbare Souvenirs sind Moltebeeren- und Preiselbeerkonfitüre, Birkensirup, arktische Kräutertees, Roggen- und andere regionale Brote sowie Schokolade mit nordischen Beeren. Sie sind haltbar und überstehen die Reise gut, was sie zu praktischen Geschenken macht.',
     },
     {
       q: 'Warum bei lokalen Herstellern in Lappland kaufen?',
       aPlain:
-        'Der Kauf bei lokalen Herstellern lässt das Geld bei der Handwerkerin oder dem Handwerker und in der Region, und Sie erhalten ein Stück mit bekannter Herkunft. Jede Boutique auf dieser Seite ist ein Betrieb aus Lappland, mit dokumentierten Quellen.',
+        'Der Kauf bei lokalen Herstellern lässt das Geld bei der Handwerkerin oder dem Handwerker und in der Region, und Sie erhalten ein Stück mit bekannter Herkunft. Alle Anbieter auf dieser Seite haben ein Ladengeschäft in Lappland.',
       aHtml:
-        'Der Kauf bei lokalen Herstellern lässt das Geld bei der Handwerkerin oder dem Handwerker und in der Region, und Sie erhalten ein Stück mit bekannter Herkunft. Jede Boutique auf dieser Seite ist ein Betrieb aus Lappland, mit dokumentierten Quellen.',
+        'Der Kauf bei lokalen Herstellern lässt das Geld bei der Handwerkerin oder dem Handwerker und in der Region, und Sie erhalten ein Stück mit bekannter Herkunft. Alle Anbieter auf dieser Seite haben ein Ladengeschäft in Lappland.',
     },
   ],
 
@@ -156,9 +156,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '本当にラップランドで作られている商品はどれですか？',
       aPlain:
-        '本物のラップランド産の商品は、地元の素材と伝統をもとにフィンランド・ラップランドで作られます。トナカイ革や角の製品、手鍛えのプーッコナイフ、ジュニパーや縮み杢の白樺の木工品、ウールのニット、サーミ文化に着想を得たシルバージュエリー、そしてクラウドベリーのジャム、リンゴンベリーのジャム、白樺シロップ、ハーブティーといった北極圏の食品などです。ここで紹介する各ブティックは独立して検証され、出典も記録に残しています。',
+        '本物のラップランド産の商品は、地元の素材と伝統をもとにフィンランド・ラップランドで作られます。トナカイ革や角の製品、プーッコナイフ、ジュニパーや縮み杢の白樺の木工品、ウールのニット、サーミ文化に着想を得たシルバージュエリー、そしてクラウドベリーのジャム、リンゴンベリーのジャム、白樺シロップ、ハーブティーといった北極圏の食品などです。このページの店のうち、少なくともLauri Handicrafts、Rovaniemi Souvenirs Shop、Samekki、Pentik、Kuukkeli Shopは自社で商品を作っています。ほかの店では、誰がどこで作った品かを尋ねてみてください。',
       aHtml:
-        '本物のラップランド産の商品は、地元の素材と伝統をもとにフィンランド・ラップランドで作られます。トナカイ革や角の製品、手鍛えのプーッコナイフ、ジュニパーや縮み杢の白樺の木工品、ウールのニット、サーミ文化に着想を得たシルバージュエリー、そしてクラウドベリーのジャム、リンゴンベリーのジャム、白樺シロップ、ハーブティーといった北極圏の食品などです。ここで紹介する各ブティックは独立して検証され、出典も記録に残しています。',
+        '本物のラップランド産の商品は、地元の素材と伝統をもとにフィンランド・ラップランドで作られます。トナカイ革や角の製品、プーッコナイフ、ジュニパーや縮み杢の白樺の木工品、ウールのニット、サーミ文化に着想を得たシルバージュエリー、そしてクラウドベリーのジャム、リンゴンベリーのジャム、白樺シロップ、ハーブティーといった北極圏の食品などです。このページの店のうち、少なくともLauri Handicrafts、Rovaniemi Souvenirs Shop、Samekki、Pentik、Kuukkeli Shopは自社で商品を作っています。ほかの店では、誰がどこで作った品かを尋ねてみてください。',
     },
     {
       q: 'ラップランドの商品を海外へ発送してもらえますか？',
@@ -177,23 +177,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '商品が本物のサーミ製であることをどう見分けますか（サーミ・ドゥオッジのマーク）？',
       aPlain:
-        'サーミ・ドゥオッジ(Sámi Duodji)の商標を探してください。これはSámi Duodji団体が管理する登録された真正性のマークで、その品がサーミの職人によって伝統的な手法で作られたことを証明します。このマークは、本物のサーミ工芸と、土産物として売られる大量生産の模倣品とを見分ける助けになります。',
+        'サーミ・ドゥオッジ(Sámi Duodji)の商標を探してください。これはサーミ評議会（Saami Council）が管理する認証マークで、その品がサーミの職人によって伝統的な手法で作られたことを示します。このマークは、本物のサーミ工芸と、土産物として売られる大量生産の模倣品とを見分ける助けになります。',
       aHtml:
-        'サーミ・ドゥオッジ(Sámi Duodji)の商標を探してください。これはSámi Duodji団体が管理する登録された真正性のマークで、その品がサーミの職人によって伝統的な手法で作られたことを証明します。このマークは、本物のサーミ工芸と、土産物として売られる大量生産の模倣品とを見分ける助けになります。',
+        'サーミ・ドゥオッジ(Sámi Duodji)の商標を探してください。これはサーミ評議会（Saami Council）が管理する認証マークで、その品がサーミの職人によって伝統的な手法で作られたことを示します。このマークは、本物のサーミ工芸と、土産物として売られる大量生産の模倣品とを見分ける助けになります。',
     },
     {
       q: 'ラップランドで買うのに人気の食品にはどんなものがありますか？',
       aPlain:
-        '人気の食べられるお土産には、クラウドベリーやリンゴンベリーのジャム、白樺シロップ、乾燥・燻製のトナカイ肉、北極圏のハーブティー、ライ麦パンなどの地元のパン、北国のベリーで風味づけしたチョコレートがあります。日持ちがして持ち運びにも向くため、実用的な贈り物になります。',
+        '人気の食べられるお土産には、クラウドベリーやリンゴンベリーのジャム、白樺シロップ、北極圏のハーブティー、ライ麦パンなどの地元のパン、北国のベリーで風味づけしたチョコレートがあります。日持ちがして持ち運びにも向くため、実用的な贈り物になります。',
       aHtml:
-        '人気の食べられるお土産には、クラウドベリーやリンゴンベリーのジャム、白樺シロップ、乾燥・燻製のトナカイ肉、北極圏のハーブティー、ライ麦パンなどの地元のパン、北国のベリーで風味づけしたチョコレートがあります。日持ちがして持ち運びにも向くため、実用的な贈り物になります。',
+        '人気の食べられるお土産には、クラウドベリーやリンゴンベリーのジャム、白樺シロップ、北極圏のハーブティー、ライ麦パンなどの地元のパン、北国のベリーで風味づけしたチョコレートがあります。日持ちがして持ち運びにも向くため、実用的な贈り物になります。',
     },
     {
       q: '地元ラップランドの作り手から買う理由は？',
       aPlain:
-        '地元の作り手から買うと、代金が職人と地域に残り、出所のわかる品が手に入ります。このページの各ブティックはいずれもラップランドの事業者で、出典も記録に残しています。',
+        '地元の作り手から買うと、代金が職人と地域に残り、出所のわかる品が手に入ります。このページの店はいずれもラップランドに実店舗があります。',
       aHtml:
-        '地元の作り手から買うと、代金が職人と地域に残り、出所のわかる品が手に入ります。このページの各ブティックはいずれもラップランドの事業者で、出典も記録に残しています。',
+        '地元の作り手から買うと、代金が職人と地域に残り、出所のわかる品が手に入ります。このページの店はいずれもラップランドに実店舗があります。',
     },
   ],
 
@@ -201,9 +201,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '¿Qué productos están realmente hechos en Laponia?',
       aPlain:
-        'Los productos auténticos de la región se elaboran en la Laponia finlandesa con materiales y tradiciones locales: artículos de cuero de reno y asta, cuchillos puukko forjados a mano, objetos de madera de enebro y abedul rizado, prendas de lana, joyería de plata de inspiración sami y alimentos árticos como mermelada de mora ártica, mermelada de arándano rojo, sirope de abedul e infusiones de hierbas. Cada boutique aquí incluida se verifica de forma independiente, con las fuentes documentadas.',
+        'Los productos auténticos de la región se elaboran en la Laponia finlandesa con materiales y tradiciones locales: artículos de cuero de reno y asta, cuchillos puukko, objetos de madera de enebro y abedul rizado, prendas de lana, joyería de plata de inspiración sami y alimentos árticos como mermelada de mora ártica, mermelada de arándano rojo, sirope de abedul e infusiones de hierbas. De las tiendas de esta página, al menos Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik y Kuukkeli Shop fabrican productos propios. En las demás, pregunte quién ha hecho la pieza y dónde.',
       aHtml:
-        'Los productos auténticos de la región se elaboran en la Laponia finlandesa con materiales y tradiciones locales: artículos de cuero de reno y asta, cuchillos puukko forjados a mano, objetos de madera de enebro y abedul rizado, prendas de lana, joyería de plata de inspiración sami y alimentos árticos como mermelada de mora ártica, mermelada de arándano rojo, sirope de abedul e infusiones de hierbas. Cada boutique aquí incluida se verifica de forma independiente, con las fuentes documentadas.',
+        'Los productos auténticos de la región se elaboran en la Laponia finlandesa con materiales y tradiciones locales: artículos de cuero de reno y asta, cuchillos puukko, objetos de madera de enebro y abedul rizado, prendas de lana, joyería de plata de inspiración sami y alimentos árticos como mermelada de mora ártica, mermelada de arándano rojo, sirope de abedul e infusiones de hierbas. De las tiendas de esta página, al menos Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik y Kuukkeli Shop fabrican productos propios. En las demás, pregunte quién ha hecho la pieza y dónde.',
     },
     {
       q: '¿Envían productos de Laponia al extranjero?',
@@ -222,23 +222,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '¿Cómo sé que un producto es auténticamente sami (el sello Sámi Duodji)?',
       aPlain:
-        'Busque la marca registrada Sámi Duodji. Es un sello de autenticidad, gestionado por la organización Sámi Duodji, que certifica que una pieza fue hecha por un artesano sami según métodos tradicionales. El sello ayuda a distinguir la artesanía sami genuina de las imitaciones de producción masiva vendidas como recuerdos.',
+        'Busque la marca registrada Sámi Duodji. Es un sello de autenticidad que gestiona el Consejo Sami (Saami Council) e indica que una pieza ha sido hecha por un artesano sami con métodos tradicionales. El sello ayuda a distinguir la artesanía sami genuina de las imitaciones de producción masiva vendidas como recuerdos.',
       aHtml:
-        'Busque la marca registrada Sámi Duodji. Es un sello de autenticidad, gestionado por la organización Sámi Duodji, que certifica que una pieza fue hecha por un artesano sami según métodos tradicionales. El sello ayuda a distinguir la artesanía sami genuina de las imitaciones de producción masiva vendidas como recuerdos.',
+        'Busque la marca registrada Sámi Duodji. Es un sello de autenticidad que gestiona el Consejo Sami (Saami Council) e indica que una pieza ha sido hecha por un artesano sami con métodos tradicionales. El sello ayuda a distinguir la artesanía sami genuina de las imitaciones de producción masiva vendidas como recuerdos.',
     },
     {
       q: '¿Qué alimentos de Laponia son populares para comprar?',
       aPlain:
-        'Entre los recuerdos comestibles populares están las mermeladas de mora ártica y arándano rojo, el sirope de abedul, la carne de reno seca y ahumada, las infusiones árticas, el pan de centeno y otros panes locales, y los chocolates con bayas del norte. Se conservan bien y aguantan el viaje, lo que los hace regalos prácticos.',
+        'Entre los recuerdos comestibles populares están las mermeladas de mora ártica y arándano rojo, el sirope de abedul, las infusiones árticas, el pan de centeno y otros panes locales, y los chocolates con bayas del norte. Se conservan bien y aguantan el viaje, lo que los hace regalos prácticos.',
       aHtml:
-        'Entre los recuerdos comestibles populares están las mermeladas de mora ártica y arándano rojo, el sirope de abedul, la carne de reno seca y ahumada, las infusiones árticas, el pan de centeno y otros panes locales, y los chocolates con bayas del norte. Se conservan bien y aguantan el viaje, lo que los hace regalos prácticos.',
+        'Entre los recuerdos comestibles populares están las mermeladas de mora ártica y arándano rojo, el sirope de abedul, las infusiones árticas, el pan de centeno y otros panes locales, y los chocolates con bayas del norte. Se conservan bien y aguantan el viaje, lo que los hace regalos prácticos.',
     },
     {
       q: '¿Por qué comprar a productores locales de Laponia?',
       aPlain:
-        'Comprar a productores locales hace que el dinero quede con el artesano y la región, y usted se lleva una pieza de origen conocido. Cada boutique de esta página es una empresa de Laponia, listada con sus fuentes documentadas.',
+        'Comprar a productores locales hace que el dinero quede con el artesano y la región, y usted se lleva una pieza de origen conocido. Todas las tiendas de esta página tienen un local en Laponia.',
       aHtml:
-        'Comprar a productores locales hace que el dinero quede con el artesano y la región, y usted se lleva una pieza de origen conocido. Cada boutique de esta página es una empresa de Laponia, listada con sus fuentes documentadas.',
+        'Comprar a productores locales hace que el dinero quede con el artesano y la región, y usted se lleva una pieza de origen conocido. Todas las tiendas de esta página tienen un local en Laponia.',
     },
   ],
 
@@ -246,9 +246,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Quais produtos são realmente feitos na Lapônia?',
       aPlain:
-        'Os produtos genuínos da região são feitos na Lapônia finlandesa com materiais e tradições locais: itens de couro de rena e chifre, facas puukko forjadas à mão, objetos de madeira de zimbro e bétula encaracolada, malhas de lã, joias de prata de inspiração sámi e alimentos árticos como geleia de amora ártica, geleia de airela-vermelha, xarope de bétula e chás de ervas. Cada boutique aqui listada é verificada de forma independente, com as fontes documentadas.',
+        'Os produtos genuínos da região são feitos na Lapônia finlandesa com materiais e tradições locais: itens de couro de rena e chifre, facas puukko, objetos de madeira de zimbro e bétula encaracolada, malhas de lã, joias de prata de inspiração sámi e alimentos árticos como geleia de amora ártica, geleia de airela-vermelha, xarope de bétula e chás de ervas. Das lojas desta página, pelo menos Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik e Kuukkeli Shop fabricam produtos próprios. Nas outras, pergunte quem fez a peça e onde.',
       aHtml:
-        'Os produtos genuínos da região são feitos na Lapônia finlandesa com materiais e tradições locais: itens de couro de rena e chifre, facas puukko forjadas à mão, objetos de madeira de zimbro e bétula encaracolada, malhas de lã, joias de prata de inspiração sámi e alimentos árticos como geleia de amora ártica, geleia de airela-vermelha, xarope de bétula e chás de ervas. Cada boutique aqui listada é verificada de forma independente, com as fontes documentadas.',
+        'Os produtos genuínos da região são feitos na Lapônia finlandesa com materiais e tradições locais: itens de couro de rena e chifre, facas puukko, objetos de madeira de zimbro e bétula encaracolada, malhas de lã, joias de prata de inspiração sámi e alimentos árticos como geleia de amora ártica, geleia de airela-vermelha, xarope de bétula e chás de ervas. Das lojas desta página, pelo menos Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik e Kuukkeli Shop fabricam produtos próprios. Nas outras, pergunte quem fez a peça e onde.',
     },
     {
       q: 'Vocês enviam produtos da Lapônia para o exterior?',
@@ -267,23 +267,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Como sei se um produto é autenticamente sami (o selo Sámi Duodji)?',
       aPlain:
-        'Procure a marca registrada Sámi Duodji. É um selo de autenticidade, administrado pela organização Sámi Duodji, que certifica que uma peça foi feita por um artesão sámi segundo métodos tradicionais. O selo ajuda a distinguir o artesanato sámi genuíno das imitações produzidas em massa e vendidas como lembrancinhas.',
+        'Procure a marca registrada Sámi Duodji. É um selo de autenticidade administrado pelo Conselho Sámi (Saami Council), que indica que uma peça foi feita por um artesão sámi com métodos tradicionais. O selo ajuda a distinguir o artesanato sámi genuíno das imitações produzidas em massa e vendidas como lembrancinhas.',
       aHtml:
-        'Procure a marca registrada Sámi Duodji. É um selo de autenticidade, administrado pela organização Sámi Duodji, que certifica que uma peça foi feita por um artesão sámi segundo métodos tradicionais. O selo ajuda a distinguir o artesanato sámi genuíno das imitações produzidas em massa e vendidas como lembrancinhas.',
+        'Procure a marca registrada Sámi Duodji. É um selo de autenticidade administrado pelo Conselho Sámi (Saami Council), que indica que uma peça foi feita por um artesão sámi com métodos tradicionais. O selo ajuda a distinguir o artesanato sámi genuíno das imitações produzidas em massa e vendidas como lembrancinhas.',
     },
     {
       q: 'Quais alimentos da Lapônia são populares para comprar?',
       aPlain:
-        'Entre as lembrancinhas comestíveis populares estão as geleias de amora ártica e airela-vermelha, o xarope de bétula, a carne de rena seca e defumada, os chás de ervas árticos, o pão de centeio e outros pães locais, e os chocolates com frutas vermelhas do norte. Eles se conservam bem e aguentam a viagem, o que os torna presentes práticos.',
+        'Entre as lembrancinhas comestíveis populares estão as geleias de amora ártica e airela-vermelha, o xarope de bétula, os chás de ervas árticos, o pão de centeio e outros pães locais, e os chocolates com frutas vermelhas do norte. Eles se conservam bem e aguentam a viagem, o que os torna presentes práticos.',
       aHtml:
-        'Entre as lembrancinhas comestíveis populares estão as geleias de amora ártica e airela-vermelha, o xarope de bétula, a carne de rena seca e defumada, os chás de ervas árticos, o pão de centeio e outros pães locais, e os chocolates com frutas vermelhas do norte. Eles se conservam bem e aguentam a viagem, o que os torna presentes práticos.',
+        'Entre as lembrancinhas comestíveis populares estão as geleias de amora ártica e airela-vermelha, o xarope de bétula, os chás de ervas árticos, o pão de centeio e outros pães locais, e os chocolates com frutas vermelhas do norte. Eles se conservam bem e aguentam a viagem, o que os torna presentes práticos.',
     },
     {
       q: 'Por que comprar de produtores locais da Lapônia?',
       aPlain:
-        'Comprar de produtores locais mantém o dinheiro com o artesão e a região, e você leva uma peça de origem conhecida. Cada boutique desta página é uma empresa da Lapônia, listada com as fontes documentadas.',
+        'Comprar de produtores locais mantém o dinheiro com o artesão e a região, e você leva uma peça de origem conhecida. Todas as lojas desta página têm loja física na Lapônia.',
       aHtml:
-        'Comprar de produtores locais mantém o dinheiro com o artesão e a região, e você leva uma peça de origem conhecida. Cada boutique desta página é uma empresa da Lapônia, listada com as fontes documentadas.',
+        'Comprar de produtores locais mantém o dinheiro com o artesão e a região, e você leva uma peça de origem conhecida. Todas as lojas desta página têm loja física na Lapônia.',
     },
   ],
 
@@ -291,9 +291,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '哪些商品是真正在拉普兰制作的？',
       aPlain:
-        '真正的拉普兰商品在芬兰拉普兰用本地材料和传统工艺制作：驯鹿皮和鹿角制品、手工锻造的芬兰传统刀(puukko)、杜松木与卷纹桦木的木制品、羊毛针织品、受萨米文化启发的银饰，以及北极食品，如云莓果酱、越橘果酱、桦树糖浆和草本茶。本页收录的每家精品店都经过独立核实，资料来源均有记录。',
+        '真正的拉普兰商品在芬兰拉普兰用本地材料和传统工艺制作：驯鹿皮和鹿角制品、芬兰传统刀(puukko)、杜松木与卷纹桦木的木制品、羊毛针织品、受萨米文化启发的银饰，以及北极食品，如云莓果酱、越橘果酱、桦树糖浆和草本茶。本页的店铺中，至少 Lauri Handicrafts、Rovaniemi Souvenirs Shop、Samekki、Pentik 和 Kuukkeli Shop 有自己制作的产品。在其他店里，不妨问问是谁、在哪里制作的。',
       aHtml:
-        '真正的拉普兰商品在芬兰拉普兰用本地材料和传统工艺制作：驯鹿皮和鹿角制品、手工锻造的芬兰传统刀(puukko)、杜松木与卷纹桦木的木制品、羊毛针织品、受萨米文化启发的银饰，以及北极食品，如云莓果酱、越橘果酱、桦树糖浆和草本茶。本页收录的每家精品店都经过独立核实，资料来源均有记录。',
+        '真正的拉普兰商品在芬兰拉普兰用本地材料和传统工艺制作：驯鹿皮和鹿角制品、芬兰传统刀(puukko)、杜松木与卷纹桦木的木制品、羊毛针织品、受萨米文化启发的银饰，以及北极食品，如云莓果酱、越橘果酱、桦树糖浆和草本茶。本页的店铺中，至少 Lauri Handicrafts、Rovaniemi Souvenirs Shop、Samekki、Pentik 和 Kuukkeli Shop 有自己制作的产品。在其他店里，不妨问问是谁、在哪里制作的。',
     },
     {
       q: '你们会把拉普兰商品寄到国外吗？',
@@ -312,23 +312,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '我如何确认某件商品是正宗的萨米制品（Sámi Duodji 标志）?',
       aPlain:
-        '请寻找 Sámi Duodji 商标。这是由 Sámi Duodji 组织管理的注册真品标志，用以证明某件物品是由萨米工匠按传统方法制作的。该标志有助于把正宗的萨米手工艺与作为纪念品出售的大批量仿制品区分开来。',
+        '请寻找 Sámi Duodji 商标。这是由萨米理事会（Saami Council）管理的真品标志，表明某件物品是由萨米工匠按传统方法制作的。该标志有助于把正宗的萨米手工艺与作为纪念品出售的大批量仿制品区分开来。',
       aHtml:
-        '请寻找 Sámi Duodji 商标。这是由 Sámi Duodji 组织管理的注册真品标志，用以证明某件物品是由萨米工匠按传统方法制作的。该标志有助于把正宗的萨米手工艺与作为纪念品出售的大批量仿制品区分开来。',
+        '请寻找 Sámi Duodji 商标。这是由萨米理事会（Saami Council）管理的真品标志，表明某件物品是由萨米工匠按传统方法制作的。该标志有助于把正宗的萨米手工艺与作为纪念品出售的大批量仿制品区分开来。',
     },
     {
       q: '拉普兰有哪些受欢迎的食品值得购买？',
       aPlain:
-        '受欢迎的可食用纪念品包括云莓和越橘果酱、桦树糖浆、风干和烟熏的驯鹿肉、北极草本茶、黑麦面包及其他本地面包，以及用北方浆果调味的巧克力。它们易于保存、耐得住旅途，因此是实用的伴手礼。',
+        '受欢迎的可食用纪念品包括云莓和越橘果酱、桦树糖浆、北极草本茶、黑麦面包及其他本地面包，以及用北方浆果调味的巧克力。它们易于保存、耐得住旅途，因此是实用的伴手礼。',
       aHtml:
-        '受欢迎的可食用纪念品包括云莓和越橘果酱、桦树糖浆、风干和烟熏的驯鹿肉、北极草本茶、黑麦面包及其他本地面包，以及用北方浆果调味的巧克力。它们易于保存、耐得住旅途，因此是实用的伴手礼。',
+        '受欢迎的可食用纪念品包括云莓和越橘果酱、桦树糖浆、北极草本茶、黑麦面包及其他本地面包，以及用北方浆果调味的巧克力。它们易于保存、耐得住旅途，因此是实用的伴手礼。',
     },
     {
       q: '为什么要向拉普兰本地制作者购买？',
       aPlain:
-        '向本地制作者购买，会让钱留在工匠和当地手中，你买到的是一件来源明确的物品。本页面的每家精品店都是拉普兰本地企业，并附有资料来源。',
+        '向本地制作者购买，会让钱留在工匠和当地手中，你买到的是一件来源明确的物品。本页所有店家在拉普兰都有实体店。',
       aHtml:
-        '向本地制作者购买，会让钱留在工匠和当地手中，你买到的是一件来源明确的物品。本页面的每家精品店都是拉普兰本地企业，并附有资料来源。',
+        '向本地制作者购买，会让钱留在工匠和当地手中，你买到的是一件来源明确的物品。本页所有店家在拉普兰都有实体店。',
     },
   ],
 
@@ -336,9 +336,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '실제로 라플란드에서 만들어지는 제품은 무엇인가요?',
       aPlain:
-        '진정한 라플란드 제품은 핀란드 라플란드에서 현지 재료와 전통으로 만들어집니다. 순록 가죽과 뿔 제품, 손으로 단조한 푸코(puukko) 칼, 향나무와 자작나무 결무늬 목공품, 양모 니트, 사미 문화에서 영감을 받은 은 장신구, 그리고 클라우드베리 잼, 링곤베리 잼, 자작나무 시럽, 허브차 같은 북극 식품 등입니다. 이 페이지에 소개된 모든 부티크는 독립적으로 검증되었으며 출처가 기록되어 있습니다.',
+        '진정한 라플란드 제품은 핀란드 라플란드에서 현지 재료와 전통으로 만들어집니다. 순록 가죽과 뿔 제품, 푸코(puukko) 칼, 향나무와 자작나무 결무늬 목공품, 양모 니트, 사미 문화에서 영감을 받은 은 장신구, 그리고 클라우드베리 잼, 링곤베리 잼, 자작나무 시럽, 허브차 같은 북극 식품 등입니다. 이 페이지의 매장 가운데 적어도 Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik, Kuukkeli Shop은 자체 제품을 만듭니다. 다른 매장에서는 누가 어디에서 만든 제품인지 물어보세요.',
       aHtml:
-        '진정한 라플란드 제품은 핀란드 라플란드에서 현지 재료와 전통으로 만들어집니다. 순록 가죽과 뿔 제품, 손으로 단조한 푸코(puukko) 칼, 향나무와 자작나무 결무늬 목공품, 양모 니트, 사미 문화에서 영감을 받은 은 장신구, 그리고 클라우드베리 잼, 링곤베리 잼, 자작나무 시럽, 허브차 같은 북극 식품 등입니다. 이 페이지에 소개된 모든 부티크는 독립적으로 검증되었으며 출처가 기록되어 있습니다.',
+        '진정한 라플란드 제품은 핀란드 라플란드에서 현지 재료와 전통으로 만들어집니다. 순록 가죽과 뿔 제품, 푸코(puukko) 칼, 향나무와 자작나무 결무늬 목공품, 양모 니트, 사미 문화에서 영감을 받은 은 장신구, 그리고 클라우드베리 잼, 링곤베리 잼, 자작나무 시럽, 허브차 같은 북극 식품 등입니다. 이 페이지의 매장 가운데 적어도 Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik, Kuukkeli Shop은 자체 제품을 만듭니다. 다른 매장에서는 누가 어디에서 만든 제품인지 물어보세요.',
     },
     {
       q: '라플란드 제품을 해외로 배송하나요?',
@@ -357,23 +357,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: '제품이 정품 사미 공예임을 어떻게 알 수 있나요(Sámi Duodji 마크)?',
       aPlain:
-        'Sámi Duodji 상표를 확인하세요. 이는 Sámi Duodji 단체가 관리하는 등록된 진품 표시로, 해당 물건이 사미 장인이 전통 방식으로 만들었음을 증명합니다. 이 마크는 진정한 사미 공예품을 기념품으로 판매되는 대량 생산 모조품과 구별하는 데 도움이 됩니다.',
+        'Sámi Duodji 상표를 확인하세요. 이는 사미 평의회(Saami Council)가 관리하는 진품 표시로, 해당 물건을 사미 장인이 전통 방식으로 만들었음을 나타냅니다. 이 마크는 진정한 사미 공예품을 기념품으로 판매되는 대량 생산 모조품과 구별하는 데 도움이 됩니다.',
       aHtml:
-        'Sámi Duodji 상표를 확인하세요. 이는 Sámi Duodji 단체가 관리하는 등록된 진품 표시로, 해당 물건이 사미 장인이 전통 방식으로 만들었음을 증명합니다. 이 마크는 진정한 사미 공예품을 기념품으로 판매되는 대량 생산 모조품과 구별하는 데 도움이 됩니다.',
+        'Sámi Duodji 상표를 확인하세요. 이는 사미 평의회(Saami Council)가 관리하는 진품 표시로, 해당 물건을 사미 장인이 전통 방식으로 만들었음을 나타냅니다. 이 마크는 진정한 사미 공예품을 기념품으로 판매되는 대량 생산 모조품과 구별하는 데 도움이 됩니다.',
     },
     {
       q: '라플란드에서 사기 좋은 인기 식품은 무엇인가요?',
       aPlain:
-        '인기 있는 먹거리 기념품으로는 클라우드베리와 링곤베리 잼, 자작나무 시럽, 말린 훈제 순록 고기, 북극 허브차, 호밀빵과 그 밖의 현지 빵, 북방 베리로 맛을 낸 초콜릿이 있습니다. 보관이 쉽고 이동에도 잘 견뎌 실용적인 선물이 됩니다.',
+        '인기 있는 먹거리 기념품으로는 클라우드베리와 링곤베리 잼, 자작나무 시럽, 북극 허브차, 호밀빵과 그 밖의 현지 빵, 북방 베리로 맛을 낸 초콜릿이 있습니다. 보관이 쉽고 이동에도 잘 견뎌 실용적인 선물이 됩니다.',
       aHtml:
-        '인기 있는 먹거리 기념품으로는 클라우드베리와 링곤베리 잼, 자작나무 시럽, 말린 훈제 순록 고기, 북극 허브차, 호밀빵과 그 밖의 현지 빵, 북방 베리로 맛을 낸 초콜릿이 있습니다. 보관이 쉽고 이동에도 잘 견뎌 실용적인 선물이 됩니다.',
+        '인기 있는 먹거리 기념품으로는 클라우드베리와 링곤베리 잼, 자작나무 시럽, 북극 허브차, 호밀빵과 그 밖의 현지 빵, 북방 베리로 맛을 낸 초콜릿이 있습니다. 보관이 쉽고 이동에도 잘 견뎌 실용적인 선물이 됩니다.',
     },
     {
       q: '라플란드 현지 제작자에게서 사야 하는 이유는 무엇인가요?',
       aPlain:
-        '현지 제작자에게서 사면 돈이 장인과 지역에 남고, 출처가 분명한 물건을 얻게 됩니다. 이 페이지의 모든 부티크는 라플란드에 기반을 둔 사업체이며 출처가 함께 기록되어 있습니다.',
+        '현지 제작자에게서 사면 돈이 장인과 지역에 남고, 출처가 분명한 물건을 얻게 됩니다. 이 페이지에 실린 곳은 모두 라플란드에 오프라인 매장이 있습니다.',
       aHtml:
-        '현지 제작자에게서 사면 돈이 장인과 지역에 남고, 출처가 분명한 물건을 얻게 됩니다. 이 페이지의 모든 부티크는 라플란드에 기반을 둔 사업체이며 출처가 함께 기록되어 있습니다.',
+        '현지 제작자에게서 사면 돈이 장인과 지역에 남고, 출처가 분명한 물건을 얻게 됩니다. 이 페이지에 실린 곳은 모두 라플란드에 오프라인 매장이 있습니다.',
     },
   ],
 
@@ -381,9 +381,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Quels produits sont réellement fabriqués en Laponie ?',
       aPlain:
-        'Les vrais produits de Laponie sont fabriqués en Laponie finlandaise à partir de matériaux et de traditions locales : articles en cuir de renne et en bois de renne, couteaux puukko forgés à la main, objets en bois de genévrier et de bouleau madré, tricots de laine, bijoux en argent d’inspiration sâme et produits alimentaires arctiques comme la confiture de plaquebières (mûres arctiques), la confiture d’airelles, le sirop de bouleau et les tisanes. Chaque boutique présentée ici est vérifiée de façon indépendante, avec ses sources documentées.',
+        'Les vrais produits de Laponie sont fabriqués en Laponie finlandaise à partir de matériaux et de traditions locales : articles en cuir de renne et en bois de renne, couteaux puukko, objets en bois de genévrier et de bouleau madré, tricots de laine, bijoux en argent d’inspiration sâme et produits alimentaires arctiques comme la confiture de plaquebières (mûres arctiques), la confiture d’airelles, le sirop de bouleau et les tisanes. Parmi les boutiques de cette page, au moins Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik et Kuukkeli Shop fabriquent leurs propres produits. Dans les autres, demandez qui a fabriqué l’objet et où.',
       aHtml:
-        'Les vrais produits de Laponie sont fabriqués en Laponie finlandaise à partir de matériaux et de traditions locales : articles en cuir de renne et en bois de renne, couteaux puukko forgés à la main, objets en bois de genévrier et de bouleau madré, tricots de laine, bijoux en argent d’inspiration sâme et produits alimentaires arctiques comme la confiture de plaquebières (mûres arctiques), la confiture d’airelles, le sirop de bouleau et les tisanes. Chaque boutique présentée ici est vérifiée de façon indépendante, avec ses sources documentées.',
+        'Les vrais produits de Laponie sont fabriqués en Laponie finlandaise à partir de matériaux et de traditions locales : articles en cuir de renne et en bois de renne, couteaux puukko, objets en bois de genévrier et de bouleau madré, tricots de laine, bijoux en argent d’inspiration sâme et produits alimentaires arctiques comme la confiture de plaquebières (mûres arctiques), la confiture d’airelles, le sirop de bouleau et les tisanes. Parmi les boutiques de cette page, au moins Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik et Kuukkeli Shop fabriquent leurs propres produits. Dans les autres, demandez qui a fabriqué l’objet et où.',
     },
     {
       q: 'Expédiez-vous les produits de Laponie à l’étranger ?',
@@ -402,23 +402,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Comment savoir si un produit est authentiquement sâme (le label Sámi Duodji) ?',
       aPlain:
-        'Recherchez la marque Sámi Duodji. C’est un label d’authenticité enregistré, géré par l’organisation Sámi Duodji, qui certifie qu’une pièce a été fabriquée par un artisan sâme selon des méthodes traditionnelles. Ce label aide à distinguer l’artisanat sâme authentique des imitations produites en série et vendues comme souvenirs.',
+        'Recherchez la marque Sámi Duodji. C’est un label d’authenticité géré par le Conseil sâme (Saami Council), qui indique qu’une pièce a été fabriquée par un artisan sâme selon des méthodes traditionnelles. Ce label aide à distinguer l’artisanat sâme authentique des imitations produites en série et vendues comme souvenirs.',
       aHtml:
-        'Recherchez la marque Sámi Duodji. C’est un label d’authenticité enregistré, géré par l’organisation Sámi Duodji, qui certifie qu’une pièce a été fabriquée par un artisan sâme selon des méthodes traditionnelles. Ce label aide à distinguer l’artisanat sâme authentique des imitations produites en série et vendues comme souvenirs.',
+        'Recherchez la marque Sámi Duodji. C’est un label d’authenticité géré par le Conseil sâme (Saami Council), qui indique qu’une pièce a été fabriquée par un artisan sâme selon des méthodes traditionnelles. Ce label aide à distinguer l’artisanat sâme authentique des imitations produites en série et vendues comme souvenirs.',
     },
     {
       q: 'Quels produits alimentaires de Laponie sont prisés à l’achat ?',
       aPlain:
-        'Parmi les souvenirs comestibles prisés figurent les confitures de plaquebières et d’airelles, le sirop de bouleau, la viande de renne séchée et fumée, les tisanes arctiques, le pain de seigle et d’autres pains locaux, ainsi que les chocolats aux baies du Nord. Ils se conservent bien et supportent le voyage, ce qui en fait des cadeaux pratiques.',
+        'Parmi les souvenirs comestibles prisés figurent les confitures de plaquebières et d’airelles, le sirop de bouleau, les tisanes arctiques, le pain de seigle et d’autres pains locaux, ainsi que les chocolats aux baies du Nord. Ils se conservent bien et supportent le voyage, ce qui en fait des cadeaux pratiques.',
       aHtml:
-        'Parmi les souvenirs comestibles prisés figurent les confitures de plaquebières et d’airelles, le sirop de bouleau, la viande de renne séchée et fumée, les tisanes arctiques, le pain de seigle et d’autres pains locaux, ainsi que les chocolats aux baies du Nord. Ils se conservent bien et supportent le voyage, ce qui en fait des cadeaux pratiques.',
+        'Parmi les souvenirs comestibles prisés figurent les confitures de plaquebières et d’airelles, le sirop de bouleau, les tisanes arctiques, le pain de seigle et d’autres pains locaux, ainsi que les chocolats aux baies du Nord. Ils se conservent bien et supportent le voyage, ce qui en fait des cadeaux pratiques.',
     },
     {
       q: 'Pourquoi acheter auprès d’artisans locaux de Laponie ?',
       aPlain:
-        'Acheter auprès d’artisans locaux fait rester l’argent chez l’artisan et dans la région, et vous obtenez une pièce d’origine connue. Chaque boutique de cette page est une entreprise de Laponie, présentée avec ses sources documentées.',
+        'Acheter auprès d’artisans locaux fait rester l’argent chez l’artisan et dans la région, et vous obtenez une pièce d’origine connue. Toutes les boutiques de cette page ont un magasin en Laponie.',
       aHtml:
-        'Acheter auprès d’artisans locaux fait rester l’argent chez l’artisan et dans la région, et vous obtenez une pièce d’origine connue. Chaque boutique de cette page est une entreprise de Laponie, présentée avec ses sources documentées.',
+        'Acheter auprès d’artisans locaux fait rester l’argent chez l’artisan et dans la région, et vous obtenez une pièce d’origine connue. Toutes les boutiques de cette page ont un magasin en Laponie.',
     },
   ],
 
@@ -426,9 +426,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Quali prodotti sono davvero fatti in Lapponia?',
       aPlain:
-        'I prodotti autentici della Lapponia sono realizzati nella Lapponia finlandese con materiali e tradizioni locali: articoli in pelle di renna e corno, coltelli puukko forgiati a mano, oggetti in legno di ginepro e betulla fiammata, maglieria di lana, gioielli d’argento di ispirazione sami e alimenti artici come confettura di camemoro (mora artica), marmellata di mirtillo rosso, sciroppo di betulla e tisane. Ogni boutique qui presentata è verificata in modo indipendente, con le fonti documentate.',
+        'I prodotti autentici della Lapponia sono realizzati nella Lapponia finlandese con materiali e tradizioni locali: articoli in pelle di renna e corno, coltelli puukko, oggetti in legno di ginepro e betulla fiammata, maglieria di lana, gioielli d’argento di ispirazione sami e alimenti artici come confettura di camemoro (mora artica), marmellata di mirtillo rosso, sciroppo di betulla e tisane. Tra i negozi di questa pagina, almeno Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik e Kuukkeli Shop realizzano prodotti propri. Negli altri, chieda chi ha fatto l’oggetto e dove.',
       aHtml:
-        'I prodotti autentici della Lapponia sono realizzati nella Lapponia finlandese con materiali e tradizioni locali: articoli in pelle di renna e corno, coltelli puukko forgiati a mano, oggetti in legno di ginepro e betulla fiammata, maglieria di lana, gioielli d’argento di ispirazione sami e alimenti artici come confettura di camemoro (mora artica), marmellata di mirtillo rosso, sciroppo di betulla e tisane. Ogni boutique qui presentata è verificata in modo indipendente, con le fonti documentate.',
+        'I prodotti autentici della Lapponia sono realizzati nella Lapponia finlandese con materiali e tradizioni locali: articoli in pelle di renna e corno, coltelli puukko, oggetti in legno di ginepro e betulla fiammata, maglieria di lana, gioielli d’argento di ispirazione sami e alimenti artici come confettura di camemoro (mora artica), marmellata di mirtillo rosso, sciroppo di betulla e tisane. Tra i negozi di questa pagina, almeno Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik e Kuukkeli Shop realizzano prodotti propri. Negli altri, chieda chi ha fatto l’oggetto e dove.',
     },
     {
       q: 'Spedisce i prodotti della Lapponia all’estero?',
@@ -447,23 +447,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Come faccio a sapere che un prodotto è autenticamente sami (il marchio Sámi Duodji)?',
       aPlain:
-        'Cerchi il marchio Sámi Duodji. È un’etichetta di autenticità registrata, gestita dall’organizzazione Sámi Duodji, che certifica che un oggetto è stato realizzato da un artigiano sami secondo metodi tradizionali. Il marchio aiuta a distinguere l’autentico artigianato sami dalle imitazioni prodotte in serie e vendute come souvenir.',
+        'Cerchi il marchio Sámi Duodji. È un marchio di autenticità gestito dal Consiglio Sami (Saami Council) e indica che un oggetto è stato realizzato da un artigiano sami secondo metodi tradizionali. Il marchio aiuta a distinguere l’autentico artigianato sami dalle imitazioni prodotte in serie e vendute come souvenir.',
       aHtml:
-        'Cerchi il marchio Sámi Duodji. È un’etichetta di autenticità registrata, gestita dall’organizzazione Sámi Duodji, che certifica che un oggetto è stato realizzato da un artigiano sami secondo metodi tradizionali. Il marchio aiuta a distinguere l’autentico artigianato sami dalle imitazioni prodotte in serie e vendute come souvenir.',
+        'Cerchi il marchio Sámi Duodji. È un marchio di autenticità gestito dal Consiglio Sami (Saami Council) e indica che un oggetto è stato realizzato da un artigiano sami secondo metodi tradizionali. Il marchio aiuta a distinguere l’autentico artigianato sami dalle imitazioni prodotte in serie e vendute come souvenir.',
     },
     {
       q: 'Quali prodotti alimentari della Lapponia sono apprezzati come acquisto?',
       aPlain:
-        'Tra i souvenir gastronomici apprezzati ci sono le confetture di lampone artico e mirtillo rosso, lo sciroppo di betulla, la carne di renna essiccata e affumicata, le tisane artiche, il pane di segale e altri pani locali, e i cioccolatini ai frutti di bosco del Nord. Si conservano bene e resistono al viaggio, il che li rende regali pratici.',
+        'Tra i souvenir gastronomici apprezzati ci sono le confetture di lampone artico e mirtillo rosso, lo sciroppo di betulla, le tisane artiche, il pane di segale e altri pani locali, e i cioccolatini ai frutti di bosco del Nord. Si conservano bene e resistono al viaggio, il che li rende regali pratici.',
       aHtml:
-        'Tra i souvenir gastronomici apprezzati ci sono le confetture di lampone artico e mirtillo rosso, lo sciroppo di betulla, la carne di renna essiccata e affumicata, le tisane artiche, il pane di segale e altri pani locali, e i cioccolatini ai frutti di bosco del Nord. Si conservano bene e resistono al viaggio, il che li rende regali pratici.',
+        'Tra i souvenir gastronomici apprezzati ci sono le confetture di lampone artico e mirtillo rosso, lo sciroppo di betulla, le tisane artiche, il pane di segale e altri pani locali, e i cioccolatini ai frutti di bosco del Nord. Si conservano bene e resistono al viaggio, il che li rende regali pratici.',
     },
     {
       q: 'Perché acquistare da artigiani locali della Lapponia?',
       aPlain:
-        'Acquistare da artigiani locali fa restare il denaro all’artigiano e alla regione, e si ottiene un oggetto di origine nota. Ogni boutique di questa pagina è un’attività della Lapponia, presentata con le fonti documentate.',
+        'Acquistare da artigiani locali fa restare il denaro all’artigiano e alla regione, e si ottiene un oggetto di origine nota. Tutti i negozi di questa pagina hanno un punto vendita in Lapponia.',
       aHtml:
-        'Acquistare da artigiani locali fa restare il denaro all’artigiano e alla regione, e si ottiene un oggetto di origine nota. Ogni boutique di questa pagina è un’attività della Lapponia, presentata con le fonti documentate.',
+        'Acquistare da artigiani locali fa restare il denaro all’artigiano e alla regione, e si ottiene un oggetto di origine nota. Tutti i negozi di questa pagina hanno un punto vendita in Lapponia.',
     },
   ],
 
@@ -471,9 +471,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Welke producten worden echt in Lapland gemaakt?',
       aPlain:
-        'Echt Laplandse producten worden in Fins Lapland gemaakt van lokale materialen en tradities: artikelen van rendierleer en gewei, handgesmede puukko-messen, houtwerk van jeneverbes en gevlamd berkenhout, wollen breiwerk, op de Sami-cultuur geïnspireerde zilveren sieraden en Arctische levensmiddelen zoals kruipbraamjam, vossenbessenjam, berkensiroop en kruidenthee. Elke hier vermelde boutique wordt onafhankelijk geverifieerd, met de bronnen gedocumenteerd.',
+        'Echt Laplandse producten worden in Fins Lapland gemaakt van lokale materialen en tradities: artikelen van rendierleer en gewei, puukko-messen, houtwerk van jeneverbes en gevlamd berkenhout, wollen breiwerk, op de Sami-cultuur geïnspireerde zilveren sieraden en Arctische levensmiddelen zoals kruipbraamjam, vossenbessenjam, berkensiroop en kruidenthee. Van de winkels op deze pagina maken in elk geval Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik en Kuukkeli Shop eigen producten. Vraag in de andere winkels wie het product heeft gemaakt en waar.',
       aHtml:
-        'Echt Laplandse producten worden in Fins Lapland gemaakt van lokale materialen en tradities: artikelen van rendierleer en gewei, handgesmede puukko-messen, houtwerk van jeneverbes en gevlamd berkenhout, wollen breiwerk, op de Sami-cultuur geïnspireerde zilveren sieraden en Arctische levensmiddelen zoals kruipbraamjam, vossenbessenjam, berkensiroop en kruidenthee. Elke hier vermelde boutique wordt onafhankelijk geverifieerd, met de bronnen gedocumenteerd.',
+        'Echt Laplandse producten worden in Fins Lapland gemaakt van lokale materialen en tradities: artikelen van rendierleer en gewei, puukko-messen, houtwerk van jeneverbes en gevlamd berkenhout, wollen breiwerk, op de Sami-cultuur geïnspireerde zilveren sieraden en Arctische levensmiddelen zoals kruipbraamjam, vossenbessenjam, berkensiroop en kruidenthee. Van de winkels op deze pagina maken in elk geval Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik en Kuukkeli Shop eigen producten. Vraag in de andere winkels wie het product heeft gemaakt en waar.',
     },
     {
       q: 'Verzendt u Lapland-producten naar het buitenland?',
@@ -492,23 +492,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Hoe weet ik dat een product authentiek Sami is (het Sámi Duodji-merk)?',
       aPlain:
-        'Let op het Sámi Duodji-merk. Dat is een geregistreerd echtheidskeurmerk, beheerd door de organisatie Sámi Duodji, dat bevestigt dat een stuk door een Sami-ambachtsman volgens traditionele methoden is gemaakt. Het keurmerk helpt om echt Sami-ambacht te onderscheiden van massaal geproduceerde imitaties die als souvenir worden verkocht.',
+        'Let op het Sámi Duodji-merk. Dat is een echtheidskeurmerk dat door de Samiraad (Saami Council) wordt beheerd. Het geeft aan dat een product door een Sami-ambachtsman of -ambachtsvrouw volgens traditionele methoden is gemaakt. Het keurmerk helpt om echt Sami-ambacht te onderscheiden van massaal geproduceerde imitaties die als souvenir worden verkocht.',
       aHtml:
-        'Let op het Sámi Duodji-merk. Dat is een geregistreerd echtheidskeurmerk, beheerd door de organisatie Sámi Duodji, dat bevestigt dat een stuk door een Sami-ambachtsman volgens traditionele methoden is gemaakt. Het keurmerk helpt om echt Sami-ambacht te onderscheiden van massaal geproduceerde imitaties die als souvenir worden verkocht.',
+        'Let op het Sámi Duodji-merk. Dat is een echtheidskeurmerk dat door de Samiraad (Saami Council) wordt beheerd. Het geeft aan dat een product door een Sami-ambachtsman of -ambachtsvrouw volgens traditionele methoden is gemaakt. Het keurmerk helpt om echt Sami-ambacht te onderscheiden van massaal geproduceerde imitaties die als souvenir worden verkocht.',
     },
     {
       q: 'Welke Lapland-levensmiddelen zijn populair om te kopen?',
       aPlain:
-        'Populaire eetbare souvenirs zijn kruipbraam- en vossenbessenjam, berkensiroop, gedroogd en gerookt rendiervlees, Arctische kruidenthee, roggebrood en ander lokaal brood, en chocolade met noordelijke bessen. Ze zijn goed houdbaar en bestand tegen de reis, wat ze praktische cadeaus maakt.',
+        'Populaire eetbare souvenirs zijn kruipbraam- en vossenbessenjam, berkensiroop, Arctische kruidenthee, roggebrood en ander lokaal brood, en chocolade met noordelijke bessen. Ze zijn goed houdbaar en bestand tegen de reis, wat ze praktische cadeaus maakt.',
       aHtml:
-        'Populaire eetbare souvenirs zijn kruipbraam- en vossenbessenjam, berkensiroop, gedroogd en gerookt rendiervlees, Arctische kruidenthee, roggebrood en ander lokaal brood, en chocolade met noordelijke bessen. Ze zijn goed houdbaar en bestand tegen de reis, wat ze praktische cadeaus maakt.',
+        'Populaire eetbare souvenirs zijn kruipbraam- en vossenbessenjam, berkensiroop, Arctische kruidenthee, roggebrood en ander lokaal brood, en chocolade met noordelijke bessen. Ze zijn goed houdbaar en bestand tegen de reis, wat ze praktische cadeaus maakt.',
     },
     {
       q: 'Waarom kopen bij lokale Laplandse makers?',
       aPlain:
-        'Kopen bij lokale makers houdt het geld bij de ambachtsman en de regio, en u krijgt een stuk met een bekende herkomst. Elke boutique op deze pagina is een in Lapland gevestigd bedrijf, vermeld met de bronnen gedocumenteerd.',
+        'Kopen bij lokale makers houdt het geld bij de ambachtsman en de regio, en u krijgt een stuk met een bekende herkomst. Alle winkels op deze pagina hebben een vestiging in Lapland.',
       aHtml:
-        'Kopen bij lokale makers houdt het geld bij de ambachtsman en de regio, en u krijgt een stuk met een bekende herkomst. Elke boutique op deze pagina is een in Lapland gevestigd bedrijf, vermeld met de bronnen gedocumenteerd.',
+        'Kopen bij lokale makers houdt het geld bij de ambachtsman en de regio, en u krijgt een stuk met een bekende herkomst. Alle winkels op deze pagina hebben een vestiging in Lapland.',
     },
   ],
 
@@ -516,9 +516,9 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Vilka produkter är verkligt tillverkade i Lappland?',
       aPlain:
-        'Verkligt lappländska produkter tillverkas i finska Lappland av lokala material och traditioner: föremål i renläder och renhorn, handsmidda puukko-knivar, svarvade föremål i en och masurbjörk, stickat i ull, silversmycken inspirerade av samisk kultur och arktiska livsmedel som hjortronsylt, lingonsylt, björksirap och örtteer. Varje butik som listas här är oberoende verifierad, med källorna sparade.',
+        'Verkligt lappländska produkter tillverkas i finska Lappland av lokala material och traditioner: föremål i renläder och renhorn, puukko-knivar, svarvade föremål i en och masurbjörk, stickat i ull, silversmycken inspirerade av samisk kultur och arktiska livsmedel som hjortronsylt, lingonsylt, björksirap och örtteer. Av butikerna på den här sidan tillverkar åtminstone Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik och Kuukkeli Shop egna produkter. I de andra kan du fråga vem som har gjort föremålet och var.',
       aHtml:
-        'Verkligt lappländska produkter tillverkas i finska Lappland av lokala material och traditioner: föremål i renläder och renhorn, handsmidda puukko-knivar, svarvade föremål i en och masurbjörk, stickat i ull, silversmycken inspirerade av samisk kultur och arktiska livsmedel som hjortronsylt, lingonsylt, björksirap och örtteer. Varje butik som listas här är oberoende verifierad, med källorna sparade.',
+        'Verkligt lappländska produkter tillverkas i finska Lappland av lokala material och traditioner: föremål i renläder och renhorn, puukko-knivar, svarvade föremål i en och masurbjörk, stickat i ull, silversmycken inspirerade av samisk kultur och arktiska livsmedel som hjortronsylt, lingonsylt, björksirap och örtteer. Av butikerna på den här sidan tillverkar åtminstone Lauri Handicrafts, Rovaniemi Souvenirs Shop, Samekki, Pentik och Kuukkeli Shop egna produkter. I de andra kan du fråga vem som har gjort föremålet och var.',
     },
     {
       q: 'Skickar ni produkter från Lappland utomlands?',
@@ -537,23 +537,23 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
     {
       q: 'Hur vet jag att en produkt är äkta samisk (märket Sámi Duodji)?',
       aPlain:
-        'Leta efter varumärket Sámi Duodji. Det är en registrerad äkthetsmärkning som administreras av organisationen Sámi Duodji och intygar att ett föremål har tillverkats av en samisk hantverkare enligt traditionella metoder. Märket hjälper dig att skilja äkta samiskt hantverk från massproducerade imitationer som säljs som souvenirer.',
+        'Leta efter varumärket Sámi Duodji. Det är en äkthetsmärkning som förvaltas av Samerådet och visar att ett föremål har tillverkats av en samisk hantverkare enligt traditionella metoder. Märket hjälper dig att skilja äkta samiskt hantverk från massproducerade imitationer som säljs som souvenirer.',
       aHtml:
-        'Leta efter varumärket Sámi Duodji. Det är en registrerad äkthetsmärkning som administreras av organisationen Sámi Duodji och intygar att ett föremål har tillverkats av en samisk hantverkare enligt traditionella metoder. Märket hjälper dig att skilja äkta samiskt hantverk från massproducerade imitationer som säljs som souvenirer.',
+        'Leta efter varumärket Sámi Duodji. Det är en äkthetsmärkning som förvaltas av Samerådet och visar att ett föremål har tillverkats av en samisk hantverkare enligt traditionella metoder. Märket hjälper dig att skilja äkta samiskt hantverk från massproducerade imitationer som säljs som souvenirer.',
     },
     {
       q: 'Vilka livsmedel från Lappland är populära att köpa?',
       aPlain:
-        'Populära ätbara souvenirer är hjortron- och lingonsylt, björksirap, torkat och rökt renkött, arktiska örtteer, råg- och annat lokalt bröd samt choklad smaksatt med nordliga bär. De håller sig bra och tål resan, vilket gör dem till praktiska presenter att ta med hem.',
+        'Populära ätbara souvenirer är hjortron- och lingonsylt, björksirap, arktiska örtteer, råg- och annat lokalt bröd samt choklad smaksatt med nordliga bär. De håller sig bra och tål resan, vilket gör dem till praktiska presenter att ta med hem.',
       aHtml:
-        'Populära ätbara souvenirer är hjortron- och lingonsylt, björksirap, torkat och rökt renkött, arktiska örtteer, råg- och annat lokalt bröd samt choklad smaksatt med nordliga bär. De håller sig bra och tål resan, vilket gör dem till praktiska presenter att ta med hem.',
+        'Populära ätbara souvenirer är hjortron- och lingonsylt, björksirap, arktiska örtteer, råg- och annat lokalt bröd samt choklad smaksatt med nordliga bär. De håller sig bra och tål resan, vilket gör dem till praktiska presenter att ta med hem.',
     },
     {
       q: 'Varför köpa av lokala tillverkare i Lappland?',
       aPlain:
-        'När du köper av lokala tillverkare stannar pengarna hos hantverkaren och i regionen, och du får ett föremål med känt ursprung. Varje butik på den här sidan är ett företag i Lappland, listat med sina källor sparade.',
+        'När du köper av lokala tillverkare stannar pengarna hos hantverkaren och i regionen, och du får ett föremål med känt ursprung. Alla företag på den här sidan har en fysisk butik i Lappland.',
       aHtml:
-        'När du köper av lokala tillverkare stannar pengarna hos hantverkaren och i regionen, och du får ett föremål med känt ursprung. Varje butik på den här sidan är ett företag i Lappland, listat med sina källor sparade.',
+        'När du köper av lokala tillverkare stannar pengarna hos hantverkaren och i regionen, och du får ett föremål med känt ursprung. Alla företag på den här sidan har en fysisk butik i Lappland.',
     },
   ],
 };

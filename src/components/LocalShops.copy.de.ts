@@ -4,11 +4,10 @@ import type { CopyShape } from './LocalShops.copy.en';
 const copy: CopyShape = {
   eyebrow: 'Lokale Betriebe',
   heading: 'Boutiquen in Lappland',
-  sub: (n: number) =>
-    `${n} handverlesene Läden und Boutiquen in Lappland. Das vollständige Verzeichnis mit Beschreibungen finden Sie bei LaplandGifts.`,
+  sub: '%kaikki% handverlesene Läden und Boutiquen in Lappland. Das vollständige Verzeichnis mit Beschreibungen finden Sie bei LaplandGifts.',
   onlineHeading: 'Nach Hause liefern lassen',
   physicalHeading: 'Vor Ort besuchen',
-  physicalSub: 'Diese Läden besuchen Sie vor Ort; sie versenden nicht.',
+  physicalSub: 'Diese Läden besuchen Sie vor Ort. Möchten Sie sich etwas zuschicken lassen, fragen Sie am besten direkt im Laden nach.',
   directoryCta: 'Zum vollständigen Boutiquen-Verzeichnis',
   onlineBadge: 'ONLINE',
   physicalBadge: 'LADEN',

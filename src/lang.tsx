@@ -74,7 +74,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'About LaplandVibes',
         body: 'The definitive guide to Finnish Lapland, from the revontulet to the midnight sun. Curated experiences, insider tips, and the practical basics for your Arctic trip.',
-        badge: 'Independently maintained · sources cited',
+        badge: 'Independently maintained',
       },
       spottedError: { title: 'Spotted an Error?', body: "See something that needs fixing? Tell us. We'll correct it immediately.", cta: 'Report an Error →' },
       partner: { title: 'Partner With Us', body: 'Advertise or collaborate across 21+ Lapland sites.', cta: 'Get in Touch →' },
@@ -94,7 +94,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Über LaplandVibes',
         body: 'Der umfassende Reiseführer zu Finnisch-Lappland, von den Nordlichtern bis zur Mitternachtssonne. Kuratierte Erlebnisse, Insider-Tipps und alles, was Sie für die Planung Ihres arktischen Abenteuers brauchen.',
-        badge: 'Unabhängig gepflegt · Quellen zitiert',
+        badge: 'Unabhängig gepflegt',
       },
       spottedError: { title: 'Fehler entdeckt?', body: 'Sehen Sie etwas, das korrigiert werden muss? Sagen Sie uns Bescheid. Wir korrigieren es sofort.', cta: 'Fehler melden →' },
       partner: { title: 'Mit uns kooperieren', body: 'Werbung oder Zusammenarbeit 27 Lappland-Websites hinweg.', cta: 'Kontakt aufnehmen →' },
@@ -113,8 +113,8 @@ export function footerDict(lang: Lang) {
       travelGuideKicker: 'ラップランド旅行ガイド',
       about: {
         eyebrow: 'LaplandVibesについて',
-        body: 'フィンランド・ラップランドの決定版ガイド、オーロラから白夜まで。厳選された体験とインサイダーの視点、出典を明記した情報で、北極の旅の計画を支えます。',
-        badge: '独立運営 · 出典明記',
+        body: 'フィンランド・ラップランドの決定版ガイド、オーロラから白夜まで。厳選された体験と現地をよく知る人のヒントで、北極圏の旅の計画を支えます。',
+        badge: '独立運営',
       },
       spottedError: { title: '誤りを見つけた場合', body: '修正が必要なものに気づきましたか？ご連絡ください。すぐに修正いたします。', cta: '誤りを報告 →' },
       partner: { title: 'パートナーシップ', body: '21以上のラップランド関連サイトでの広告や提携。', cta: 'お問い合わせ →' },
@@ -134,7 +134,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Sobre LaplandVibes',
         body: 'La guía definitiva de la Laponia finlandesa, desde las auroras boreales hasta el sol de medianoche. Experiencias seleccionadas, consejos de iniciado y todo lo que necesita para planear su aventura ártica.',
-        badge: 'Mantenido de forma independiente · fuentes citadas',
+        badge: 'Mantenido de forma independiente',
       },
       spottedError: { title: '¿Vio un error?', body: '¿Algo que haya que corregir? Avísenos. Lo corregiremos enseguida.', cta: 'Reportar un error →' },
       partner: { title: 'Colabore con nosotros', body: 'Anuncie o colabore en 27 sitios sobre Laponia.', cta: 'Contactar →' },
@@ -154,7 +154,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Sobre o LaplandVibes',
         body: 'O guia definitivo da Lapônia finlandesa, da aurora boreal ao sol da meia-noite. Experiências selecionadas, dicas de quem conhece e o básico para sua viagem ao Ártico.',
-        badge: 'Mantido de forma independente · fontes citadas',
+        badge: 'Mantido de forma independente',
       },
       spottedError: { title: 'Viu um erro?', body: 'Algo que precisa ser corrigido? Conte para a gente. Corrigimos na hora.', cta: 'Reportar um erro →' },
       partner: { title: 'Parceria com a gente', body: 'Anuncie ou colabore em 27 sites sobre a Lapônia.', cta: 'Entrar em contato →' },
@@ -174,7 +174,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: '关于 LaplandVibes',
         body: '芬兰拉普兰的权威指南，从北极光到午夜阳光。精选体验、内行贴士,以及规划北极之旅所需的一切。',
-        badge: '独立运营 · 注明出处',
+        badge: '独立运营',
       },
       spottedError: { title: '发现错误?', body: '看到需要修正的内容?请告诉我们，我们会立即更正。', cta: '报告错误 →' },
       partner: { title: '合作机会', body: '在超过21个拉普兰相关网站上投放广告或开展合作。', cta: '联系我们 →' },
@@ -193,8 +193,8 @@ export function footerDict(lang: Lang) {
       travelGuideKicker: '라플란드 여행 가이드',
       about: {
         eyebrow: 'LaplandVibes 소개',
-        body: '핀란드 라플란드의 결정판 가이드, 오로라부터 백야까지. 엄선된 경험과 현지인 팁, 출처를 밝힌 정보로 북극 여행 계획을 돕습니다.',
-        badge: '독립 운영 · 출처 명시',
+        body: '핀란드 라플란드의 결정판 가이드, 오로라부터 백야까지. 엄선된 경험과 현지인 팁으로 북극권 여행 계획을 돕습니다.',
+        badge: '독립 운영',
       },
       spottedError: { title: '오류를 발견하셨나요?', body: '수정이 필요한 부분을 보셨나요? 알려주세요. 즉시 수정하겠습니다.', cta: '오류 신고 →' },
       partner: { title: '파트너십', body: '21개 이상의 라플란드 관련 사이트에서 광고와 협업.', cta: '문의하기 →' },
@@ -214,7 +214,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'À propos de LaplandVibes',
         body: "Le guide de référence sur la Laponie finlandaise, de l'aurore boréale au soleil de minuit. Expériences sélectionnées, conseils d'initiés et tout ce qu'il faut pour préparer votre aventure arctique.",
-        badge: 'Édité de façon indépendante · sources citées',
+        badge: 'Édité de façon indépendante',
       },
       spottedError: { title: 'Vous avez repéré une erreur ?', body: "Quelque chose à corriger ? Dites-le-nous. Nous rectifions immédiatement.", cta: 'Signaler une erreur →' },
       partner: { title: 'Travailler avec nous', body: 'Publicité ou collaborations sur 27 sites consacrés à la Laponie.', cta: 'Nous contacter →' },
@@ -234,7 +234,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Su LaplandVibes',
         body: "La guida di riferimento sulla Lapponia finlandese, dall'aurora boreale al sole di mezzanotte. Esperienze selezionate, consigli da insider e tutto il necessario per pianificare la Sua avventura artica.",
-        badge: 'Gestita in modo indipendente · fonti citate',
+        badge: 'Gestita in modo indipendente',
       },
       spottedError: { title: 'Ha visto un errore?', body: 'Qualcosa da correggere? Ce lo segnali. Interveniamo subito.', cta: 'Segnala un errore →' },
       partner: { title: 'Collabori con noi', body: 'Pubblicità o collaborazioni su 27 siti dedicati alla Lapponia.', cta: 'Contatti →' },
@@ -254,7 +254,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Over LaplandVibes',
         body: 'De toonaangevende gids voor Fins Lapland, van het noorderlicht tot de middernachtszon. Geselecteerde ervaringen, insidertips en de praktische basis voor uw Arctische reis.',
-        badge: 'Onafhankelijk beheerd · bronnen vermeld',
+        badge: 'Onafhankelijk beheerd',
       },
       spottedError: { title: 'Een fout gezien?', body: 'Iets dat aangepast moet worden? Laat het ons weten. We corrigeren het meteen.', cta: 'Fout melden →' },
       partner: { title: 'Samenwerken met ons', body: 'Adverteer of werk samen op meer dan 21 Lapland-sites.', cta: 'Neem contact op →' },
@@ -274,7 +274,7 @@ export function footerDict(lang: Lang) {
       about: {
         eyebrow: 'Om LaplandVibes',
         body: 'Guiden till finska Lappland, från norrskenet till midnattssolen. Handplockade upplevelser, tips från lokalbor och det praktiska du behöver för din resa i Arktis.',
-        badge: 'Oberoende · med källor angivna',
+        badge: 'Oberoende',
       },
       spottedError: { title: 'Hittade du ett fel?', body: 'Ser du något som behöver rättas? Hör av dig. Vi rättar det direkt.', cta: 'Anmäl ett fel →' },
       partner: { title: 'Samarbeta med oss', body: 'Annonsera eller samarbeta på 27 Lappland-webbplatser.', cta: 'Ta kontakt →' },
@@ -294,7 +294,7 @@ export function footerDict(lang: Lang) {
     about: {
       eyebrow: 'Tietoa LaplandVibesistä',
       body: 'Kattava opas Suomen Lappiin, revontulista keskiyön aurinkoon. Käsin valittuja elämyksiä, sisäpiirin vinkkejä ja käytännön perustiedot Lapin matkan suunnitteluun.',
-      badge: 'Riippumaton · lähteet näkyvillä',
+      badge: 'Itsenäisesti ylläpidetty',
     },
     spottedError: { title: 'Huomasitko virheen?', body: 'Näetkö jotain, mikä pitäisi korjata? Kerro meille. Korjaamme sen heti.', cta: 'Ilmoita virheestä →' },
     partner: { title: 'Yhteistyö kanssamme', body: 'Mainosta tai tee yhteistyötä yli 21 Lappi-sivustolla.', cta: 'Ota yhteyttä →' },

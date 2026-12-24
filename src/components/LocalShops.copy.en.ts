@@ -2,11 +2,10 @@
 const copy = {
   eyebrow: 'Local entrepreneurs',
   heading: 'Lapland boutiques',
-  sub: (n: number) =>
-    `${n} hand-picked Lapland shops and boutiques. The full directory, with descriptions and opening details, lives on LaplandGifts.`,
+  sub: '%kaikki% hand-picked Lapland shops and boutiques. The full directory, with descriptions, lives on LaplandGifts.',
   onlineHeading: 'They ship to you',
   physicalHeading: 'Visit in person',
-  physicalSub: 'These you walk into. They do not ship.',
+  physicalSub: 'These you visit in person. If you want something posted home, ask the shop directly.',
   directoryCta: 'See the full boutique directory',
   onlineBadge: 'ONLINE',
   physicalBadge: 'IN-STORE',

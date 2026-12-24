@@ -83,19 +83,19 @@
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="LaplandStore.fi, kuratoitu hakemisto aidoista Lapin putiikeista: käsityöt, korut ja herkut suoraan lappilaisilta tekijöiltä. Tue paikallisia käsityöläisiä." />
+    <meta name="description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
     <title>LaplandStore.fi: Lapin aitoja tuotteita</title>
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandStore.fi" />
     <meta property="og:title" content="LaplandStore.fi: Lapin aitoja tuotteita" />
-    <meta property="og:description" content="Kuratoitu hakemisto Lapin aidoista putiikeista: käsityöt, korut ja herkut suoraan tekijöiltä. Tue paikallisia käsityöläisiä." />
+    <meta property="og:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
     <meta property="og:url" content="https://laplandstore.fi/" />
     <meta property="og:locale" content="fi_FI" />
     <link rel="canonical" href="https://laplandstore.fi/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="twitter:title" content="LaplandStore.fi: Lapin aitoja tuotteita" />
-    <meta name="twitter:description" content="Kuratoitu hakemisto Lapin aidoista putiikeista: käsityöt, korut ja herkut suoraan tekijöiltä." />
+    <meta name="twitter:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
     <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
          ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->
     <!-- LV-EVASTEET -->
@@ -119,7 +119,7 @@
     <meta name="apple-mobile-web-app-title" content="LaplandStore" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <!-- JSON-LD: Organization + WebSite + Store -->
+    <!-- JSON-LD: Organization + WebSite. Etusivun putiikkilista (ItemList) tulee tiedostosta scripts/putiikit-html.mjs. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -148,22 +148,8 @@
           "@id": "https://laplandstore.fi/#website",
           "url": "https://laplandstore.fi/",
           "name": "LaplandStore.fi",
-          "description": "LaplandStore.fi, Lapin aitoja tuotteita: käsityöt, korut, herkut ja muistoesineet suoraan Lapista kotiisi.",
           "publisher": { "@id": "https://laplandstore.fi/#org" },
-          "inLanguage": ["fi", "en"]
-        },
-        {
-          "@type": "Store",
-          "@id": "https://laplandstore.fi/#store",
-          "name": "LaplandStore",
-          "url": "https://laplandstore.fi/",
-          "image": "https://laplandstore.fi/og-default.jpg",
-          "description": "Lappilaisten käsityöläisten ja putiikkien koottu hakemisto: verifioituja kauppoja eri puolilta Suomen Lappia. Puukot, saamelaishopea, lakkahillot, neuleet, keramiikka ja matkamuistot.",
-          "areaServed": {
-            "@type": "AdministrativeArea",
-            "name": "Lappi, Suomi"
-          },
-          "publisher": { "@id": "https://laplandstore.fi/#org" }
+          "inLanguage": ["en", "fi", "de", "ja", "es", "pt-BR", "zh-CN", "ko", "fr", "it", "nl", "sv"]
         }
       ]
     }

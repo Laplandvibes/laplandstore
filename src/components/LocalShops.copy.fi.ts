@@ -4,11 +4,10 @@ import type { CopyShape } from './LocalShops.copy.en';
 const copy: CopyShape = {
   eyebrow: 'Paikalliset yrittäjät',
   heading: 'Lapin putiikit',
-  sub: (n: number) =>
-    `${n} käsin valittua lappilaista kauppaa ja putiikkia. Koko hakemisto kuvauksineen on LaplandGiftsissä.`,
+  sub: '%kaikki% käsin valittua lappilaista kauppaa ja putiikkia. Koko hakemisto kuvauksineen on LaplandGiftsissä.',
   onlineHeading: 'Toimittavat kotiin',
   physicalHeading: 'Käy paikan päällä',
-  physicalSub: 'Näihin mennään paikan päälle. Ne eivät toimita kotiin.',
+  physicalSub: 'Näihin mennään paikan päälle. Jos haluat ostoksen postissa, kysy suoraan liikkeestä.',
   directoryCta: 'Katso koko putiikkihakemisto',
   onlineBadge: 'VERKKOKAUPPA',
   physicalBadge: 'KIVIJALKA',

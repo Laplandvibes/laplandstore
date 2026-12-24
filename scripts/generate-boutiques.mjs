@@ -10,11 +10,15 @@
  * Kuvaukset jäävät giftsiin, jottei synny duplikaattisisältöä kahdelle
  * domainille. Storen tehtävä on ohjata giftsiin, ei toistaa sitä.
  *
+ * Storen omat poikkeukset (mitä ei listata, mikä tieto on luettu liikkeen omalta sivulta)
+ * ovat tiedostossa putiikkipoikkeukset.mjs.
+ *
  * Aja: node scripts/generate-boutiques.mjs   (osa build-skriptiä)
  */
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { EI_LISTALLA, TARKENNUKSET, LUETTU } from './putiikkipoikkeukset.mjs'
 
 // 🔴 Gifts on naapuriREPO, ei tama repo. Monorepossa se on vieressa ja
 // generointi toimii; PUHTAASSA KLONISSA (GitHub Actions) sita ei ole, ja
@@ -31,12 +35,17 @@ if (!existsSync(GIFTS)) {
   console.log('[boutiques] laplandgifts/ ei ole vieressa (CI / standalone) — kaytetaan committoitua src/data/boutiques.generated.ts:aa.')
   process.exit(0)
 }
-const { BOUTIQUES, TOWN_IDS } = await import('../../laplandgifts/src/data/boutiques.ts')
+const { BOUTIQUES: KAIKKI, TOWN_IDS: KAIKKI_PAIKAT } = await import('../../laplandgifts/src/data/boutiques.ts')
 const { SHOP_COPY } = await import('../../laplandgifts/src/locales/shopCopy.ts')
 const { LANG_PREFIX } = await import('../../laplandgifts/src/i18n/useLang.ts')
 
 const OUT = 'src/data/boutiques.generated.ts'
 const LANGS = Object.keys(LANG_PREFIX)
+for (const slug of Object.keys(TARKENNUKSET)) {
+  if (!KAIKKI.some((b) => b.slug === slug)) throw new Error(`[boutiques] tarkennus tuntemattomalle putiikille: ${slug}`)
+}
+const BOUTIQUES = KAIKKI.filter((b) => !(b.slug in EI_LISTALLA)).map((b) => ({ ...b, ...TARKENNUKSET[b.slug] }))
+const TOWN_IDS = KAIKKI_PAIKAT.filter((t) => BOUTIQUES.some((b) => b.town === t))
 
 const rows = BOUTIQUES.map((b) => {
   const d = b.district ? `, district: ${JSON.stringify(b.district)}` : ''
@@ -55,7 +64,7 @@ const townNames = LANGS.map((l) => {
 const prefixes = LANGS.map((l) => `  ${JSON.stringify(l)}: ${JSON.stringify(LANG_PREFIX[l])},`).join('\n')
 
 const out = `// GENEROITU TIEDOSTO. Älä muokkaa käsin.
-// Lähde: laplandgifts/src/data/boutiques.ts + locales/shopCopy.ts
+// Lähde: laplandgifts/src/data/boutiques.ts + locales/shopCopy.ts + scripts/putiikkipoikkeukset.mjs
 // Generoi uudelleen: node scripts/generate-boutiques.mjs
 import type { Lang } from '../lang'
 
@@ -71,6 +80,9 @@ export interface StoreBoutique {
 export type TownId = ${TOWN_IDS.map((t) => JSON.stringify(t)).join(' | ')}
 
 export const TOWN_IDS: TownId[] = [${TOWN_IDS.map((t) => JSON.stringify(t)).join(', ')}]
+
+/** Päivä, jona putiikkien tiedot luettiin niiden omilta sivuilta. */
+export const LUETTU = ${JSON.stringify(LUETTU)}
 
 export const BOUTIQUES: StoreBoutique[] = [
 ${rows}

@@ -1,13 +1,13 @@
 // Auto-split per-locale copy chunk. EN is the source of truth for the shape.
 const copy = {
-  badge1: (n: number) => `${n} verified boutiques`,
-  badge2: 'Authentic Lapland products',
+  badge1: (n: number) => `${n} Lapland boutiques`,
+  badge2: (n: number) => `${n} towns and villages`,
   badge3: 'Online + brick-and-mortar',
   titleA: 'Bring a piece of',
   titleHi: 'Lapland',
   titleB: ' home',
-  sub1: 'Hand-forged puukko knives. Sámi silver. Cloudberry jam in a jar.',
-  sub2: 'Every piece comes from a real Lapland maker, and we name where each one is from.',
+  sub1: 'Rovaniemi puukko knives, Inari silver and Saariselkä berry jams.',
+  sub2: 'See where the shops are and which of them also sell online.',
   cta1: 'Browse boutiques',
   cta2: 'Lapland delicacies',
 };

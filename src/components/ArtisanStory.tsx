@@ -1,5 +1,5 @@
 import { useLang } from '../lang';
-import { BOUTIQUES } from '../data/boutiques.generated';
+import { luvuilla } from '../lib/luvut';
 import GradientPlaceholder from './GradientPlaceholder';
 
 const COPY = {
@@ -8,8 +8,8 @@ const COPY = {
     titleA: 'Kun ostat Lapista,',
     titleB: 'tuet elämäntapaa.',
     body:
-      'Jokaisella puukolla, korulla ja hillopurkilla on tarina. Tekijä, joka oppi taidon isovanhemmiltaan. Paja napapiirin pohjoispuolella. Yritys, jolle Lappi on koti eikä lavaste. Joka putiikki tällä sivulla on lappilainen, ja lähteet ovat näkyvillä.',
-    facts: 'Hakemistossa on {n} lappilaista putiikkia, ja {m} niistä toimittaa myös verkkokaupasta.',
+      'Inarissa toimii hopeapaja Samekki, jonka Sami Laitin vanhemmat perustivat vuonna 1984. Nyt korut tekee Sami itse. Rovaniemen Pohjolankadulla on tehty puukkoja vuodesta 1924, ja Lauri Handicraftsin pajassa työtä pääsee katsomaan. Äkäslompolon Mailan Putiikkia pitää jo perheen toinen sukupolvi. Nämä tiedot ovat putiikkien omilta sivuilta, luettu %luettu%.',
+    facts: 'Hakemistossa on %kaikki% lappilaista putiikkia, ja %verkossa% niistä toimittaa myös verkkokaupasta.',
     browse: 'Selaa putiikkeja',
   },
   en: {
@@ -17,8 +17,8 @@ const COPY = {
     titleA: 'When you buy from Lapland,',
     titleB: 'you support a way of life.',
     body:
-      'Every knife, piece of jewellery and jar of preserve carries a story. A maker who learned the craft from their grandparents. A workshop north of the Arctic Circle. A business that treats Lapland as home, not as a backdrop. Every boutique on this page is a real Lapland business, and we keep the sources on file.',
-    facts: 'The directory lists {n} Lapland boutiques, and {m} of them also ship from an online store.',
+      'Samekki in Inari is a silver workshop that Sami Laiti’s parents founded in 1984, and today Sami makes the jewellery himself. Knives have been made on Pohjolankatu in Rovaniemi since 1924, and you can watch the work in the Lauri Handicrafts workshop. Mailan Putiikki in Äkäslompolo is already in its second generation. These details come from the shops’ own websites, read on %luettu%.',
+    facts: 'The directory lists %kaikki% Lapland boutiques, and %verkossa% of them also ship from an online store.',
     browse: 'Browse the boutiques',
   },
   de: {
@@ -26,8 +26,8 @@ const COPY = {
     titleA: 'Wer in Lappland einkauft,',
     titleB: 'unterstützt eine Lebensweise.',
     body:
-      'Jedes Messer, jedes Schmuckstück, jedes Glas Konfitüre erzählt eine Geschichte: von einer Handwerkerin, die das Handwerk von den Großeltern gelernt hat, von einer Werkstatt nördlich des Polarkreises, von einem Betrieb, für den Lappland Alltag ist und keine Kulisse. Alle Boutiquen auf dieser Seite werden redaktionell geprüft, die Quellen sind dokumentiert.',
-    facts: 'Das Verzeichnis führt {n} Boutiquen aus Lappland, {m} davon mit eigenem Online-Shop.',
+      'Die Silberwerkstatt Samekki in Inari wurde 1984 von Sami Laitis Eltern gegründet, und heute fertigt Sami den Schmuck selbst. In der Pohjolankatu in Rovaniemi werden seit 1924 Messer hergestellt, und in der Werkstatt von Lauri Handicrafts können Sie bei der Arbeit zusehen. Mailan Putiikki in Äkäslompolo wird bereits in zweiter Generation geführt. Diese Angaben stammen von den Websites der Läden, Stand %luettu%.',
+    facts: 'Das Verzeichnis führt %kaikki% Boutiquen aus Lappland, %verkossa% davon mit eigenem Online-Shop.',
     browse: 'Boutiquen ansehen',
   },
 
@@ -36,8 +36,8 @@ const COPY = {
     titleA: 'ラップランドでお買い物をすることは、',
     titleB: 'ここでの暮らしを支えることです。',
     body:
-      'すべてのナイフ、すべての装飾品、すべての保存食の瓶には物語があります：祖父母から技を受け継いだ職人、北極圏より北の工房、ラップランドを背景ではなく日常の家として扱う事業者の物語です。このページの各ブティックは独立して検証され、出典も記録に残しています。',
-    facts: 'ディレクトリには{n}軒のラップランドのブティックを掲載しており、そのうち{m}軒はオンラインショップも運営しています。',
+      'イナリの銀細工工房Samekkiは、1984年にサミ・ライティさんの両親が始めました。今はサミさん自身がジュエリーを作っています。ロヴァニエミのPohjolankatu通りでは1924年からナイフが作られており、Lauri Handicraftsの工房では作業の様子を見学できます。アカスロンポロのMailan Putiikkiは、すでに二代目が営んでいます。以上は%luettu%に各店の公式サイトで確認した内容です。',
+    facts: 'ディレクトリには%kaikki%軒のラップランドのブティックを掲載しており、そのうち%verkossa%軒はオンラインショップも運営しています。',
     browse: 'ブティックを見る',
   },
   es: {
@@ -45,8 +45,8 @@ const COPY = {
     titleA: 'Cuando usted compra en Laponia,',
     titleB: 'sostiene una forma de vida.',
     body:
-      'Cada cuchillo, cada joya y cada tarro de mermelada llevan una historia: la de un artesano que aprendió el oficio de sus abuelos, la de un taller al norte del Círculo Polar Ártico, la de una empresa para la que Laponia es hogar y no decorado. Cada boutique de esta página se verifica de forma independiente, con las fuentes documentadas.',
-    facts: 'El directorio reúne {n} boutiques de Laponia, y {m} de ellas también envían desde su tienda en línea.',
+      'El taller de plata Samekki, en Inari, lo fundaron los padres de Sami Laiti en 1984, y hoy es Sami quien hace las joyas. En la calle Pohjolankatu de Rovaniemi se fabrican cuchillos desde 1924, y en el taller de Lauri Handicrafts puede ver cómo se trabaja. Mailan Putiikki, en Äkäslompolo, va ya por la segunda generación. Estos datos proceden de las webs de las propias tiendas, consultadas el %luettu%.',
+    facts: 'El directorio reúne %kaikki% boutiques de Laponia, y %verkossa% de ellas también envían desde su tienda en línea.',
     browse: 'Ver las boutiques',
   },
   'pt-BR': {
@@ -54,8 +54,8 @@ const COPY = {
     titleA: 'Quando você compra na Lapônia,',
     titleB: 'você sustenta um modo de vida.',
     body:
-      'Cada faca, cada joia, cada vidro de geleia carrega uma história: a do artesão que aprendeu o ofício com os avós, a da oficina ao norte do Círculo Polar, a do negócio para o qual a Lapônia é casa, não cenário. Cada boutique desta página é verificada de forma independente, com as fontes documentadas.',
-    facts: 'O diretório reúne {n} boutiques da Lapônia, e {m} delas também vendem em loja on-line.',
+      'O ateliê de prataria Samekki, em Inari, foi fundado pelos pais de Sami Laiti em 1984, e hoje é o próprio Sami quem faz as joias. Na rua Pohjolankatu, em Rovaniemi, fabricam-se facas desde 1924, e na oficina da Lauri Handicrafts você pode ver o trabalho sendo feito. A Mailan Putiikki, em Äkäslompolo, já está na segunda geração. Essas informações vêm dos sites das próprias lojas, consultados em %luettu%.',
+    facts: 'O diretório reúne %kaikki% boutiques da Lapônia, e %verkossa% delas também vendem em loja on-line.',
     browse: 'Ver as boutiques',
   },
   'zh-CN': {
@@ -63,8 +63,8 @@ const COPY = {
     titleA: '当您在拉普兰购物时，',
     titleB: '您支持的是一种生活方式。',
     body:
-      '每一把刀、每一件饰品、每一罐果酱都承载着故事：从祖辈传承手艺的工匠、北极圈以北的工作坊，以及把拉普兰当作家园而非背景板的小企业。本页面的每家精品店都经过独立核实，资料来源均有记录。',
-    facts: '目录收录了 {n} 家拉普兰精品店，其中 {m} 家也提供网上商店。',
+      '伊纳里的 Samekki 银饰工坊由 Sami Laiti 的父母于1984年创办，如今首饰由 Sami 亲手制作。罗瓦涅米的 Pohjolankatu 街自1924年起一直有人制作刀具，在 Lauri Handicrafts 的工坊里可以现场观看制作过程。阿卡斯隆波洛的 Mailan Putiikki 已传到第二代。以上信息来自各店官网，查阅日期为%luettu%。',
+    facts: '目录收录了 %kaikki% 家拉普兰精品店，其中 %verkossa% 家也提供网上商店。',
     browse: '浏览精品店',
   },
   ko: {
@@ -72,8 +72,8 @@ const COPY = {
     titleA: '라플란드 제품을 사시면,',
     titleB: '그곳의 삶에 힘이 됩니다.',
     body:
-      '칼 한 자루, 장신구 하나, 잼 한 병마다 이야기가 담겨 있습니다: 조부모로부터 기술을 배운 장인, 북극권 이북의 공방, 라플란드를 배경이 아닌 일상의 터전으로 여기는 사업체. 이 페이지의 모든 부티크는 독립적으로 검증되었으며 출처가 기록되어 있습니다.',
-    facts: '디렉터리에는 라플란드 부티크 {n}곳이 실려 있으며, 그중 {m}곳은 온라인 상점도 운영합니다.',
+      '이나리의 은세공 공방 Samekki는 1984년 사미 라이티(Sami Laiti)의 부모님이 세웠고, 지금은 사미 라이티가 직접 장신구를 만듭니다. 로바니에미의 Pohjolankatu 거리에서는 1924년부터 칼을 만들어 왔으며, Lauri Handicrafts 공방에서는 작업하는 모습을 볼 수 있습니다. 애캐슬롬폴로의 Mailan Putiikki는 이미 2대째 이어지고 있습니다. 이 내용은 %luettu%에 각 매장 웹사이트에서 확인한 것입니다.',
+    facts: '디렉터리에는 라플란드 부티크 %kaikki%곳이 실려 있으며, 그중 %verkossa%곳은 온라인 상점도 운영합니다.',
     browse: '부티크 보기',
   },
   fr: {
@@ -81,8 +81,8 @@ const COPY = {
     titleA: 'Quand vous achetez en Laponie,',
     titleB: 'vous soutenez un mode de vie.',
     body:
-      "Chaque couteau, chaque bijou, chaque pot de confiture porte une histoire : celle d'un artisan qui a appris le métier de ses grands-parents, celle d'un atelier au nord du cercle polaire, celle d'une entreprise pour qui la Laponie est un chez-soi et non un décor. Chaque boutique de cette page est vérifiée de façon indépendante, avec ses sources documentées.",
-    facts: 'L’annuaire recense {n} boutiques de Laponie, dont {m} disposent aussi d’une boutique en ligne.',
+      'L’atelier d’orfèvrerie Samekki, à Inari, a été fondé en 1984 par les parents de Sami Laiti, et c’est aujourd’hui Sami qui fabrique les bijoux. Rue Pohjolankatu, à Rovaniemi, on fabrique des couteaux depuis 1924, et vous pouvez regarder le travail se faire dans l’atelier de Lauri Handicrafts. Mailan Putiikki, à Äkäslompolo, en est déjà à la deuxième génération. Ces informations proviennent des sites des boutiques, consultés le %luettu%.',
+    facts: 'L’annuaire recense %kaikki% boutiques de Laponie, dont %verkossa% disposent aussi d’une boutique en ligne.',
     browse: 'Voir les boutiques',
   },
   it: {
@@ -90,8 +90,8 @@ const COPY = {
     titleA: 'Quando acquista in Lapponia,',
     titleB: 'sostiene un modo di vivere.',
     body:
-      "Ogni coltello, ogni gioiello, ogni vasetto di marmellata porta una storia: quella di un artigiano che ha imparato il mestiere dai nonni, di un laboratorio a nord del Circolo Polare, di un'attività per cui la Lapponia è casa, non scenografia. Ogni boutique di questa pagina è verificata in modo indipendente, con le fonti documentate.",
-    facts: 'L’elenco raccoglie {n} boutique della Lapponia, {m} delle quali hanno anche un negozio online.',
+      'Il laboratorio di argenteria Samekki, a Inari, fu fondato nel 1984 dai genitori di Sami Laiti, e oggi i gioielli li fa Sami in persona. In via Pohjolankatu, a Rovaniemi, si producono coltelli dal 1924, e nel laboratorio di Lauri Handicrafts può vedere come si lavora. Mailan Putiikki, ad Äkäslompolo, è già alla seconda generazione. Queste informazioni provengono dai siti dei negozi, consultati il %luettu%.',
+    facts: 'L’elenco raccoglie %kaikki% boutique della Lapponia, %verkossa% delle quali hanno anche un negozio online.',
     browse: 'Vedi le boutique',
   },
   nl: {
@@ -99,8 +99,8 @@ const COPY = {
     titleA: 'Wanneer u in Lapland koopt,',
     titleB: 'steunt u een manier van leven.',
     body:
-      'Elk mes, elk sieraad, elke pot jam draagt een verhaal: van een maker die het ambacht leerde van zijn grootouders, van een werkplaats ten noorden van de poolcirkel, van een bedrijf dat Lapland als thuis ziet en niet als decor. Elke boutique op deze pagina is onafhankelijk geverifieerd, met de bronnen gedocumenteerd.',
-    facts: 'De gids bevat {n} Laplandse boetieks, waarvan er {m} ook een webshop hebben.',
+      'Zilversmederij Samekki in Inari is in 1984 opgericht door de ouders van Sami Laiti, en nu maakt Sami de sieraden zelf. Aan de Pohjolankatu in Rovaniemi worden sinds 1924 messen gemaakt, en in de werkplaats van Lauri Handicrafts kunt u zien hoe dat gaat. Mailan Putiikki in Äkäslompolo wordt al door de tweede generatie gerund. Deze gegevens komen van de websites van de winkels zelf, geraadpleegd op %luettu%.',
+    facts: 'De gids bevat %kaikki% Laplandse boetieks, waarvan er %verkossa% ook een webshop hebben.',
     browse: 'Bekijk de boetieks',
   },
   sv: {
@@ -108,8 +108,8 @@ const COPY = {
     titleA: 'När du köper från Lappland',
     titleB: 'stödjer du ett sätt att leva.',
     body:
-      'Varje kniv, varje smycke och varje burk sylt bär en berättelse. En hantverkare som lärde sig yrket av sina mor- och farföräldrar. En verkstad norr om polcirkeln. Ett företag som har Lappland som hem, inte som kuliss. Varje butik på den här sidan är ett verkligt Lappland-företag, och vi sparar källorna.',
-    facts: 'Katalogen listar {n} butiker i Lappland, och {m} av dem har även en webbutik.',
+      'Silversmedjan Samekki i Inari grundades 1984 av Sami Laitis föräldrar, och i dag gör Sami smyckena själv. På Pohjolankatu i Rovaniemi har det gjorts knivar sedan 1924, och i Lauri Handicrafts verkstad kan du se hur arbetet går till. Mailan Putiikki i Äkäslompolo drivs redan av andra generationen. Uppgifterna är hämtade från butikernas egna webbplatser den %luettu%.',
+    facts: 'Katalogen listar %kaikki% butiker i Lappland, och %verkossa% av dem har även en webbutik.',
     browse: 'Se butikerna',
   },
 } as const;
@@ -127,16 +127,14 @@ const emWidth = (s: string): number =>
 const ONE_LINE_MAX_EM = 21;
 
 export default function ArtisanStory() {
-  // 🔴 Luvut luetaan datasta. Kovakoodattuna ne ajautuivat erilleen:
-  // sivu lupasi 16 putiikkia kun niitä oli 15.
-  const onlineCount = BOUTIQUES.filter((b) => b.hasOnlineStore).length;
   const { lang } = useLang();
   const t = COPY[lang];
   const cjk = CJK_CHAR.test(t.titleA);
   const emB = emWidth(t.titleB);
   // 1,5 em varaa: kahden rivin katko osuu sanaväliin, ei tasan puoliväliin.
   const h2Em = Math.max(emWidth(t.titleA), emB > ONE_LINE_MAX_EM ? emB / 2 + 1.5 : emB);
-  const facts = t.facts.replace('{n}', String(BOUTIQUES.length)).replace('{m}', String(onlineCount));
+  // Luvut luetaan putiikkilistasta. Kovakoodattuna ne ajautuivat erilleen listasta.
+  const facts = luvuilla(t.facts, lang);
 
   return (
     <section id="tarina" className="relative py-28 overflow-hidden">
@@ -195,7 +193,7 @@ export default function ArtisanStory() {
           </h2>
 
           <p className="text-white/85 text-lg mt-8 leading-relaxed [text-wrap:pretty] text-left">
-            {t.body}
+            {luvuilla(t.body, lang)}
           </p>
           {/* Luvut yhtenä virkkeenä tekstin jatkona, ei kolmena lasilaattana. Vesa 6.9.:
               "tämä osio on lukujen osalta visuaalisesti todella AI slop". Laatat olivat
