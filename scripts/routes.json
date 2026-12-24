@@ -2,14 +2,13 @@
   {
     "path": "/",
     "fallbackTitle": "LaplandStore: Authentic Lapland gifts, crafts & souvenirs",
-    "fallbackDescription": "A curated directory of verified Lapland boutiques: handicrafts, jewellery and delicacies direct from real makers in Finnish Lapland. Support local makers.",
+    "fallbackDescription": "A curated directory of Lapland boutiques from Rovaniemi to Inari, with crafts, jewellery, reindeer antler, ceramics and Lapland delicacies. Some ship to you.",
     "harvestFiles": [
       "src/pages/Home.tsx",
       "src/components/Hero.copy.{lang}.ts",
-      "src/components/LocalShops.copy.{lang}.ts",
-      "src/components/Newsletter.copy.{lang}.ts",
-      "src/components/ReadyBaskets.tsx",
+      "src/components/WhyBuyFromUs.tsx",
       "src/components/ArtisanStory.tsx",
+      "src/components/LocalShops.copy.{lang}.ts",
       "src/components/FAQ.tsx"
     ]
   },

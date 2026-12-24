@@ -13,7 +13,9 @@ import { SuomikauppaLumiKortti } from '../shared/ads/SuomikauppaLumiKortti';
 import { SUOMIKAUPPA_COPY_BY_LANG } from '../data/suomikauppaAd';
 import { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
-import { useLang, type Lang } from '../lang';
+import { BOUTIQUES, TOWN_NAMES } from '../data/boutiques.generated';
+import { putiikkilistaTieto } from '../data/putiikkilista.mjs';
+import { useLang, LANG_PREFIX, type Lang } from '../lang';
 import { AppPromoHero } from '../components/AppPromo';
 import PageCredits from '../components/PageCredits';
 
@@ -87,6 +89,25 @@ export default function Home() {
     script.setAttribute('data-faqpage', 'home');
     script.textContent = JSON.stringify(faqPage);
     document.querySelectorAll('script[data-faqpage="home"]').forEach((el) => el.remove());
+    document.head.appendChild(script);
+    return () => script.remove();
+  }, [lang]);
+
+  // ItemList JSON-LD: the boutiques shown on this page. scripts/putiikit-html.mjs writes the same script into the
+  // static HTML, so the earlier one is removed first and the page never carries two.
+  useEffect(() => {
+    const prefix = LANG_PREFIX[lang];
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.setAttribute('data-itemlist', 'home');
+    script.textContent = JSON.stringify(
+      putiikkilistaTieto({
+        putiikit: BOUTIQUES,
+        paikat: TOWN_NAMES[lang],
+        osoite: `https://laplandstore.fi/${prefix ? `${prefix}/` : ''}`,
+      }),
+    );
+    document.querySelectorAll('script[data-itemlist="home"]').forEach((el) => el.remove());
     document.head.appendChild(script);
     return () => script.remove();
   }, [lang]);

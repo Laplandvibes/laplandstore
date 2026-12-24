@@ -4,11 +4,10 @@ import type { CopyShape } from './LocalShops.copy.en';
 const copy: CopyShape = {
   eyebrow: 'Lokale ondernemers',
   heading: 'Lapland-boutiques',
-  sub: (n: number) =>
-    `${n} met de hand gekozen winkels en boetieks in Lapland. De volledige gids, met beschrijvingen, staat op LaplandGifts.`,
+  sub: '%kaikki% winkels en boetieks in Lapland, een voor een uitgekozen. Het volledige overzicht, met beschrijvingen, staat op LaplandGifts.',
   onlineHeading: 'Verzenden naar u',
   physicalHeading: 'Ter plaatse bezoeken',
-  physicalSub: 'Deze bezoekt u ter plaatse. Ze verzenden niet.',
+  physicalSub: 'Naar deze winkels gaat u zelf toe. Wilt u iets laten opsturen, vraag het dan rechtstreeks aan de winkel.',
   directoryCta: 'Bekijk de volledige boetiekgids',
   onlineBadge: 'ONLINE',
   physicalBadge: 'IN DE WINKEL',

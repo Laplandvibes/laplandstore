@@ -4,11 +4,10 @@ import type { CopyShape } from './LocalShops.copy.en';
 const copy: CopyShape = {
   eyebrow: '地元の事業者',
   heading: 'ラップランドのブティック',
-  sub: (n: number) =>
-    `${n}軒の厳選されたラップランドの店とブティック。説明つきの完全なディレクトリはLaplandGiftsにあります。`,
+  sub: '厳選したラップランドの店とブティック%kaikki%軒。紹介文つきの全リストはLaplandGiftsでご覧いただけます。',
   onlineHeading: '自宅へ配送します',
   physicalHeading: '現地を訪問',
-  physicalSub: 'こちらは現地を訪ねる店です。配送は行っていません。',
+  physicalSub: 'こちらは直接足を運ぶ店です。発送を希望する場合は、店に直接お問い合わせください。',
   directoryCta: 'ブティック一覧をすべて見る',
   onlineBadge: 'オンライン',
   physicalBadge: '実店舗',

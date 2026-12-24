@@ -6,6 +6,8 @@ import {
   type StoreBoutique,
 } from '../data/boutiques.generated';
 
+import { paikkateksti } from '../data/putiikkilista.mjs';
+import { luvuilla } from '../lib/luvut';
 import enCopy, { type CopyShape } from './LocalShops.copy.en';
 import { useCopy } from '../i18n/useCopy';
 
@@ -36,7 +38,6 @@ function BoutiqueCard({
   onlineBadge: string;
   physicalBadge: string;
 }) {
-  const place = TOWN_NAMES[lang][boutique.town];
   return (
     <a
       href={giftsBoutiqueUrl(boutique.slug, lang)}
@@ -63,8 +64,7 @@ function BoutiqueCard({
           {boutique.name}
         </h4>
         <p className="mt-0.5 text-xs text-warm-gray">
-          {place}
-          {boutique.district ? `, ${boutique.district}` : ''}
+          {paikkateksti(boutique, TOWN_NAMES[lang])}
         </p>
       </div>
     </a>
@@ -112,7 +112,7 @@ export default function LocalShops() {
           {/* Luku luetaan datasta. Copyyn kirjoitettu luku ajautui erilleen
               todellisuudesta: badge lupasi 16 kun putiikkeja oli 15. */}
           <p className="mx-auto mt-4 max-w-xl text-warm-gray [text-wrap:pretty] max-lg:w-fit max-lg:text-left">
-            {t.sub(BOUTIQUES.length)}
+            {luvuilla(t.sub, lang)}
           </p>
         </div>
 

@@ -4,11 +4,10 @@ import type { CopyShape } from './LocalShops.copy.en';
 const copy: CopyShape = {
   eyebrow: '当地商家',
   heading: '拉普兰精品店',
-  sub: (n: number) =>
-    `${n}家精选的拉普兰商店与精品店。含介绍的完整名录在 LaplandGifts 上。`,
+  sub: '%kaikki%家精选的拉普兰商店与精品店。附介绍的完整名录请见 LaplandGifts。',
   onlineHeading: '可寄到您家',
   physicalHeading: '到店选购',
-  physicalSub: '这些需要到店选购，不提供配送。',
+  physicalSub: '这些店需要亲自到店选购。如需邮寄，请直接咨询店家。',
   directoryCta: '查看完整精品店名录',
   onlineBadge: '线上',
   physicalBadge: '门店',

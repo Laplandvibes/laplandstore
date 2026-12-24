@@ -2,14 +2,14 @@
 import type { CopyShape } from './Hero.copy.en';
 
 const copy: CopyShape = {
-  badge1: (n: number) => `${n} gecontroleerde boutiques`,
-  badge2: 'Authentieke Lapland-producten',
+  badge1: (n: number) => `${n} boetieks in Lapland`,
+  badge2: (n: number) => `${n} plaatsen`,
   badge3: 'Online + fysieke winkels',
   titleA: 'Neem een stukje',
   titleHi: 'Lapland',
   titleB: ' mee naar huis',
-  sub1: 'Handgesmede puukko-messen. Sami-zilverwerk. Kruipbraamjam in een potje.',
-  sub2: 'Elk souvenir draagt het verhaal van de ambachtsman die het maakte.',
+  sub1: 'Messen uit Rovaniemi, zilver uit Inari en bessenjam uit Saariselkä.',
+  sub2: 'Bekijk waar de winkels zijn en welke ook online verkopen.',
   cta1: 'Bekijk boutiques',
   cta2: 'Smaken van Lapland',
 };
