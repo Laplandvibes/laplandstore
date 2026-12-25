@@ -2,6 +2,7 @@ import { useState, useEffect} from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ShoppingBag} from 'lucide-react';
 import { useLang, type Lang } from '../lang';
+import { etusivunOsioon, osioon, type Osio } from '../lib/osiot';
 
 import enCopy, { type CopyShape } from './Nav.copy.en';
 import { useCopy } from '../i18n/useCopy';
@@ -74,14 +75,10 @@ export default function Nav() {
   const prefixMap: Record<Lang, string> = { en: '', fi: '/fi', de: '/de', ja: '/ja', es: '/es', 'pt-BR': '/br', 'zh-CN': '/cn', ko: '/kr', fr: '/fr', it: '/it', nl: '/nl', sv: '/sv' };
   const localePrefix = prefixMap[lang];
 
-  // Anchor links work only on the home page; on legal pages they navigate to /
-  // first via React Router, then the browser handles the hash.
-  // `/es/#x`, ei `/es#x`: kauttaviivaton kielietusivu on 308-ohjaus (18.9.2026).
-  const link = (anchor: string) => (onHome ? `#${anchor}` : `${localePrefix}/#${anchor}`);
+  const link = (osio: Osio) => (onHome ? osioon(osio) : etusivunOsioon(osio, lang));
 
   const links: { href: string; label: string }[] = [
-    { href: link('top'), label: t.home },
-    { href: link('herkut'), label: t.categories },
+    { href: onHome ? '#top' : `${localePrefix}/`, label: t.home },
     { href: link('putiikit'), label: t.boutiques },
     { href: link('tarina'), label: t.story },
   ];

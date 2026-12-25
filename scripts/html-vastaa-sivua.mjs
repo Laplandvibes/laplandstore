@@ -6,6 +6,7 @@
  *   2. Jokainen HTML:n virke on myös selaimelle lähtevässä JavaScriptissä.
  *   3. Etusivun putiikkilista ja ItemList vastaavat dataa, muilla sivuilla listaa ei ole, ja luvut on täytetty.
  *   4. Sivusto ei esitä itseään kauppana (Store), eivätkä listalta poistetut putiikit näy missään tiedostossa.
+ *   5. Jokainen sivun sisäinen linkki (#osio) osuu osioon, joka on sivulla (scripts/lib/osiolinkit.mjs).
  *
  * Testi: node --test scripts/html-vastaa-sivua.test.mjs
  */
@@ -13,6 +14,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, join, relative, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { paikkateksti, taytaLuvut } from '../src/data/putiikkilista.mjs'
+import { osiolinkkienVirheet } from './lib/osiolinkit.mjs'
 import { KIELET, putiikkidata } from './lib/putiikkidata.mjs'
 import { EI_LISTALLA } from './putiikkipoikkeukset.mjs'
 
@@ -72,7 +74,7 @@ const kaikkiTiedostot = (k) => readdirSync(k, { withFileTypes: true }).flatMap((
 const tyypit = (x) => (Array.isArray(x) ? x.flatMap(tyypit) : x && typeof x === 'object' ? [].concat(x['@type'] ?? [], Object.values(x).flatMap(tyypit)) : [])
 
 export async function tarkista(juuri) {
-  const virheet = vieraatTiedostot(juuri)
+  const virheet = [...vieraatTiedostot(juuri), ...osiolinkkienVirheet(juuri, sivunTiedostot(juuri))]
   const { BOUTIQUES, TOWN_NAMES, LUETTU } = await putiikkidata(juuri)
   const dist = resolve(juuri, 'dist')
   const tiedostot = kaikkiTiedostot(dist)

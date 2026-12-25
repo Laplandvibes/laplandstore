@@ -1,4 +1,6 @@
 import { useLang, type Lang } from '../lang';
+import { HERKUT, herkkusivu } from '../data/herkut';
+import { osioon, type Osio } from '../lib/osiot';
 
 /**
  * Home FAQ — light editorial Q&A on cream, matching the LaplandStore variant
@@ -559,47 +561,43 @@ export const FAQ_BY_LANG: Record<Lang, StoreFaq[]> = {
 };
 
 const HEADINGS: Record<Lang, { eyebrow: string; h2: string; lead: string }> = {
-  en: { eyebrow: 'Good to know', h2: 'Questions about buying from Lapland', lead: 'What shoppers ask before ordering authentic Lapland products.' },
-  fi: { eyebrow: 'Hyvä tietää', h2: 'Kysymyksiä Lapista ostamisesta', lead: 'Mitä ostajat kysyvät ennen aitojen Lapin tuotteiden tilaamista.' },
-  de: { eyebrow: 'Gut zu wissen', h2: 'Fragen zum Einkauf aus Lappland', lead: 'Was Käuferinnen und Käufer vor der Bestellung echter Lappland-Produkte fragen.' },
-  ja: { eyebrow: '知っておきたいこと', h2: 'ラップランドでの購入に関する質問', lead: '本物のラップランド製品を注文する前に、よく寄せられる質問。' },
-  es: { eyebrow: 'Bueno saberlo', h2: 'Preguntas sobre comprar en Laponia', lead: 'Lo que preguntan los compradores antes de pedir productos auténticos de Laponia.' },
-  'pt-BR': { eyebrow: 'Bom saber', h2: 'Perguntas sobre comprar na Lapônia', lead: 'O que os compradores perguntam antes de pedir produtos autênticos da Lapônia.' },
-  'zh-CN': { eyebrow: '了解一下', h2: '关于在拉普兰购物的常见问题', lead: '购买正宗拉普兰产品前，买家常问的问题。' },
-  ko: { eyebrow: '알아두면 좋아요', h2: '라플란드에서 구매하기에 관한 질문', lead: '정품 라플란드 제품을 주문하기 전에 구매자들이 자주 묻는 질문입니다.' },
-  fr: { eyebrow: 'Bon à savoir', h2: 'Questions sur les achats en Laponie', lead: 'Ce que les acheteurs demandent avant de commander des produits authentiques de Laponie.' },
-  it: { eyebrow: 'Utile da sapere', h2: 'Domande sull’acquisto dalla Lapponia', lead: 'Cosa chiedono gli acquirenti prima di ordinare prodotti autentici della Lapponia.' },
-  nl: { eyebrow: 'Goed om te weten', h2: 'Vragen over kopen uit Lapland', lead: 'Wat kopers vragen voordat ze authentieke Lapland-producten bestellen.' },
-  sv: { eyebrow: 'Bra att veta', h2: 'Frågor om att handla från Lappland', lead: 'Vad kunder undrar innan de beställer äkta produkter från Lappland.' },
+  en: { eyebrow: 'Good to know', h2: 'Questions about buying from Lapland', lead: 'What shoppers ask before ordering Lapland products.' },
+  fi: { eyebrow: 'Hyvä tietää', h2: 'Kysymyksiä Lapista ostamisesta', lead: 'Mitä ostajat kysyvät ennen Lapin tuotteiden tilaamista.' },
+  de: { eyebrow: 'Gut zu wissen', h2: 'Fragen zum Einkauf aus Lappland', lead: 'Was oft gefragt wird, bevor jemand Produkte aus Lappland bestellt.' },
+  ja: { eyebrow: '知っておきたいこと', h2: 'ラップランドでの購入に関する質問', lead: 'ラップランドの品を注文する前に、よく寄せられる質問をまとめました。' },
+  es: { eyebrow: 'Bueno saberlo', h2: 'Preguntas sobre comprar en Laponia', lead: 'Lo que preguntan los compradores antes de pedir productos de Laponia.' },
+  'pt-BR': { eyebrow: 'Bom saber', h2: 'Perguntas sobre comprar na Lapônia', lead: 'O que os compradores perguntam antes de pedir produtos da Lapônia.' },
+  'zh-CN': { eyebrow: '了解一下', h2: '关于在拉普兰购物的常见问题', lead: '购买拉普兰产品前，买家常问的问题。' },
+  ko: { eyebrow: '알아두면 좋아요', h2: '라플란드에서 구매하기에 관한 질문', lead: '라플란드 제품을 주문하기 전에 구매자들이 자주 묻는 질문입니다.' },
+  fr: { eyebrow: 'Bon à savoir', h2: 'Questions sur les achats en Laponie', lead: 'Ce que les acheteurs demandent avant de commander des produits de Laponie.' },
+  it: { eyebrow: 'Utile da sapere', h2: 'Domande sull’acquisto dalla Lapponia', lead: 'Cosa chiedono gli acquirenti prima di ordinare prodotti della Lapponia.' },
+  nl: { eyebrow: 'Goed om te weten', h2: 'Vragen over kopen uit Lapland', lead: 'Wat kopers vragen voordat ze producten uit Lapland bestellen.' },
+  sv: { eyebrow: 'Bra att veta', h2: 'Frågor om att handla från Lappland', lead: 'Vad kunder undrar innan de beställer produkter från Lappland.' },
 };
 
-// Per-question links to the on-page sections that back each answer
-// (Vesa 2026-07-07: FAQ answers must point to our own supporting content).
-// Section labels reuse the existing footer-pillar translations in App.tsx —
-// no new translation keys. Duodji/Sámi content lives in LocalShops
-// (#putiikit); food categories in #herkut; the maker ethos in #tarina.
-const SECTION_LABELS: Record<Lang, { herkut: string; suosittelemme: string; putiikit: string; tarina: string }> = {
-  en: { herkut: 'Categories', suosittelemme: 'We Recommend', putiikit: 'Boutiques', tarina: 'Story' },
-  fi: { herkut: 'Kategoriat', suosittelemme: 'Suosittelemme', putiikit: 'Putiikit', tarina: 'Tarina' },
-  de: { herkut: 'Kategorien', suosittelemme: 'Empfehlungen', putiikit: 'Boutiquen', tarina: 'Geschichte' },
-  ja: { herkut: 'カテゴリー', suosittelemme: 'おすすめ', putiikit: 'ブティック', tarina: 'ストーリー' },
-  es: { herkut: 'Categorías', suosittelemme: 'Recomendamos', putiikit: 'Boutiques', tarina: 'Historia' },
-  'pt-BR': { herkut: 'Categorias', suosittelemme: 'Recomendamos', putiikit: 'Boutiques', tarina: 'História' },
-  'zh-CN': { herkut: '分类', suosittelemme: '我们的推荐', putiikit: '精品店', tarina: '故事' },
-  ko: { herkut: '카테고리', suosittelemme: '추천 상점', putiikit: '부티크', tarina: '이야기' },
-  fr: { herkut: 'Catégories', suosittelemme: 'Nos recommandations', putiikit: 'Boutiques', tarina: 'Histoire' },
-  it: { herkut: 'Categorie', suosittelemme: 'Le nostre raccomandazioni', putiikit: 'Boutique', tarina: 'Storia' },
-  nl: { herkut: 'Categorieën', suosittelemme: 'Onze aanbevelingen', putiikit: 'Boutiques', tarina: 'Verhaal' },
-  sv: { herkut: 'Kategorier', suosittelemme: 'Vi rekommenderar', putiikit: 'Butiker', tarina: 'Berättelse' },
+// Jokainen vastaus linkittää sisältöön, joka tukee sitä (Vesa 7.7.2026): sivun osioon tai ruokakysymyksessä
+// laplandgifts.comin herkkuihin. Osioiden nimet ovat samat kuin alaosassa (App.tsx).
+const SECTION_LABELS: Record<Lang, Record<Osio, string>> = {
+  en: { putiikit: 'Boutiques', tarina: 'Story' },
+  fi: { putiikit: 'Putiikit', tarina: 'Tarina' },
+  de: { putiikit: 'Boutiquen', tarina: 'Geschichte' },
+  ja: { putiikit: 'ブティック', tarina: 'ストーリー' },
+  es: { putiikit: 'Boutiques', tarina: 'Historia' },
+  'pt-BR': { putiikit: 'Boutiques', tarina: 'História' },
+  'zh-CN': { putiikit: '精品店', tarina: '故事' },
+  ko: { putiikit: '부티크', tarina: '이야기' },
+  fr: { putiikit: 'Boutiques', tarina: 'Histoire' },
+  it: { putiikit: 'Boutique', tarina: 'Storia' },
+  nl: { putiikit: 'Boutiques', tarina: 'Verhaal' },
+  sv: { putiikit: 'Butiker', tarina: 'Berättelse' },
 };
-type SectionKey = keyof (typeof SECTION_LABELS)['en'];
-const FAQ_LINKS: SectionKey[][] = [
-  ['putiikit', 'herkut'],  // 1 genuinely made in Lapland → verified boutiques + categories
-  ['putiikit'],            // 2 international shipping → each boutique's own terms
-  ['putiikit'],            // 3 what is Duodji → Duodji makers among the boutiques
-  ['putiikit'],            // 4 Sámi Duodji mark → authorised sellers in the directory
-  ['herkut'],              // 5 food products → delicacies category
-  ['tarina', 'putiikit'],  // 6 why buy local → maker stories + boutiques
+const FAQ_LINKS: (Osio | 'herkut')[][] = [
+  ['putiikit'],            // 1 mikä on Lapissa tehtyä
+  ['putiikit'],            // 2 toimitus ulkomaille: jokaisen putiikin omat ehdot
+  ['putiikit'],            // 3 mitä on duodji
+  ['putiikit'],            // 4 Sámi Duodji -merkki
+  ['herkut'],              // 5 syötävät tuliaiset
+  ['tarina', 'putiikit'],  // 6 miksi ostaa paikalliselta
 ];
 
 export default function FAQ() {
@@ -652,10 +650,12 @@ export default function FAQ() {
                     {FAQ_LINKS[i].map((key) => (
                       <a
                         key={key}
-                        href={`#${key}`}
+                        {...(key === 'herkut'
+                          ? { href: herkkusivu(lang), target: '_blank', rel: 'noopener' }
+                          : { href: osioon(key) })}
                         className="lv-tap inline-flex items-center gap-1.5 text-sm font-semibold uppercase tracking-wider text-amber hover:text-night transition-colors"
                       >
-                        {labels[key]} <span aria-hidden="true">→</span>
+                        {key === 'herkut' ? HERKUT[lang] : labels[key]} <span aria-hidden="true">→</span>
                       </a>
                     ))}
                   </div>

@@ -15,51 +15,51 @@
 export const PAGE_META = {
   "/": {
     en: {
-      title: "Lapland Gifts, Crafts and Souvenirs: Where to Buy",
+      title: "Lapland Shops and Crafts from Rovaniemi to Inari",
       description: "A curated directory of Lapland boutiques from Rovaniemi to Inari, with crafts, jewellery, reindeer antler, ceramics and Lapland delicacies. Some ship to you.",
     },
     fi: {
-      title: "Aitoja Lapin lahjoja ja käsitöitä",
+      title: "Lapin putiikit ja käsityöt Rovaniemeltä Inariin",
       description: "Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin.",
     },
     de: {
-      title: "Echte Lappland-Geschenke & Souvenirs",
+      title: "Boutiquen und Handwerk in Lappland, von Rovaniemi bis Inari",
       description: "Kuratiertes Verzeichnis lappländischer Boutiquen von Rovaniemi bis Inari mit Handwerk, Schmuck, Rentiergeweih, Keramik und Delikatessen. Manche versenden auch.",
     },
     ja: {
-      title: "本物のラップランド土産・工芸品・ギフト",
+      title: "ラップランドのお店と工芸品、ロヴァニエミからイナリまで",
       description: "ロヴァニエミからイナリまで、ラップランドのブティックを厳選したディレクトリ。工芸品、ジュエリー、トナカイの角、陶器、ラップランドの味覚。発送に対応する店もあります。",
     },
     es: {
-      title: "Regalos y artesanía auténticos de Laponia",
+      title: "Tiendas y artesanía de Laponia, de Rovaniemi a Inari",
       description: "Selección de boutiques de Laponia, de Rovaniemi a Inari, con artesanía, joyas, asta de reno, cerámica y delicias locales. Algunas hacen envíos.",
     },
     "pt-BR": {
-      title: "Presentes e artesanato autênticos da Lapônia",
+      title: "Lojas e artesanato da Lapônia, de Rovaniemi a Inari",
       description: "Seleção de boutiques da Lapônia, de Rovaniemi a Inari, com artesanato, joias, chifre de rena, cerâmica e iguarias. Algumas fazem entregas.",
     },
     "zh-CN": {
-      title: "正宗拉普兰礼物、手工艺与纪念品",
+      title: "拉普兰精品店与手工艺品，从罗瓦涅米到伊纳里",
       description: "精选拉普兰精品店名录，从罗瓦涅米到伊纳里，涵盖手工艺品、饰品、驯鹿角、陶器与拉普兰美味。部分商店可寄送。",
     },
     ko: {
-      title: "라플란드 정통 선물·공예품·기념품 가이드",
+      title: "라플란드 상점과 공예품, 로바니에미에서 이나리까지",
       description: "로바니에미에서 이나리까지, 라플란드 부티크를 엄선한 디렉터리입니다. 공예품, 장신구, 순록 뿔, 도자기, 라플란드 먹거리를 소개합니다. 일부 매장은 배송도 합니다.",
     },
     fr: {
-      title: "Cadeaux et artisanat authentiques de Laponie",
+      title: "Boutiques et artisanat de Laponie, de Rovaniemi à Inari",
       description: "Sélection de boutiques de Laponie, de Rovaniemi à Inari, avec artisanat, bijoux, bois de renne, céramique et spécialités. Certaines expédient aussi.",
     },
     it: {
-      title: "Regali e artigianato autentici della Lapponia",
+      title: "Botteghe e artigianato della Lapponia, da Rovaniemi a Inari",
       description: "Selezione di boutique della Lapponia, da Rovaniemi a Inari, con artigianato, gioielli, corno di renna, ceramica e specialità. Alcune spediscono a casa.",
     },
     nl: {
-      title: "Authentieke geschenken en ambacht uit Lapland",
+      title: "Winkels en ambacht in Lapland, van Rovaniemi tot Inari",
       description: "Selectie van boetieks in Lapland, van Rovaniemi tot Inari, met ambachtswerk, sieraden, rendiergewei, keramiek en lekkernijen. Sommige verzenden ook.",
     },
     sv: {
-      title: "Äkta presenter och hantverk från Lappland",
+      title: "Butiker och hantverk i Lappland, från Rovaniemi till Inari",
       description: "Handplockade butiker i Lappland, från Rovaniemi till Inari, med hantverk, smycken, renhorn, keramik och delikatesser. Vissa skickar hem till dig.",
     },
   },

@@ -1,7 +1,9 @@
-import { ChevronDown, ShoppingBag, MapPin, Sparkles } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, ShoppingBag, MapPin, Sparkles } from 'lucide-react';
 import { useLang } from '../lang';
 import { BOUTIQUES } from '../data/boutiques.generated';
+import { HERKUT, herkkusivu } from '../data/herkut';
 import { PAIKKAKUNTIA } from '../lib/luvut';
+import { osioon } from '../lib/osiot';
 import GradientPlaceholder from './GradientPlaceholder';
 
 import enCopy, { type CopyShape } from './Hero.copy.en';
@@ -38,7 +40,7 @@ const emWidth = (s: string): number =>
 export default function Hero() {
   const { lang } = useLang();
   const t = useCopy<CopyShape>(enCopy, lang, loaders, cache);
-  const h1Em = Math.max(emWidth(t.titleA), emWidth(`${t.titleHi}${t.titleB}`));
+  const h1Em = Math.max(emWidth(t.titleA), emWidth(t.titleHi));
   const cjk = CJK_CHAR.test(t.titleA);
 
   return (
@@ -124,12 +126,14 @@ export default function Hero() {
         // ympärillä isompaa"): 60 px kapealla, 136 px leveällä. Varjo on kaksi
         // kevyttä kerrosta, ei mustaa sumua — scrim hoitaa kontrastin.
         // Puhelin (< 640) pitää kiinteän koon; sm+ = min(suunniteltu --h1-max, palstaan mahtuva). ja/zh/ko:
-        // keep-all, ettei rivi katkea kesken sanan ("집으 / 로").
-        className={`font-heading text-[3.75rem] sm:[--h1-max:4.5rem] md:[--h1-max:6rem] lg:[--h1-max:7.5rem] xl:[--h1-max:clamp(136px,2.125vw_+_108.8px,163.2px)] sm:[font-size:min(var(--h1-max),calc(100cqi/var(--h1-em)))] leading-[0.9] tracking-[0.01em] mb-4 sm:mb-5 [text-shadow:0_1px_1px_rgba(0,0,0,0.35),0_10px_32px_rgba(0,0,0,0.45)] [text-wrap:balance] ${cjk ? '[word-break:keep-all] [overflow-wrap:anywhere]' : ''}`}
+        // keep-all, ettei rivi katkea kesken sanan ("집으 / 로"), ja rivi mahtuu palstaan myös puhelimessa:
+        // 60 px:llä 390 px:n ruutu katkaisi sanan ("ラップラン / ド"). Merkit täyttävät rivin koko korkeuden, joten
+        // riviväli on suurempi kuin Bebas Neuella.
+        className={`font-heading ${cjk ? '[font-size:min(3.75rem,calc(100cqi/var(--h1-em)))]' : 'text-[3.75rem]'} sm:[--h1-max:4.5rem] md:[--h1-max:6rem] lg:[--h1-max:7.5rem] xl:[--h1-max:clamp(136px,2.125vw_+_108.8px,163.2px)] sm:[font-size:min(var(--h1-max),calc(100cqi/var(--h1-em)))] tracking-[0.01em] mb-4 sm:mb-5 [text-shadow:0_1px_1px_rgba(0,0,0,0.35),0_10px_32px_rgba(0,0,0,0.45)] [text-wrap:balance] ${cjk ? 'leading-[1.1] [word-break:keep-all] [overflow-wrap:anywhere]' : 'leading-[0.9]'}`}
         style={{ ['--h1-em' as string]: h1Em.toFixed(2) }}>
           {t.titleA}
           <br />
-          <span className="text-amber-light">{t.titleHi}</span>{t.titleB}
+          <span className="text-amber-light">{t.titleHi}</span>
         </h1>
 
         <p className="text-[15px] sm:text-lg md:text-xl text-white/90 font-body mt-3 sm:mt-4 max-w-xl md:max-w-2xl xl:max-w-4xl mx-auto max-lg:w-fit max-lg:text-left leading-relaxed [text-shadow:0_1px_2px_rgba(0,0,0,0.5)] [text-wrap:pretty] xl:text-2xl">
@@ -143,17 +147,20 @@ export default function Hero() {
         {/* CTA */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 mt-7 sm:mt-9 w-full max-w-xs mx-auto sm:max-w-none">
           <a
-            href="#putiikit"
+            href={osioon('putiikit')}
             className="group inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 bg-amber text-night font-bold rounded-full hover:bg-amber-light hover:scale-[1.03] transition-all duration-300 text-[15px] sm:text-base shadow-lg shadow-black/30"
           >
             <ShoppingBag className="w-5 h-5" />
             {t.cta1}
           </a>
           <a
-            href="#herkut"
+            href={herkkusivu(lang)}
+            target="_blank"
+            rel="noopener"
             className="inline-flex items-center justify-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 border border-white/45 text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300 text-[15px] sm:text-base backdrop-blur-sm"
           >
-            {t.cta2}
+            {HERKUT[lang]}
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
         </div>
       </div>

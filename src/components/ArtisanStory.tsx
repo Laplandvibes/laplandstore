@@ -1,5 +1,6 @@
 import { useLang } from '../lang';
 import { luvuilla } from '../lib/luvut';
+import { osioon } from '../lib/osiot';
 import GradientPlaceholder from './GradientPlaceholder';
 
 const COPY = {
@@ -211,7 +212,7 @@ export default function ArtisanStory() {
             )}
           </p>
           <a
-            href="#putiikit"
+            href={osioon('putiikit')}
             className="mt-7 inline-flex min-h-[44px] items-center gap-2 rounded-full border border-amber-light/70 bg-night/30 px-5 text-sm font-semibold text-amber-light shadow-[0_12px_28px_-14px_rgba(0,0,0,0.7)] backdrop-blur-sm transition-[background-color,color,transform] duration-150 hover:-translate-y-0.5 hover:bg-amber-light hover:text-night active:scale-[0.97]"
           >
             {t.browse}

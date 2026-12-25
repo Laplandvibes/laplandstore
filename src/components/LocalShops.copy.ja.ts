@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: '地元の事業者',
   heading: 'ラップランドのブティック',
   sub: '厳選したラップランドの店とブティック%kaikki%軒。紹介文つきの全リストはLaplandGiftsでご覧いただけます。',
-  onlineHeading: '自宅へ配送します',
+  onlineHeading: 'オンラインでも買える店',
   physicalHeading: '現地を訪問',
   physicalSub: 'こちらは直接足を運ぶ店です。発送を希望する場合は、店に直接お問い合わせください。',
   directoryCta: 'ブティック一覧をすべて見る',

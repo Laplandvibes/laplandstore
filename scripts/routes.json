@@ -1,7 +1,7 @@
 [
   {
     "path": "/",
-    "fallbackTitle": "LaplandStore: Authentic Lapland gifts, crafts & souvenirs",
+    "fallbackTitle": "Lapland Shops and Crafts from Rovaniemi to Inari",
     "fallbackDescription": "A curated directory of Lapland boutiques from Rovaniemi to Inari, with crafts, jewellery, reindeer antler, ceramics and Lapland delicacies. Some ship to you.",
     "harvestFiles": [
       "src/pages/Home.tsx",
