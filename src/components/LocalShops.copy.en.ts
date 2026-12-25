@@ -9,6 +9,8 @@ const copy = {
   directoryCta: 'See the full boutique directory',
   onlineBadge: 'ONLINE',
   physicalBadge: 'IN-STORE',
+  fiOnly: 'Ships within Finland only',
+  fiAsk: 'Ships within Finland, abroad by arrangement',
   ctaHeading: 'Do you run a Lapland-based shop or online store?',
   ctaBody: 'A listing on LaplandStore.fi is free for all Lapland entrepreneurs.',
   ctaButton: 'Get in touch →',

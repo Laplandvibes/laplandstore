@@ -46,12 +46,16 @@ for (const slug of Object.keys(TARKENNUKSET)) {
 }
 const BOUTIQUES = KAIKKI.filter((b) => !(b.slug in EI_LISTALLA)).map((b) => ({ ...b, ...TARKENNUKSET[b.slug] }))
 const TOWN_IDS = KAIKKI_PAIKAT.filter((t) => BOUTIQUES.some((b) => b.town === t))
+for (const b of BOUTIQUES) {
+  if (b.shipsTo && !b.hasOnlineStore) throw new Error(`[boutiques] toimitusraja putiikilla, jolla ei ole verkkokauppaa: ${b.slug}`)
+}
 
 const rows = BOUTIQUES.map((b) => {
   const d = b.district ? `, district: ${JSON.stringify(b.district)}` : ''
+  const s = b.shipsTo ? `, shipsTo: ${JSON.stringify(b.shipsTo)}` : ''
   return `  { slug: ${JSON.stringify(b.slug)}, name: ${JSON.stringify(b.name)}, ` +
     `town: ${JSON.stringify(b.town)}${d}, ` +
-    `hasOnlineStore: ${b.hasOnlineStore}, hasPhysicalStore: ${b.hasPhysicalStore} },`
+    `hasOnlineStore: ${b.hasOnlineStore}, hasPhysicalStore: ${b.hasPhysicalStore}${s} },`
 }).join('\n')
 
 const townNames = LANGS.map((l) => {
@@ -75,6 +79,8 @@ export interface StoreBoutique {
   district?: string
   hasOnlineStore: boolean
   hasPhysicalStore: boolean
+  /** Verkkokaupan omien ehtojen raja: 'fi' = vain Suomeen, 'fi-ask' = Suomeen, ulkomaille sopimalla. */
+  shipsTo?: 'fi' | 'fi-ask'
 }
 
 export type TownId = ${TOWN_IDS.map((t) => JSON.stringify(t)).join(' | ')}

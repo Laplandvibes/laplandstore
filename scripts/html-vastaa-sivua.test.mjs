@@ -61,7 +61,7 @@ test('luvut ja päivä tulevat listasta kaikilla kielillä', async () => {
   const tieto = putiikkilistaTieto({ putiikit: BOUTIQUES, paikat: TOWN_NAMES.fi, osoite: 'https://laplandstore.fi/fi/' })
   assert.equal(tieto.numberOfItems, BOUTIQUES.length)
   assert.deepEqual(tieto.itemListElement.map((e) => e.position), BOUTIQUES.map((_, i) => i + 1))
-  assert.ok(BOUTIQUES.every((b) => !(b.slug in EI_LISTALLA) && b.hasPhysicalStore))
+  assert.ok(BOUTIQUES.every((b) => !(b.slug in EI_LISTALLA) && b.hasPhysicalStore && (!b.shipsTo || b.hasOnlineStore)))
 })
 
 const linkkivirheet = (t, koti) => {

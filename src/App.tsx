@@ -16,6 +16,7 @@ import LocaleHead from './components/LocaleHead';
 import { AppPromoNudge } from './components/AppPromo';
 import SkipLink from './components/SkipLink';
 import OsioonVieritys from './components/OsioonVieritys';
+import SivunAlku from './components/SivunAlku';
 import { luvuilla } from './lib/luvut';
 import { etusivunOsioon } from './lib/osiot';
 
@@ -114,6 +115,7 @@ export default function App() {
       <LocaleAutoRedirect />
       <LocaleSync lang={lang} />
       <LocaleHead />
+      <SivunAlku />
       <OsioonVieritys />
       <Nav />
       <MainOrDiv>

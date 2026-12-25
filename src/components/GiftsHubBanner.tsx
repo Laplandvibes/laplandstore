@@ -1,5 +1,5 @@
 import { Store, ArrowRight } from 'lucide-react';
-import { useLang, type Lang } from '../lang';
+import { LANG_PREFIX, useLang, type Lang } from '../lang';
 import { sisterHref } from '../lib/sisterHref';
 
 /**
@@ -37,6 +37,12 @@ import { sisterHref } from '../lib/sisterHref';
  * line between the two sites in one breath: this page = where to buy in
  * Lapland, LaplandGifts = the rest. The eyebrow is the domain itself, so the
  * button's destination is never a surprise.
+ *
+ * 🔴 REWRITTEN 2026-12-25. The card promised that LaplandGifts ships to the
+ * door, abroad included. The partner shops do the selling and the shipping,
+ * and some of them deliver only within Finland. The text now says what the
+ * front page of laplandgifts.com says, and the capture comes from the front
+ * page in the reader's own language (it was the old look, in Finnish).
  */
 // Kuvakaappauksen alt (laplandgifts.comin etusivu) kaikilla kielillä, gate:a11y-nimet 24.10.2026.
 const SHOT_ALT: Record<Lang, string> = {
@@ -57,86 +63,86 @@ const SHOT_ALT: Record<Lang, string> = {
 const COPY = {
   fi: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Lahja kotiin toimitettuna',
+    heading: 'Tilaa lahja verkosta',
     body:
-      'Kaiken ei tarvitse mahtua matkalaukkuun. LaplandGifts toimittaa suomalaiset lahjat, herkut ja käsityöt kotiovelle, myös ulkomaille. Tämä sivu kertoo, mistä ostat paikan päällä; loput hoitaa LaplandGifts.',
+      'Kaiken ei tarvitse mahtua matkalaukkuun. Valitse LaplandGiftsissä maa, niin näet vain ne lahjat, jotka toimitetaan sinne. Tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
     cta: 'Selaa lahjoja',
   },
   en: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Gifts delivered to your door',
+    heading: 'Order a gift online',
     body:
-      'Not everything has to fit in the suitcase. LaplandGifts ships Finnish gifts, treats and crafts to your home, abroad included. This page tells you where to buy in Lapland itself; LaplandGifts handles the rest.',
+      'Not everything has to fit in your suitcase. Choose a country on LaplandGifts and you’ll only see gifts that ship there. Each one is sold and sent by a Finnish or Nordic shop.',
     cta: 'Browse the gifts',
   },
   de: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Geschenke bis vor die Haustür',
+    heading: 'Geschenke online bestellen',
     body:
-      'Nicht alles muss in den Koffer passen. LaplandGifts liefert finnische Geschenke, Delikatessen und Handwerk nach Hause, auch ins Ausland. Diese Seite zeigt, wo Sie in Lappland selbst einkaufen; den Rest übernimmt LaplandGifts.',
+      'Nicht alles muss in den Koffer passen. Wählen Sie bei LaplandGifts ein Land, und Sie sehen nur Geschenke, die dorthin geliefert werden. Verkauft und verschickt werden sie von finnischen oder nordischen Shops.',
     cta: 'Geschenke ansehen',
   },
   ja: {
     eyebrow: 'laplandgifts.com',
-    heading: 'ギフトはご自宅までお届け',
+    heading: 'ギフトをオンラインで注文',
     body:
-      'すべてをスーツケースに詰める必要はありません。LaplandGifts はフィンランドのギフト、食品、工芸品を海外を含むご自宅までお届けします。このページは現地でどこで買うかをご案内し、残りは LaplandGifts が引き受けます。',
+      'すべてをスーツケースに詰める必要はありません。LaplandGifts で国を選ぶと、その国に届くギフトだけが表示されます。販売と発送は、フィンランドまたは北欧のショップが行います。',
     cta: 'ギフトを見る',
   },
   es: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Regalos entregados en su casa',
+    heading: 'Compre un regalo en línea',
     body:
-      'No todo tiene que caber en la maleta. LaplandGifts envía regalos, delicias y artesanía de Finlandia a su domicilio, también al extranjero. Esta página le dice dónde comprar en la propia Laponia; del resto se ocupa LaplandGifts.',
+      'No todo tiene que caber en la maleta. Elija un país en LaplandGifts y verá solo los regalos que se envían allí. Cada uno lo vende y lo envía una tienda finlandesa o nórdica.',
     cta: 'Ver los regalos',
   },
   'pt-BR': {
     eyebrow: 'laplandgifts.com',
-    heading: 'Presentes entregues na sua porta',
+    heading: 'Compre um presente online',
     body:
-      'Nem tudo precisa caber na mala. A LaplandGifts envia presentes, guloseimas e artesanato finlandês para a sua casa, inclusive no exterior. Esta página mostra onde comprar na própria Lapônia; do resto cuida a LaplandGifts.',
+      'Nem tudo precisa caber na mala. Escolha um país na LaplandGifts e veja apenas os presentes que são entregues lá. Cada um é vendido e enviado por uma loja finlandesa ou nórdica.',
     cta: 'Ver os presentes',
   },
   'zh-CN': {
     eyebrow: 'laplandgifts.com',
-    heading: '礼物直接送到家',
+    heading: '网上选购礼物',
     body:
-      '不必什么都塞进行李箱。LaplandGifts 把芬兰的礼品、美味和手工艺品送到您家，也寄往国外。本页告诉您在拉普兰当地去哪里买，其余的交给 LaplandGifts。',
+      '不必什么都塞进行李箱。在 LaplandGifts 选择国家后，只显示可以送达该国的礼物。每件礼物都由芬兰或北欧的商店销售并寄出。',
     cta: '挑选礼物',
   },
   ko: {
     eyebrow: 'laplandgifts.com',
-    heading: '선물은 집으로 배송',
+    heading: '온라인으로 선물 주문하기',
     body:
-      '모든 것을 여행 가방에 넣을 필요는 없습니다. LaplandGifts가 핀란드의 선물, 먹거리, 수공예품을 해외까지 집으로 배송합니다. 이 페이지는 라플란드 현지에서 어디서 살지 알려 드리고, 나머지는 LaplandGifts가 맡습니다.',
+      '모든 것을 여행 가방에 넣을 필요는 없습니다. LaplandGifts에서 국가를 고르면 해당 국가로 배송되는 선물만 보입니다. 선물은 모두 핀란드나 북유럽 상점이 판매하고 발송합니다.',
     cta: '선물 보기',
   },
   fr: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Des cadeaux livrés chez vous',
+    heading: 'Commander un cadeau en ligne',
     body:
-      'Tout ne doit pas tenir dans la valise. LaplandGifts livre cadeaux, gourmandises et artisanat finlandais à domicile, y compris à l’étranger. Cette page vous dit où acheter en Laponie même ; LaplandGifts s’occupe du reste.',
+      'Tout n’a pas besoin de tenir dans la valise. Choisissez un pays sur LaplandGifts pour ne voir que les cadeaux qui y sont livrés. Chacun est vendu et expédié par une boutique finlandaise ou nordique.',
     cta: 'Voir les cadeaux',
   },
   it: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Regali consegnati a casa',
+    heading: 'Regali da ordinare online',
     body:
-      'Non tutto deve entrare in valigia. LaplandGifts consegna regali, specialità e artigianato finlandese a casa, estero compreso. Questa pagina dice dove comprare in Lapponia di persona; al resto pensa LaplandGifts.',
+      'Non tutto deve entrare in valigia. Scelga un Paese su LaplandGifts e vedrà solo i regali che vengono spediti lì. Ogni regalo è venduto e spedito da un negozio finlandese o nordico.',
     cta: 'Vedi i regali',
   },
   nl: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Cadeaus thuisbezorgd',
+    heading: 'Bestel een cadeau online',
     body:
-      'Niet alles hoeft in de koffer te passen. LaplandGifts bezorgt Finse cadeaus, lekkernijen en ambacht aan huis, ook in het buitenland. Deze pagina vertelt waar u in Lapland zelf koopt; de rest regelt LaplandGifts.',
+      'Niet alles hoeft in de koffer te passen. Kies een land op LaplandGifts en u ziet alleen cadeaus die daar worden bezorgd. Elk cadeau wordt verkocht en verstuurd door een Finse of Noordse winkel.',
     cta: 'Bekijk de cadeaus',
   },
   sv: {
     eyebrow: 'laplandgifts.com',
-    heading: 'Presenter levererade hem',
+    heading: 'Beställ en present på nätet',
     body:
-      'Allt behöver inte få plats i resväskan. LaplandGifts levererar finska presenter, delikatesser och hantverk hem till dig, även utomlands. Den här sidan berättar var du handlar i Lappland på plats; resten sköter LaplandGifts.',
+      'Allt behöver inte få plats i resväskan. Välj land på LaplandGifts, så ser du bara presenter som levereras dit. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
     cta: 'Se presenterna',
   },
 } as const;
@@ -144,6 +150,7 @@ const COPY = {
 export default function GiftsHubBanner() {
   const { lang } = useLang();
   const t = COPY[lang];
+  const shot = `/img/gifts/gifts-front-${LANG_PREFIX[lang] || 'en'}`;
 
   return (
     <section className="px-4 py-12 sm:py-16 bg-cream">
@@ -172,7 +179,7 @@ export default function GiftsHubBanner() {
             <h2 className="font-heading text-3xl sm:text-4xl text-white mt-3 leading-tight [text-wrap:balance]">
               {t.heading}
             </h2>
-            <p className="text-white/75 text-base mt-4 leading-relaxed max-w-xl [text-wrap:pretty]">
+            <p className="text-white/75 text-base mt-4 leading-relaxed max-w-xl [text-wrap:pretty] [&:lang(ja)]:[word-break:auto-phrase] [&:lang(ko)]:[word-break:keep-all]">
               {t.body}
             </p>
             <a
@@ -209,8 +216,8 @@ export default function GiftsHubBanner() {
                 <span className="ml-2 truncate rounded-md bg-white/10 px-2 py-0.5 text-[10px] font-medium tracking-wide text-white/70">laplandgifts.com</span>
               </div>
               <img
-                src="/img/gifts/gifts-front.webp"
-                srcSet="/img/gifts/gifts-front-640.webp 640w, /img/gifts/gifts-front.webp 1280w"
+                src={`${shot}.webp`}
+                srcSet={`${shot}-640.webp 640w, ${shot}.webp 1280w`}
                 sizes="(min-width: 768px) 40vw, 90vw"
                 alt={SHOT_ALT[lang]}
                 width={1280}

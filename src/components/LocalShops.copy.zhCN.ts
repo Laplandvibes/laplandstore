@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: '查看完整精品店名录',
   onlineBadge: '线上',
   physicalBadge: '门店',
+  fiOnly: '仅在芬兰境内配送',
+  fiAsk: '芬兰境内配送，寄往国外需与店家商定',
   ctaHeading: '您在拉普兰经营商店或线上商店吗？',
   ctaBody: 'LaplandStore.fi 的列入对所有拉普兰商家免费。',
   ctaButton: '联系我们 →',

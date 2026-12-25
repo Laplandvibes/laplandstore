@@ -10,6 +10,8 @@ export interface StoreBoutique {
   district?: string
   hasOnlineStore: boolean
   hasPhysicalStore: boolean
+  /** Verkkokaupan omien ehtojen raja: 'fi' = vain Suomeen, 'fi-ask' = Suomeen, ulkomaille sopimalla. */
+  shipsTo?: 'fi' | 'fi-ask'
 }
 
 export type TownId = "rovaniemi" | "inari" | "posio" | "yllas" | "saariselka" | "enontekio"
@@ -29,11 +31,11 @@ export const BOUTIQUES: StoreBoutique[] = [
   { slug: "rovaniemi-souvenirs-shop", name: "Rovaniemi Souvenirs Shop", town: "rovaniemi", district: "Joulupukin Pajakylä", hasOnlineStore: true, hasPhysicalStore: true },
   { slug: "christmas-house-shop", name: "Christmas House Santa’s Gift Shop", town: "rovaniemi", district: "Joulupukin Pajakylä", hasOnlineStore: false, hasPhysicalStore: true },
   { slug: "korundi-shop", name: "Korundi Shop", town: "rovaniemi", hasOnlineStore: false, hasPhysicalStore: true },
-  { slug: "siida-shop", name: "Siida Shop", town: "inari", district: "Saamelaismuseo Siida", hasOnlineStore: true, hasPhysicalStore: true },
+  { slug: "siida-shop", name: "Siida Shop", town: "inari", district: "Saamelaismuseo Siida", hasOnlineStore: true, hasPhysicalStore: true, shipsTo: "fi" },
   { slug: "mailan-putiikki", name: "Mailan Putiikki", town: "yllas", district: "Äkäslompolo", hasOnlineStore: false, hasPhysicalStore: true },
   { slug: "kuukkeli-shop", name: "Kuukkeli Shop", town: "saariselka", hasOnlineStore: true, hasPhysicalStore: true },
   { slug: "mariellen-vaatehuone", name: "Mariellen Vaatehuone", town: "enontekio", hasOnlineStore: false, hasPhysicalStore: true },
-  { slug: "lahjapuoti-tiinuska", name: "Lahjapuoti Tiinuska", town: "rovaniemi", hasOnlineStore: true, hasPhysicalStore: true },
+  { slug: "lahjapuoti-tiinuska", name: "Lahjapuoti Tiinuska", town: "rovaniemi", hasOnlineStore: true, hasPhysicalStore: true, shipsTo: "fi-ask" },
 ]
 
 export const TOWN_NAMES: Record<Lang, Record<TownId, string>> = {

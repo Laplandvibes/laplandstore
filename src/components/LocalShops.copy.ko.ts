@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: '전체 부티크 목록 보기',
   onlineBadge: '온라인',
   physicalBadge: '오프라인',
+  fiOnly: '핀란드 내에서만 배송',
+  fiAsk: '핀란드 내 배송, 해외는 별도 협의',
   ctaHeading: '라플란드에서 상점이나 온라인 상점을 운영하시나요?',
   ctaBody: 'LaplandStore.fi 등재는 라플란드 사업자 모두에게 무료입니다.',
   ctaButton: '문의하기 →',

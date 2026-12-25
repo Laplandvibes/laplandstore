@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Bekijk de volledige boetiekgids',
   onlineBadge: 'ONLINE',
   physicalBadge: 'IN DE WINKEL',
+  fiOnly: 'Verzending alleen binnen Finland',
+  fiAsk: 'Verzending binnen Finland, naar het buitenland in overleg',
   ctaHeading: 'Heeft u een winkel of online winkel in Lapland?',
   ctaBody: 'Vermelding op LaplandStore.fi is gratis voor alle Lapland-ondernemers.',
   ctaButton: 'Neem contact op →',

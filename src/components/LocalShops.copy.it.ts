@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Vedi la directory completa delle boutique',
   onlineBadge: 'ONLINE',
   physicalBadge: 'IN NEGOZIO',
+  fiOnly: 'Spedizione solo in Finlandia',
+  fiAsk: 'Spedizione in Finlandia, all’estero previo accordo',
   ctaHeading: 'Gestisce un negozio o un negozio online in Lapponia?',
   ctaBody: 'L\'inserimento su LaplandStore.fi è gratuito per tutti gli imprenditori della Lapponia.',
   ctaButton: 'Contattaci →',

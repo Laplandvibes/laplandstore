@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Ver o diretório completo de boutiques',
   onlineBadge: 'ONLINE',
   physicalBadge: 'NA LOJA',
+  fiOnly: 'Envio somente dentro da Finlândia',
+  fiAsk: 'Envio dentro da Finlândia, para o exterior a combinar',
   ctaHeading: 'Você administra uma loja ou loja online na Lapônia?',
   ctaBody: 'O cadastro no LaplandStore.fi é gratuito para todos os empreendedores da Lapônia.',
   ctaButton: 'Entrar em contato →',

@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'ブティック一覧をすべて見る',
   onlineBadge: 'オンライン',
   physicalBadge: '実店舗',
+  fiOnly: 'フィンランド国内のみ配送',
+  fiAsk: 'フィンランド国内に配送、海外は要相談',
   ctaHeading: 'ラップランドで店舗やオンラインショップを運営していますか？',
   ctaBody: 'LaplandStore.fiへの掲載は、ラップランドの事業者の方には無料です。',
   ctaButton: 'お問い合わせ →',

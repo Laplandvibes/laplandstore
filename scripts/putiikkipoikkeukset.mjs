@@ -14,12 +14,18 @@ export const EI_LISTALLA = {
   'utsjoki-handicraft': 'Utsjoki Handicraft',
 }
 
-/** Liikkeen omalta sivulta luettu tieto, joka poikkeaa laplandgiftsin listasta. */
+/**
+ * Liikkeen omalta sivulta luettu tieto, joka poikkeaa laplandgiftsin listasta tai puuttuu siitä.
+ * shipsTo vain, kun verkkokaupan omat ehdot rajaavat toimituksen: 'fi' = vain Suomeen,
+ * 'fi-ask' = Suomeen, ulkomaille erikseen sopimalla.
+ */
 export const TARKENNUKSET = {
   // Nimi christmashousesanta.fi:n mukaan. Christmas House Shop on Pajakylän toinen liike.
   'christmas-house-shop': { name: 'Christmas House Santa’s Gift Shop' },
-  // Verkkokauppa siida.fi/museokauppa, toimitus Suomeen.
-  'siida-shop': { hasOnlineStore: true },
+  // Verkkokauppa siida.fi/museokauppa. Toimitusehdot: tuotteita voi tilata vain Suomeen.
+  'siida-shop': { hasOnlineStore: true, shipsTo: 'fi' },
   // Verkkokauppa kuukkeli.org, toimitus postitse.
   'kuukkeli-shop': { hasOnlineStore: true },
+  // tiinuska.fi, toimitusehdot: vain Manner-Suomeen, erikseen sopimalla myös ulkomaille.
+  'lahjapuoti-tiinuska': { shipsTo: 'fi-ask' },
 }

@@ -17,10 +17,10 @@ import { useCopy } from '../i18n/useCopy';
  * sivu lupasi "16 verifioitua putiikkia" kun niitä oli 15, ja kolme listausta
  * oli kuollut kuukausia (yksi domain oli myynnissä GoDaddyssa).
  *
- * 🔴 Kortti näyttää VAIN nimen, paikkakunnan ja myyntikanavan. Kuvaukset
- * asuvat giftsissä, jottei sama teksti ole kahdella domainilla: se olisi
- * duplikaattisisältöä ja söisi storen oman sijoituksen. Storen tehtävä on
- * ohjata hakemistoon, ei toistaa sitä.
+ * 🔴 Kortti näyttää VAIN nimen, paikkakunnan, myyntikanavan ja verkkokaupan
+ * toimitusrajan, jos sellainen on. Kuvaukset asuvat giftsissä, jottei sama
+ * teksti ole kahdella domainilla: se olisi duplikaattisisältöä ja söisi storen
+ * oman sijoituksen. Storen tehtävä on ohjata hakemistoon, ei toistaa sitä.
  *
  * 🔴 Uloslinkitys yrityksen omille sivuille tapahtuu giftsin putiikkisivulla,
  * jolloin se on mitattavissa yhdessä paikassa eikä UTM-parametreja tarvitse
@@ -32,16 +32,18 @@ function BoutiqueCard({
   lang,
   onlineBadge,
   physicalBadge,
+  shipping,
 }: {
   boutique: StoreBoutique;
   lang: Lang;
   onlineBadge: string;
   physicalBadge: string;
+  shipping?: string;
 }) {
   return (
     <a
       href={giftsBoutiqueUrl(boutique.slug, lang)}
-      className="group flex flex-col justify-between gap-2 rounded-2xl bg-white p-4 shadow-sm transition-shadow hover:shadow-md min-h-[7rem]"
+      className="group flex flex-col gap-6 rounded-2xl bg-white p-4 shadow-sm transition-shadow hover:shadow-md min-h-[7rem]"
     >
       <div className="flex flex-wrap gap-1">
         {boutique.hasOnlineStore && (
@@ -66,6 +68,8 @@ function BoutiqueCard({
         <p className="mt-0.5 text-xs text-warm-gray">
           {paikkateksti(boutique, TOWN_NAMES[lang])}
         </p>
+        {/* Vain, jos verkkokaupan omat ehdot rajaavat toimituksen (scripts/putiikkipoikkeukset.mjs). */}
+        {shipping && <p className="mt-0.5 text-xs text-night [text-wrap:balance] [&:lang(ja)]:[word-break:auto-phrase] [&:lang(ko)]:[word-break:keep-all]">{shipping}</p>}
       </div>
     </a>
   );
@@ -98,6 +102,7 @@ export default function LocalShops() {
   // tietää: saanko tämän kotiin, vai onko mentävä paikalle.
   const online = BOUTIQUES.filter((b) => b.hasOnlineStore);
   const physicalOnly = BOUTIQUES.filter((b) => b.hasPhysicalStore && !b.hasOnlineStore);
+  const shipping = { fi: t.fiOnly, 'fi-ask': t.fiAsk };
 
   return (
     <section id="putiikit" className="bg-cream px-4 py-20">
@@ -130,6 +135,7 @@ export default function LocalShops() {
                   lang={lang}
                   onlineBadge={t.onlineBadge}
                   physicalBadge={t.physicalBadge}
+                  shipping={b.shipsTo && shipping[b.shipsTo]}
                 />
               ))}
             </div>

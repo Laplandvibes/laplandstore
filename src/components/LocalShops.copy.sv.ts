@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Se hela butikskatalogen',
   onlineBadge: 'ONLINE',
   physicalBadge: 'I BUTIK',
+  fiOnly: 'Frakt endast inom Finland',
+  fiAsk: 'Frakt inom Finland, utomlands enligt överenskommelse',
   ctaHeading: 'Driver du en butik eller webbutik i Lappland?',
   ctaBody: 'Att listas på LaplandStore.fi är gratis för alla företagare i Lappland.',
   ctaButton: 'Ta kontakt →',

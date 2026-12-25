@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Katso koko putiikkihakemisto',
   onlineBadge: 'VERKKOKAUPPA',
   physicalBadge: 'KIVIJALKA',
+  fiOnly: 'Toimitus vain Suomeen',
+  fiAsk: 'Toimitus Suomeen, ulkomaille sopimalla',
   ctaHeading: 'Omistatko lappilaisen kaupan tai verkkokaupan?',
   ctaBody: 'Listaus LaplandStore.fi-sivustolla on ilmainen kaikille lappilaisille yrittäjille.',
   ctaButton: 'Ota yhteyttä →',

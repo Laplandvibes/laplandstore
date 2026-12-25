@@ -11,6 +11,8 @@ const copy: CopyShape = {
   directoryCta: 'Voir l’annuaire complet des boutiques',
   onlineBadge: 'EN LIGNE',
   physicalBadge: 'EN MAGASIN',
+  fiOnly: 'Livraison en Finlande uniquement',
+  fiAsk: 'Livraison en Finlande, à l’étranger sur accord préalable',
   ctaHeading: 'Vous gérez un commerce ou une boutique en ligne en Laponie ?',
   ctaBody: "L'inscription sur LaplandStore.fi est gratuite pour tous les entrepreneurs de Laponie.",
   ctaButton: 'Nous contacter →',
