@@ -1,5 +1,6 @@
 import { Store, ArrowRight } from 'lucide-react';
 import { useLang, type Lang } from '../lang';
+import { sisterHref } from '../lib/sisterHref';
 
 /**
  * Cross-link to laplandgifts.com, the network's online shop.
@@ -175,7 +176,7 @@ export default function GiftsHubBanner() {
               {t.body}
             </p>
             <a
-              href="https://laplandgifts.com"
+              href={sisterHref('https://laplandgifts.com', lang)}
               target="_blank"
               rel="noopener"
               className="group mt-7 inline-flex items-center gap-2 px-7 py-3.5 bg-[#DB2777] text-white font-bold rounded-full hover:bg-[#DB2777] transition-colors shadow-[0_14px_30px_-12px_rgba(236,72,153,0.8)] whitespace-nowrap min-h-[44px]"
@@ -190,7 +191,7 @@ export default function GiftsHubBanner() {
               vähän valoja päälle"). A capture of our own site is a new asset, so the
               one-image-one-site rule is not touched. Same idiom as the app promo's phone. */}
           <a
-            href="https://laplandgifts.com"
+            href={sisterHref('https://laplandgifts.com', lang)}
             target="_blank"
             rel="noopener"
             aria-label={t.cta}
