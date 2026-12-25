@@ -28,8 +28,13 @@ for (const file of files(DIST)) {
   let html = readFileSync(file, 'utf-8');
   html = html.replace(/<script[^>]*data-lv-sivu-ld[^>]*>[\s\S]*?<\/script>\s*/g, '');
   const ogAlt = (page.hero.alt[lang] || page.hero.alt.en || '') + ' #LAPLANDSTORE';
-  html = html.replace(/(<meta\s+property="og:image:alt"[^>]*content=")[^"]*(")/i, (m, a, b) => a + ogAlt.replace(/"/g, '&quot;') + b);
-  html = html.replace(/(<meta\s+name="twitter:image:alt"[^>]*content=")[^"]*(")/i, (m, a, b) => a + ogAlt.replace(/"/g, '&quot;') + b);
+  const asetaTaiLisaa = (attr, key, sisalto) => {
+    const re = new RegExp('(<meta\\s+' + attr + '="' + key + '"[^>]*content=")[^"]*(")', 'i');
+    if (re.test(html)) html = html.replace(re, (m, a, b) => a + sisalto + b);
+    else html = html.replace('</head>', `    <meta ${attr}="${key}" content="${sisalto}" />\n  </head>`);
+  };
+  asetaTaiLisaa('property', 'og:image:alt', ogAlt.replace(/"/g, '&quot;'));
+  asetaTaiLisaa('name', 'twitter:image:alt', ogAlt.replace(/"/g, '&quot;'));
   const scripts = [];
   const prefix = PFX[lang] ? `/${PFX[lang]}` : '';
   const pageUrl = `${SITE}${prefix}${logical === '/' ? '/' : logical + '/'}`;
