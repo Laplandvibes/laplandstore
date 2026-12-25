@@ -28,7 +28,7 @@ export interface UiCopy {
 export const UI: Record<Lang, UiCopy> = {
   en: {
     navHome: 'Shops', navTowns: 'Towns', navTopics: 'Topics',
-    topics: { puukko: 'Puukko knife', kuksa: 'Kuksa cup', saam: 'Sámi handicraft', taljat: 'Reindeer hides and antler', pajat: 'Craft workshops' },
+    topics: { puukko: 'Puukko knife', kuksa: 'Kuksa cup', saam: 'Sámi handicrafts', taljat: 'Reindeer hides and antlers', pajat: 'Craft workshops' },
     heroCta: 'Choose a town', heroCta2: 'Browse by item', heroCtaPage: 'See the shops',
     myy: 'Sells', tekee: 'Maker', matka: 'Location', open: 'Open', hours: 'Opening hours',
     faqTitle: 'Frequently asked questions', creditsTitle: 'Photo credits',
@@ -79,11 +79,11 @@ export const UI: Record<Lang, UiCopy> = {
   es: {
     navHome: 'Tiendas', navTowns: 'Localidades', navTopics: 'Temas',
     topics: { puukko: 'Cuchillo puukko', kuksa: 'Taza kuksa', saam: 'Artesanía sami', taljat: 'Pieles y astas de reno', pajat: 'Talleres artesanos' },
-    heroCta: 'Elige una localidad', heroCta2: 'Buscar por objeto', heroCtaPage: 'Ver las tiendas',
+    heroCta: 'Elija una localidad', heroCta2: 'Buscar por objeto', heroCtaPage: 'Ver las tiendas',
     myy: 'Vende', tekee: 'Fabricante', matka: 'Ubicación', open: 'Abrir', hours: 'Horario',
     faqTitle: 'Preguntas frecuentes', creditsTitle: 'Créditos de las fotos',
     viewShop: 'Ver la tienda', townPage: 'Abrir la página de la localidad', backHome: 'Volver a la página de inicio',
-    notFoundTitle: 'Página no encontrada', notFoundBody: 'La página que buscas no existe. El directorio de tiendas empieza en la página de inicio.',
+    notFoundTitle: 'Página no encontrada', notFoundBody: 'La página que busca no existe. El directorio de tiendas empieza en la página de inicio.',
     skipLink: 'Ir al contenido',
   },
   'pt-BR': {
@@ -98,11 +98,11 @@ export const UI: Record<Lang, UiCopy> = {
   },
   nl: {
     navHome: 'Winkels', navTowns: 'Plaatsen', navTopics: 'Onderwerpen',
-    topics: { puukko: 'Puukko-mes', kuksa: 'Kuksa-beker', saam: 'Sami-handwerk', taljat: 'Rendierhuiden en gewei', pajat: 'Ambachtelijke werkplaatsen' },
+    topics: { puukko: 'Puukko-mes', kuksa: 'Kuksa-beker', saam: 'Sámi-handwerk', taljat: 'Rendierhuiden en gewei', pajat: 'Ambachtelijke werkplaatsen' },
     heroCta: 'Kies een plaats', heroCta2: 'Zoek op voorwerp', heroCtaPage: 'Bekijk de winkels',
     myy: 'Verkoopt', tekee: 'Maker', matka: 'Locatie', open: 'Openen', hours: 'Openingstijden',
     faqTitle: 'Veelgestelde vragen', creditsTitle: 'Fotocredits',
-    viewShop: 'Bekijk winkel', townPage: 'Open de plaats-pagina', backHome: 'Terug naar de startpagina',
+    viewShop: 'Bekijk de winkel', townPage: 'Open de pagina van de plaats', backHome: 'Terug naar de startpagina',
     notFoundTitle: 'Pagina niet gevonden', notFoundBody: 'De pagina die u zoekt bestaat niet. De winkelgids begint op de startpagina.',
     skipLink: 'Naar de inhoud',
   },

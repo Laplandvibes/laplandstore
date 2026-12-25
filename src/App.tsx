@@ -25,16 +25,16 @@ import NotFound from './pages/NotFound';
 const NOTE: Record<Lang, string> = {
   en: 'Shop details were read from the shops’ own pages on 24–25 December 2026. Independently maintained by LaPeso Oy.',
   fi: 'Putiikkien tiedot on luettu liikkeiden omilta sivuilta 24.–25.12.2026. Sivustoa ylläpitää itsenäisesti LaPeso Oy.',
-  de: 'Die Ladenangaben stammen von den eigenen Seiten der Läden und wurden am 24.–25.12.2026 gelesen. Unabhängig betreut von LaPeso Oy.',
-  fr: 'Les informations sur les boutiques ont été lues sur leurs propres pages les 24 et 25 décembre 2026. Édité de façon indépendante par LaPeso Oy.',
-  it: 'Le informazioni sulle botteghe sono state lette dalle loro pagine il 24–25 dicembre 2026. Gestito in modo indipendente da LaPeso Oy.',
-  es: 'Los datos de las tiendas se leyeron en sus propias páginas el 24 y 25 de diciembre de 2026. Mantenido de forma independiente por LaPeso Oy.',
-  'pt-BR': 'Os dados das lojas foram lidos nas próprias páginas delas em 24 e 25 de dezembro de 2026. Mantido de forma independente pela LaPeso Oy.',
-  nl: 'De winkelgegevens zijn op 24 en 25 december 2026 gelezen op de eigen pagina’s van de winkels. Onafhankelijk beheerd door LaPeso Oy.',
-  sv: 'Butiksuppgifterna lästes på butikernas egna sidor den 24–25 december 2026. Oberoende drivet av LaPeso Oy.',
-  ja: '店舗情報は2026年12月24–25日に各店舗の公式ページから確認しました。LaPeso Oy が独立して運営しています。',
+  de: 'Die Ladenangaben stammen von den eigenen Seiten der Läden und wurden am 24. und 25.12.2026 gelesen. Unabhängig betreut von LaPeso Oy.',
+  fr: 'Les informations sur les boutiques ont été recueillies sur les pages des boutiques les 24 et 25 décembre 2026. Publié de manière indépendante par LaPeso Oy.',
+  it: 'Le informazioni sulle botteghe sono state lette dalle loro pagine il 24 e 25 dicembre 2026. Gestito in modo indipendente da LaPeso Oy.',
+  es: 'Los datos de las tiendas se tomaron de las páginas propias de las tiendas los días 24 y 25 de diciembre de 2026. Gestionado de forma independiente por LaPeso Oy.',
+  'pt-BR': 'Os dados das lojas foram obtidos nas páginas das próprias lojas nos dias 24 e 25 de dezembro de 2026. Mantido de forma independente pela LaPeso Oy.',
+  nl: 'De winkelgegevens zijn op 24 en 25 december 2026 gehaald van de eigen pagina’s van de winkels. Onafhankelijk beheerd door LaPeso Oy.',
+  sv: 'Butiksuppgifterna hämtades från butikernas egna sidor den 24 och 25 december 2026. Oberoende driven av LaPeso Oy.',
+  ja: '店舗情報は2026年12月24日〜25日に各店舗の公式ページから確認しました。LaPeso Oy が独立して運営しています。',
   ko: '매장 정보는 2026년 12월 24–25일에 각 매장의 공식 페이지에서 확인했습니다. LaPeso Oy가 독립적으로 운영합니다.',
-  'zh-CN': '店铺信息于2026年12月24–25日查阅自各店铺自己的页面。由 LaPeso Oy 独立运营。',
+  'zh-CN': '店铺信息于2026年12月24日至25日根据各店铺自己的页面整理。由 LaPeso Oy 独立运营。',
 };
 
 const ABOUT_BODY: Record<Lang, string> = {
