@@ -37,6 +37,21 @@ const NOTE: Record<Lang, string> = {
   'zh-CN': '店铺信息于2026年12月24–25日查阅自各店铺自己的页面。由 LaPeso Oy 独立运营。',
 };
 
+const ABOUT_BODY: Record<Lang, string> = {
+  en: 'A travel guide to Finnish Lapland. We tell you where our information comes from.',
+  fi: 'Suomen Lapin matkaopas. Kerromme, mistä tietomme ovat.',
+  de: 'Ein Reiseführer für Finnisch-Lappland. Wir sagen Ihnen, woher unsere Angaben stammen.',
+  fr: 'Un guide de voyage pour la Laponie finlandaise. Nous indiquons nos sources.',
+  it: 'Una guida di viaggio per la Lapponia finlandese. Diciamo da dove vengono le nostre informazioni.',
+  es: 'Una guía de viaje de la Laponia finlandesa. Le contamos de dónde sale nuestra información.',
+  'pt-BR': 'Um guia de viagem da Lapônia finlandesa. Contamos de onde vêm nossas informações.',
+  nl: 'Een reisgids voor Fins Lapland. We vertellen waar onze informatie vandaan komt.',
+  sv: 'En reseguide till finska Lappland. Vi berättar var vår information kommer från.',
+  ja: 'フィンランド・ラップランドの旅行ガイド。情報の出典を明記しています。',
+  ko: '핀란드 라플란드 여행 가이드입니다. 정보의 출처를 밝힙니다.',
+  'zh-CN': '芬兰拉普兰旅行指南。我们说明信息来源。',
+};
+
 const TOPIC_PAGES: { key: TopicKey; page: string }[] = [
   { key: 'puukko', page: 'puukko' }, { key: 'kuksa', page: 'kuksa' }, { key: 'saam', page: 'saamenkasityo' },
   { key: 'taljat', page: 'taljat-ja-sarvi' }, { key: 'pajat', page: 'pajat' },
@@ -65,7 +80,7 @@ function FooterWithProps({ lang }: { lang: Lang }) {
       pillarLinks={pillars}
       editorialNote={NOTE[lang]}
       legalPaths={{ privacy: '/privacy', cookie: '/cookie-policy', terms: '/terms' }}
-      dict={footerDict(lang)}
+      dict={{ ...footerDict(lang), about: { ...footerDict(lang).about, body: ABOUT_BODY[lang] } }}
     />
   );
 }

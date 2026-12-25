@@ -29,13 +29,15 @@ function Paikkakortti({
   const cls = `ev-kortti store-kortti${wide ? ' store-kortti--levea' : ''}${img ? ' store-kortti--kuvalla' : ''}`;
   return (
     <article id={p.id} className={cls}>
-      {img && (
-        <div className="ev-kortti-kuva">
-          <img src={img.src} alt={img.alt[lang] || img.alt.en || ''} loading="lazy" decoding="async" width={1000} height={667} />
-        </div>
-      )}
       <div className="ev-kortti-sisus">
-        <h3>{p.h3}</h3>
+        <div className="store-kortti-yla">
+          {img && (
+            <div className="store-kortti-pikkukuva">
+              <img src={img.src} alt={img.alt[lang] || img.alt.en || ''} loading="eager" decoding="async" width={1000} height={667} />
+            </div>
+          )}
+          <h3>{p.h3}</h3>
+        </div>
         {(p.kappaleet ?? []).map((t, i) => <RichText key={i} text={t} className="store-kp" />)}
         {k && (
           <dl className="store-tiedot">
