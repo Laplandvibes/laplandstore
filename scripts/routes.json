@@ -1,16 +1,170 @@
 [
   {
     "path": "/",
-    "fallbackTitle": "Lapland Shops and Crafts from Rovaniemi to Inari",
-    "fallbackDescription": "A curated directory of Lapland boutiques from Rovaniemi to Inari, with crafts, jewellery, reindeer antler, ceramics and Lapland delicacies. Some ship to you.",
-    "harvestFiles": [
-      "src/pages/Home.tsx",
-      "src/components/Hero.copy.{lang}.ts",
-      "src/components/WhyBuyFromUs.tsx",
-      "src/components/ArtisanStory.tsx",
-      "src/components/LocalShops.copy.{lang}.ts",
-      "src/components/FAQ.tsx"
-    ]
+    "fallbackTitle": "Lapland shops and crafts, town by town",
+    "fallbackDescription": "Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/etusivu.json",
+      "key": "etusivu",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8
+  },
+  {
+    "path": "/rovaniemi/",
+    "fallbackTitle": "Rovaniemi shopping, from malls to craft workshops",
+    "fallbackDescription": "Where to buy a knife from the workshop, a reindeer leather bag from its maker or the winter clothes you forgot. Nine places to shop in Rovaniemi.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/rovaniemi.json",
+      "key": "rovaniemi",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/rovaniemi.jpg"
+  },
+  {
+    "path": "/santa-claus-village/",
+    "fallbackTitle": "Santa Claus Village shops and what to buy in them",
+    "fallbackDescription": "Which Santa Claus Village shops engrave names for free, who makes their own products and where to get an Arctic Circle certificate. Six shops, one walk.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/pajakyla.json",
+      "key": "pajakyla",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/santa-claus-village.jpg"
+  },
+  {
+    "path": "/levi/",
+    "fallbackTitle": "Shops in Levi for souvenirs, clothes and groceries",
+    "fallbackDescription": "Where in Levi to find a warm coat, an engraved gift, groceries for the cabin and a place to leave your bags on the last day. Five shops in the village.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/levi.json",
+      "key": "levi",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/levi.jpg"
+  },
+  {
+    "path": "/yllas/",
+    "fallbackTitle": "Ylläs shops in Äkäslompolo and Ylläsjärvi",
+    "fallbackDescription": "Ylläs has two villages, each with its own shops. Where to find handicrafts, a lamp made of old pine, groceries and gifts without driving round the fell.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/yllas.json",
+      "key": "yllas",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/yllas.jpg"
+  },
+  {
+    "path": "/saariselka/",
+    "fallbackTitle": "Saariselkä shops in the village and on the fell",
+    "fallbackDescription": "Berry jam, fresh bread, a gift shop on top of Kaunispää fell and a family farm where Granny knits. Four places to shop and how to reach them.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/saariselka.json",
+      "key": "saariselka",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/saariselka.jpg"
+  },
+  {
+    "path": "/inari/",
+    "fallbackTitle": "Inari shops, silversmiths and Sámi handicrafts",
+    "fallbackDescription": "In Inari you can buy jewellery from the smith and Sámi handicrafts from a shop that knows its makers. Four places, in the order we would visit them.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/inari.json",
+      "key": "inari",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/inari.jpg"
+  },
+  {
+    "path": "/sami-handicraft/",
+    "fallbackTitle": "Sámi handicrafts, the Duodji mark and where to buy",
+    "fallbackDescription": "What the Sámi Duodji and Sámi Made marks tell you, what to ask the seller, and where in Lapland to buy handicrafts and jewellery made by Sámi people.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/saamenkasityo.json",
+      "key": "saamenkasityo",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/sami-handicraft.jpg"
+  },
+  {
+    "path": "/puukko/",
+    "fallbackTitle": "Puukko knives from Lapland and where to buy one",
+    "fallbackDescription": "How a puukko differs from a leuku, where the name on the blade is free, three knife makers in Lapland and how to pack a knife when you fly.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/puukko.json",
+      "key": "puukko",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/puukko.jpg"
+  },
+  {
+    "path": "/kuksa/",
+    "fallbackTitle": "Kuksa cup care and where to buy one in Lapland",
+    "fallbackDescription": "How to prepare a new kuksa with coffee, why you should never use washing-up liquid, and where in Lapland to buy one with your name on it.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/kuksa.json",
+      "key": "kuksa",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/kuksa.jpg"
+  },
+  {
+    "path": "/reindeer-hides-and-antler/",
+    "fallbackTitle": "Reindeer hide and antler, care and where to buy",
+    "fallbackDescription": "Why a reindeer hide sheds, how to vacuum it, and where in Lapland to buy a hide or a piece of antler jewellery straight from the maker.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/taljat-ja-sarvi.json",
+      "key": "taljat-ja-sarvi",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/reindeer-hides-and-antler.jpg"
+  },
+  {
+    "path": "/workshops/",
+    "fallbackTitle": "Craft workshops in Lapland you can visit",
+    "fallbackDescription": "Four workshops in Rovaniemi, Inari and Hetta where you can see where a knife or a silver brooch is made, and one where you make the souvenir yourself.",
+    "harvestRecord": {
+      "file": "src/locales/{lang}/pajat.json",
+      "key": "pajat",
+      "mode": "jsonFile"
+    },
+    "harvestBudget": 6000,
+    "harvestMaxParas": 400,
+    "harvestMinLen": 8,
+    "ogImage": "/og/workshops.jpg"
   },
   {
     "path": "/privacy",

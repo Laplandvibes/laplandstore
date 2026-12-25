@@ -1,0 +1,106 @@
+{
+"title": "Puukko de Laponia, el cuchillo finlandés y dónde comprarlo",
+"kuvaus": "En qué se diferencian el puukko y el leuku, dónde graban gratis el nombre, tres fabricantes de Laponia y en qué maleta va el cuchillo al viajar en avión.",
+"h1": "Puukko de Laponia, para regalar y para usar",
+"johdanto": "Un buen puukko, el cuchillo finlandés, es un regalo que se seguirá usando dentro de diez años. Le contamos cuándo necesita un puukko y cuándo un leuku, más grande y más ancho, dónde le graban gratis el nombre en la hoja y cómo viaja el cuchillo a casa. Para comprar hemos elegido tres marcas de cuchillos de Laponia.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko o leuku",
+"kappaleet": [
+"El puukko sirve para tallar. Es pequeño, preciso y de hoja fina, y con él se hacen tanto las virutas para encender el fuego como el palo para asar una salchicha. El leuku es el cuchillo grande de los criadores de renos de Laponia y se usa más bien como una hachuela, es decir, para cortar ramas y trocear carne. El ángulo de su filo es mayor, por lo que se presta mal a la talla fina. Por eso los criadores de renos han llevado tradicionalmente los dos al cinto. El leuku pequeño de recuerdo se queda a medio camino, porque es demasiado ligero para dar golpes y demasiado ancho para tallar. Si va a comprar un solo cuchillo y no vive en el bosque, elija un puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Pruébelo en la mano antes de elegir",
+"kappaleet": [
+"Agarre el mango como si fuera a trabajar. Todos los dedos tienen que caber en él. Saque el puukko de la funda y vuelva a meterlo, porque debe quedar bien sujeto. El platero de Samekki cuenta que el puukko sami se hace para que encaje en la funda con un chasquido, ya que perderlo en plena naturaleza sería una gran pérdida. En Laponia verá mangos de abedul rizado y de asta de reno, y cada pieza tiene un aspecto distinto."
+]
+},
+{
+"id": "tekijat",
+"h2": "Tres fabricantes de Laponia",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Venga aquí si quiere ver dónde nace su cuchillo. Los puukkos y las navajas se hacen en el taller de la casa, que se puede visitar en días laborables. La navaja es el regalo más fácil, porque cabe en el bolsillo. Los puukkos de maestro con grabados cuestan unos 700 euros en la tienda online y son más una compra para coleccionistas que para pescadores."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y joyas de asta de reno",
+"tekee": "Se hace en su propio taller",
+"matka": "Cerca del centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo y Levi",
+"kappaleet": [
+"El punto fuerte de Wood Jewel es el puukko de uso a un precio razonable. La empresa dice que diseña sus puukkos ante todo para usarlos, y de su producto principal hace unas 50.000 unidades al año. El nombre en la hoja no tiene coste adicional. El taller está en Kolari, pero a la mayoría le quedan más cerca las tiendas de [Levi](/es/levi/) y [Äkäslompolo](/es/yllas/)."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y piezas de asta de reno",
+"tekee": "Se hace en su propio taller de Kolari",
+"matka": "En la calle peatonal del centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi y el Círculo Polar",
+"kappaleet": [
+"En Marttiini hay bajo un mismo techo puukkos, leukus, cuchillos para filetear y afiladores. Las tiendas tienen también artículos de segunda calidad, así que pida que se los enseñen y valore usted el defecto. El grabado está incluido en el precio en todas las tiendas propias de la marca."
+],
+"kortti": {
+"myy": "Puukkos, leukus y cuchillos de cocina",
+"tekee": "Marca propia de cuchillos, sin taller en la tienda",
+"matka": "En el centro de Rovaniemi y en el Pueblo de Papá Noel",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "En el avión, el puukko va en la bodega",
+"kappaleet": [
+"Finavia, que gestiona los aeropuertos de Finlandia, indica que todos los cuchillos deben ir en el equipaje facturado. Por tanto, si vuela solo con equipaje de mano, no puede llevarse un puukko. En ese caso, pida a la tienda que se lo envíe. Los tres fabricantes mandan pedidos fuera de Finlandia, pero los países y los gastos varían. Compruebe además las normas de su país sobre llevar cuchillos antes de metérselo en el bolsillo en casa."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Antes del viaje puede comparar con calma los modelos de Marttiini también en [Lapland Gifts](https://laplandgifts.com/es/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/es/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Para qué sirve un puukko?",
+"vastaus": "Para tallar madera, preparar comida al aire libre, limpiar pescado y cualquier tarea pequeña que pida una hoja corta y afilada."
+},
+{
+"id": "k2",
+"kysymys": "¿En qué se diferencian un puukko y un leuku?",
+"vastaus": "En el tamaño y en el uso. El puukko es un cuchillo pequeño para tallar. El leuku es grande y ancho, y sirve para cortar ramas y trocear carne."
+},
+{
+"id": "k3",
+"kysymys": "¿Se puede llevar un puukko en el avión?",
+"vastaus": "En la cabina, no. Métalo en el equipaje facturado, dentro de su funda."
+},
+{
+"id": "k4",
+"kysymys": "¿Dónde comprar un puukko con mi nombre?",
+"vastaus": "Wood Jewel y Marttiini graban gratis el nombre en la hoja a quien compra. Cuente con un rato de espera si hay mucha gente en la tienda."
+}
+]
+}

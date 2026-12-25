@@ -1,0 +1,175 @@
+{
+"title": "Boutiques et artisanat de Laponie, ville par ville",
+"kuvaus": "Où acheter en Laponie un couteau, une kuksa, de l’artisanat sâme ou un pull en laine. Qui fabrique, qui revend et comment s’y rendre.",
+"h1": "Boutiques et artisanat de Laponie",
+"johdanto": "Le même souvenir se vend partout en Laponie, et la boutique de la personne qui l’a fabriqué passe facilement inaperçue. Nous avons réuni des adresses de Rovaniemi à Inari et nous indiquons pour chacune si elle fabrique ses produits. Choisissez la ville où vous êtes, ou l’objet que vous cherchez.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Choisir une ville",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"Trois centres commerciaux, un atelier de couteaux et les créatrices de sacs en cuir de renne, le tout dans une seule ville. On y trouve des cadeaux, mais aussi les bottes d’hiver oubliées à la maison."
+],
+"linkki": "/fr/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Village du Père Noël",
+"kappaleet": [
+"Six boutiques tout près du cercle polaire. Deux d’entre elles inscrivent un nom sur votre cadeau sans supplément."
+],
+"linkki": "/fr/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"Tout se fait à pied. Couteaux, doudounes, courses et consigne à bagages se trouvent dans le centre."
+],
+"linkki": "/fr/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Deux villages, et c’est à Äkäslompolo que l’on fait ses achats. Trois adresses vendent de l’artisanat le long d’une même route."
+],
+"linkki": "/fr/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"De la confiture de baies au village, des moufles au sommet et un pull en laine dans une ferme familiale."
+],
+"linkki": "/fr/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Inari",
+"kappaleet": [
+"La meilleure adresse du Nord pour l’artisanat et les bijoux sâmes. Dans deux des boutiques, les bijoux sont fabriqués sur place."
+],
+"linkki": "/fr/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "D’autres arrêts qui valent le détour en Laponie",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Colline Pentik, Posio",
+"kappaleet": [
+"À Posio, à côté de l’usine de céramique, une boutique vend des fins de série, des essais et du second choix. Les amateurs de Pentik ancien y trouvent des tasses des années 1970 et 1980. Le musée de la tasse à café est gratuit, et des galeries vitrées relient les bâtiments. C’est une bonne raison d’aller jusqu’à Posio, même si vos placards sont pleins."
+],
+"kortti": {
+"myy": "Céramique, essais et vaisselle Pentik ancienne",
+"tekee": "Fabriqué à l’usine voisine",
+"matka": "À Posio, à côté de l’usine de céramique",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Cet atelier d’argenterie de Hetta vend des bijoux traditionnels de Laponie et ses propres créations. On y répare et on y polit aussi les bijoux, et il y a un petit musée, que nous décrivons sur la [page des ateliers](/fr/workshops/)."
+],
+"kortti": {
+"myy": "Bijoux en argent, pendentifs en bois de renne et tricots locaux",
+"tekee": "Fabrique ses bijoux",
+"matka": "Au village de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"À la même adresse que Hetta Silver, un magasin de vêtements pour toute la famille. Ce n’est pas une boutique de souvenirs, mais si votre bonnet est resté quelque part en route, vous en trouverez un autre ici. Parmi les marques, Luhta, Nanso et Rukka."
+],
+"kortti": {
+"myy": "Vêtements et accessoires pour toute la famille",
+"tekee": "Vend d’autres marques",
+"matka": "Au village de Hetta, Enontekiö",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"Si vous roulez de Rovaniemi à Levi ou à Ylläs, vous pouvez prendre la route qui longe la rivière Tornionjoki. À Pello, cette maison abrite quatre boutiques avec du Pentik, du Marimekko, du matériel de pêche et de l’artisanat local, et sa Kauppahalli vend des couteaux de cuisine forgés à Pello. Vous pouvez recharger votre voiture pendant vos achats."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, matériel de plein air et artisanat",
+"tekee": "Quatre boutiques, surtout d’autres fabricants",
+"matka": "À Pello, au bord de la rivière Tornionjoki",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Des bénévoles de l’association artistique de Salla tiennent ce café d’art, où les œuvres d’artistes de la commune sont exposées et mises en vente. Vous pouvez vous asseoir et avancer votre propre ouvrage. Personne n’attend de vous que vous achetiez."
+],
+"kortti": {
+"myy": "Art et artisanat de Salla",
+"tekee": "Œuvres des membres de l’association artistique",
+"matka": "Au village de Salla",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Chercher par objet",
+"kappaleet": [
+"Prenez un [puukko](/fr/puukko/) en main avant de l’acheter, et lisez comment l’emballer pour l’avion. Une [kuksa](/fr/kuksa/) neuve se prépare au café. Les labels de l’[artisanat sâme](/fr/sami-handicraft/) ont leur page, et celle des [peaux et bois de renne](/fr/reindeer-hides-and-antler/) donne des conseils d’entretien. Pour voir le travail se faire, commencez par les [ateliers](/fr/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "Comment nous avons choisi les boutiques",
+"kappaleet": [
+"Nous citons les boutiques dont nous avons pu vérifier les informations sur leur propre site ou sur le site officiel de la région. Quand une boutique ne dit pas qui fabrique ses produits, nous le signalons aussi. Nous n’avons pas visité chaque adresse nous-mêmes. En Laponie, les horaires changent avec la saison, c’est pourquoi chaque fiche renvoie aux horaires de la boutique."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si votre voyage est terminé ou votre valise pleine, [Lapland Gifts](https://laplandgifts.com/fr/) montre ce que vous pouvez commander en Laponie et dans le reste de la Finlande.",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/fr/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Que rapporter de Laponie ?",
+"vastaus": "Un objet utile, dont on sait qui l’a fabriqué. Un couteau, une kuksa, des moufles en laine ou une broche en argent durent des années, et une confiture de baies fait plaisir tout de suite. Demandez toujours où l’objet a été fabriqué."
+},
+{
+"id": "k2",
+"kysymys": "Comment savoir si un souvenir a été fabriqué en Laponie ?",
+"vastaus": "Demandez le nom de l’atelier et sa ville. Sur ce site, chaque fiche précise si la boutique fabrique ses produits ou vend le travail d’autres personnes."
+},
+{
+"id": "k3",
+"kysymys": "Où faire ses achats en Laponie ?",
+"vastaus": "C’est à Rovaniemi qu’il y a le plus de boutiques. À Inari, il est plus facile d’acheter là où l’objet est fabriqué."
+}
+]
+}

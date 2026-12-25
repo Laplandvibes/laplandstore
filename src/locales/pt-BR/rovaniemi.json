@@ -1,0 +1,175 @@
+{
+"title": "Compras em Rovaniemi, dos shoppings às oficinas de artesanato",
+"kuvaus": "Onde comprar faca direto da oficina, bolsa de couro de rena com quem faz, lã para tricotar luvas ou roupas de inverno que faltaram. Nove lugares em Rovaniemi.",
+"h1": "Onde fazer compras em Rovaniemi",
+"johdanto": "Em Rovaniemi, dá para visitar no mesmo dia uma oficina de facas, a loja de um museu de arte e três shoppings. Esta página mostra quais lojas vendem peças feitas por elas mesmas e onde comprar botas de inverno quando as suas molharem. As lojas da Vila do Papai Noel têm [uma página só delas](/br/santa-claus-village/), porque até lá se vai de ônibus.",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "Três lojas onde você sabe quem fez",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Johannes Lauri, ourives, abriu uma fábrica de facas na rua Pohjolankatu em 1924, e ainda hoje são feitas facas na mesma rua. Da oficina saem puukkos (as facas finlandesas), canivetes e joias de chifre de rena, e nos dias úteis você pode ver o trabalho antes de comprar. Na kuksa, a caneca de madeira, eles gravam um nome sem custo extra. As luvas e as meias são tricotadas por uma avó da região, então nem elas vêm do atacado. A loja fica em um pátio de antigas casas de troncos, na Pohjolankatu 25, perto do centro."
+],
+"kortti": {
+"myy": "Facas, kuksas e joias de chifre de rena",
+"tekee": "Faz as peças na própria oficina",
+"matka": "Perto do centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, loja de fábrica da Wigel",
+"kappaleet": [
+"Aqui se compra couro de rena que aguenta o uso diário. As bolsas, as carteiras e os acessórios da Wigel são criados e feitos por mãe e filha, Jaana e Taija Aikio. Quem começou o trabalho foi a mãe de Jaana, Anna Wigelius, em Utsjoki, em 1984, e parte dos moldes ainda é dela. Os produtos levam o selo Sámi Made, que indica que o fabricante é sami ou uma empresa de proprietários sami. As prateleiras também têm peças de outros pequenos produtores finlandeses. A loja fica no centro, na Valtakatu 24."
+],
+"kortti": {
+"myy": "Bolsas e carteiras de couro de rena",
+"tekee": "A Wigel faz os próprios artigos de couro",
+"matka": "No centro de Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini no Rinteenkulma",
+"kappaleet": [
+"A Marttiini foi fundada em Rovaniemi em 1928. A loja do centro não é oficina, mas a variedade é grande e o nome é gravado na lâmina de graça na hora da compra. Pergunte também pelas peças de segunda linha, se a faca for para você, e não para presente. A loja fica no shopping Rinteenkulma. A [página do puukko](/br/puukko/) explica como escolher e como transportar a faca."
+],
+"kortti": {
+"myy": "Puukkos, leukus e facas de cozinha",
+"tekee": "Marca própria de facas, sem oficina na loja",
+"matka": "No centro de Rovaniemi e na Vila do Papai Noel",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "Presentes que não têm cara de lembrancinha",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"O centro cultural Korundi abriga um museu de arte, e a loja do museu vende peças de designers do norte. Kaima Design, Lila Design e Sointu Design estão entre eles, então o presente já vem com o nome de quem criou. Veja primeiro a exposição e só depois passe no caixa. O endereço é Lapinkävijäntie 4, e a loja também abre em noites de concerto."
+],
+"kortti": {
+"myy": "Design e arte do norte",
+"tekee": "Vende peças assinadas por designers",
+"matka": "No centro cultural Korundi, em Rovaniemi",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"A Tiinuska vende presentes aos moradores de Rovaniemi desde 1987. Há cartões, presentes para bebês, peles de rena e bonecas da Lapônia, e a segunda loja da Tiinuska só vende produtos Moomin. Os produtos são feitos por outros, e parte deles é artesanato finlandês. A loja fica no térreo do Sampokeskus, na praça central."
+],
+"kortti": {
+"myy": "Presentes, cartões, peles de rena e produtos Moomin",
+"tekee": "Vende produtos de outros fabricantes",
+"matka": "No Sampokeskus, na praça central de Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Loja da Taito Lappi",
+"kappaleet": [
+"Quem tricota fica mais feliz com um novelo do que com luvas prontas. A associação de artesanato Taito Lappi vende fios, kits e padrões da região, e tem tecelagens próprias em Rovaniemi e em Pello. A loja mudou para a Salmenperä 2, então não confie em marcações antigas no mapa. Confira o horário antes de sair, porque ela só abre em parte da semana e faz uma pausa de verão em julho."
+],
+"kortti": {
+"myy": "Fios, kits de artesanato e padrões da região",
+"tekee": "Em parte, a associação tem tecelagens próprias",
+"matka": "Em Rovaniemi",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "Os shoppings ficam quase lado a lado",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"Resolva aqui a parte prática da semana de férias. Sob o mesmo teto estão um K-Supermarket, a Alko (loja estatal de bebidas alcoólicas), os correios, a Partioaitta e a Intersport, além da Marttiini para os presentes. São mais de 30 lojas. No estacionamento, a primeira hora é grátis enquanto o shopping está aberto. O endereço é Koskikatu 25."
+],
+"kortti": {
+"myy": "Mais de 30 lojas, entre elas Marttiini e Partioaitta",
+"tekee": "Shopping center",
+"matka": "No centro de Rovaniemi",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"Venha para cá se a mala ficou pelo caminho. H&M, Lindex, KappAhl e Luhta Brand Store cuidam das roupas, e a Made In Suomi Shop vende produtos criados e fabricados na Finlândia. Na garagem aquecida, o carro fica duas horas de graça. O Revontuli é vizinho do Rinteenkulma, na Koskikatu 27 B."
+],
+"kortti": {
+"myy": "Redes de roupas e a Made In Suomi Shop",
+"tekee": "Shopping center",
+"matka": "No centro de Rovaniemi, ao lado do Rinteenkulma",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"O Sampokeskus informa que até 40% de suas lojas são de empresas locais. Marimekko e Pentik estão aqui, assim como a Tiinuska. O prédio fica na praça central e tem entradas por várias ruas."
+],
+"kortti": {
+"myy": "Mais de 30 lojas e restaurantes, entre eles Marimekko e Pentik",
+"tekee": "Shopping center",
+"matka": "Na praça central de Rovaniemi",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "O trajeto do ônibus 8, do centro à Vila do Papai Noel, e o transporte até o aeroporto estão no [guia de transporte de Rovaniemi](https://laplandtransport.com/br/city/rovaniemi/).",
+"ankkuri": "guia de transporte de Rovaniemi",
+"osoite": "https://laplandtransport.com/br/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Tem shopping em Rovaniemi?",
+"vastaus": "São três, todos no centro. O Rinteenkulma e o Revontuli ficam lado a lado na Koskikatu, e o Sampokeskus fica na praça central."
+},
+{
+"id": "k2",
+"kysymys": "O que comprar em Rovaniemi?",
+"vastaus": "Compre o que é feito na cidade. As facas e as joias de chifre da Lauri saem da própria oficina, e as bolsas de couro de rena da Wigel são feitas à mão em Rovaniemi."
+},
+{
+"id": "k3",
+"kysymys": "Onde comprar roupas de inverno se a mala for extraviada?",
+"vastaus": "O Revontuli tem várias redes de roupas, e a Partioaitta e a Intersport, no Rinteenkulma, vendem equipamento para atividades ao ar livre."
+}
+]
+}

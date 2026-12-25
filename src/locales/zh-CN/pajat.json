@@ -1,0 +1,113 @@
+{
+"title": "拉普兰可以参观的手工坊",
+"kuvaus": "在罗瓦涅米、伊纳里和赫塔的四间工坊，您能看到芬兰小刀和银饰在哪里诞生。另有一间工坊，可以自己动手做纪念品。",
+"h1": "拉普兰敞开大门的手工坊",
+"johdanto": "许多店家都把手工挂在嘴边，愿意让人进去看的却不多。本页只收录自己表示欢迎访客的工坊。没有一家承诺现场演示，所以请先看看，什么时候最可能遇到制作者。",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "罗瓦涅米，刀具与驯鹿角",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Lauri 的工坊加工木头、驯鹿角、银和皮革。普通工作日都欢迎参观，所以请选工作日来。商店周六也开，但那时工坊里可能很安静。可以找 Jouko，这位师傅从 1999 年起就在这里工作。最初的制刀厂毁于拉普兰战争，现在的原木房是 1968 年从 Alanampa 村搬到院子里的。工坊在 Pohjolankatu 街上，离市中心不远。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角首饰",
+"tekee": "在自家工坊制作",
+"matka": "罗瓦涅米市中心附近",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "伊纳里，同村的两位匠人",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Samekki 的工坊在工作日下午对公众开放，Sami Laiti 往往上午就在。如果来得早，请先打电话。除了银，Laiti 也用驯鹿角。请记得，这里是一个人工作的地方。先打个招呼，慢慢看，拍照前先问一声。"
+],
+"kortti": {
+"myy": "银胸针 risku、戒指和其他 duodji",
+"tekee": "银匠亲手制作",
+"matka": "伊纳里村内",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"有时可以在店面这边看金匠工作。Siida 的展览就在马路对面，正好安排在同一趟。不妨问问，哪些首饰里有莱门约基的黄金。"
+],
+"kortti": {
+"myy": "金银首饰，部分使用莱门约基的黄金",
+"tekee": "金匠亲手制作",
+"matka": "伊纳里，Siida 对面",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "赫塔，兼做博物馆的银饰工坊",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"工坊的架子和墙上，摆着约 250 件老工具和日用器物，其中有自制的刨子和村里铁匠锻打的铁器。参观不收门票。工坊自称是埃农泰基厄最老的银饰工坊。有用钝了的芬兰小刀 puukko，就带上，因为这里可以磨小刀和斧头。工坊在赫塔村，地址是 Ruijantie 15。网上没有公布营业时间，远道开车前请先打电话。"
+],
+"kortti": {
+"myy": "银饰、驯鹿角吊坠和本地针织品",
+"tekee": "自家制作首饰",
+"matka": "埃农泰基厄的赫塔村",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "自己动手做纪念品",
+"kappaleet": [
+"Taveämmi 是伊纳里的手工艺人，教大家使用当地的天然材料。两小时里，您会看到材料从哪里采集、怎样处理，并从头到尾完成一件自己的作品。请通过 Visit Inari 预订，因为工坊只在冬季的特定晚上举办。年满 10 岁可以参加，未满 16 岁要有成人陪同。主办方提醒，请带上老花镜。"
+]
+},
+{
+"id": "tavat",
+"h2": "工坊里的礼貌",
+"kappaleet": [
+"工坊不是景点，而是别人工作的地方。没有得到允许，请不要碰工具和没做完的作品。什么都不买，也请感谢对方花的时间。哪怕只买一件小东西，对制作者的帮助也比在社交媒体上发张照片大。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "同样的日子还想参加其他文化活动，请看 [Lapland Activities](https://laplandactivities.fi/cn/categories/culture/)。",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/cn/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "哪些工坊不用预约就能参观？",
+"vastaus": "Lauri、Samekki 和 Inarin Hopea 在营业时间可以直接去。Hetta Silver 请先打电话，Taveämmi 的工坊一定要预约。"
+},
+{
+"id": "k2",
+"kysymys": "在工坊一定能看到手艺人工作吗？",
+"vastaus": "不一定。工作日去机会最大，出发前打个电话，可以免得白跑一趟。"
+}
+]
+}

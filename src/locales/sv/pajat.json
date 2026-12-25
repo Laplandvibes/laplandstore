@@ -1,0 +1,113 @@
+{
+"title": "Verkstäder i Lappland där hantverkarna tar emot besök",
+"kuvaus": "Fyra verkstäder i Rovaniemi, Enare och Hetta där du ser var en kniv eller ett silversmycke blir till, och en workshop där du gör souveniren själv.",
+"h1": "Hantverk i Lappland, verkstäder med öppen dörr",
+"johdanto": "Många butiker talar om hantverk, men få släpper in dig för att titta. Här har vi bara tagit med verkstäder som själva säger att de tar emot besökare. Ingen av dem lovar att du får se arbetet, så läs först när chansen är störst att träffa hantverkaren.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Knivar och horn i Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"I Lauris verkstad arbetar man med trä, horn, silver och läder. Besökare är välkomna på vanliga arbetsdagar, så kom på en vardag. Butiken har öppet även på lördagar, men då kan det vara tyst på verkstadssidan. Fråga efter Jouko, som har arbetat här sedan 1999. Den ursprungliga knivfabriken förstördes i Lapplandskriget, och timmerhuset som står här i dag flyttades hit från byn Alanampa 1968. Verkstaden ligger nära centrum, på Pohjolankatu."
+],
+"kortti": {
+"myy": "Knivar, kuksor och smycken av renhorn",
+"tekee": "Tillverkar själv i egen verkstad",
+"matka": "Nära centrum i Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Två smeder i byn Enare",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Samekkis verkstad är öppen för allmänheten på vardagseftermiddagar, och ofta är Sami Laiti på plats redan på morgonen. Ring om du kommer tidigt. Utöver silver använder Laiti renhorn. Kom ihåg att verkstaden är en enda persons arbetsplats. Hälsa, titta i lugn och ro och fråga innan du fotograferar."
+],
+"kortti": {
+"myy": "Silverbroscher, ringar och annan duodji",
+"tekee": "Silversmeden tillverkar själv",
+"matka": "I byn Enare",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Då och då kan du följa guldsmedens arbete från butiken. Besöket passar ihop med utställningen på Siida, som ligger på andra sidan vägen. Fråga vilka smycken som innehåller guld från Lemmenjoki."
+],
+"kortti": {
+"myy": "Silver- och guldsmycken, en del med guld från Lemmenjoki",
+"tekee": "Guldsmeden tillverkar själv",
+"matka": "Mitt emot Siida i Enare",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "En silververkstad i Hetta som också är museum",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"På verkstadens hyllor och väggar finns omkring 250 gamla verktyg och bruksföremål, bland dem hemgjorda hyvlar och järn som bysmeden har smitt. Det kostar inget att se utställningen. Verkstaden kallar sig den äldsta silververkstaden i Enontekiö. Har du en slö kniv, ta med den, för här slipas knivar och yxor. Verkstaden ligger i byn Hetta, på Ruijantie 15. Öppettiderna finns inte på nätet, så ring innan du kör långt."
+],
+"kortti": {
+"myy": "Silversmycken, hängen av renhorn och lokalt stickat",
+"tekee": "Tillverkar sina egna smycken",
+"matka": "I byn Hetta i Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Gör souveniren själv",
+"kappaleet": [
+"Taveämmi är en hantverkare från Enare som lär ut hur man använder lokala naturmaterial. På två timmar ser du var materialen samlas in och hur de förbereds, och du gör ett eget arbete från början till slut. Platsen bokar du hos Visit Inari, för workshoppen hålls bara vissa kvällar under vintersäsongen. Du måste ha fyllt tio år för att vara med, och den som är under 16 år behöver ha en vuxen med sig. Ta med läsglasögon, råder arrangören."
+]
+},
+{
+"id": "tavat",
+"h2": "Så uppför du dig i en verkstad",
+"kappaleet": [
+"En verkstad är ingen sevärdhet utan någons arbetsrum. Rör inte verktyg eller halvfärdiga arbeten utan att fråga om lov. Köper du inget, tacka ändå för tiden. Även ett litet köp hjälper hantverkaren mer än en bild i sociala medier."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Annat kulturprogram för samma dagar hittar du på [Lapland Activities](https://laplandactivities.fi/sv/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/sv/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vilka verkstäder kan jag besöka utan att boka?",
+"vastaus": "Till Lauri, Samekki och Inarin Hopea kan du komma under öppettiderna. Ring Hetta Silver först, och boka alltid Taveämmis workshop i förväg."
+},
+{
+"id": "k2",
+"kysymys": "Får jag garanterat se en hantverkare i arbete?",
+"vastaus": "Nej, det är inte säkert. Chansen är störst på en vardag, och ett samtal innan du åker kan bespara dig en onödig resa."
+}
+]
+}

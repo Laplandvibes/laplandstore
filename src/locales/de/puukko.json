@@ -1,0 +1,106 @@
+{
+"title": "Puukko aus Lappland, Messer auswählen und kaufen",
+"kuvaus": "Worin sich Puukko und Leuku unterscheiden, wo der Name auf der Klinge nichts kostet, drei Messerhersteller in Lappland und wie das Messer in den Flieger kommt.",
+"h1": "Ein Puukko in Lappland kaufen",
+"johdanto": "Ein gutes Puukko ist ein Geschenk, das auch in zehn Jahren noch benutzt wird. Wir erklären, wann Sie ein Puukko brauchen und wann ein Leuku, wo die Gravur kostenlos ist und wie das Messer nach Hause reist. Dazu haben wir drei Messerhersteller aus Lappland ausgesucht.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko oder Leuku",
+"kappaleet": [
+"Mit einem Puukko schnitzt man. Es ist klein, dünn und genau und eignet sich für Kienspäne ebenso wie für den Stock, auf dem die Wurst gegrillt wird. Das Leuku ist das große Messer der Rentierhalter in Lappland und arbeitet eher wie ein Beil, beim Entasten und beim Zerlegen von Fleisch. Seine Schneide ist steiler geschliffen, für feine Schnitzarbeit taugt es deshalb wenig. Darum hatten Rentierhalter traditionell beide dabei. Das kleine Souvenir-Leuku liegt dazwischen, zu leicht zum Hacken und zu breit zum Schnitzen. Wenn Sie ein einziges Messer kaufen und nicht im Wald leben, nehmen Sie ein Puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Nehmen Sie es in die Hand, bevor Sie wählen",
+"kappaleet": [
+"Greifen Sie das Messer so, als wollten Sie damit arbeiten. Alle Finger sollen auf den Griff passen. Ziehen Sie es aus der Scheide und stecken Sie es zurück, denn es muss fest sitzen. In der Silberwerkstatt Samekki heißt es, ein samisches Messer müsse beim Einstecken klicken, weil es in der Wildnis ein echter Verlust wäre. In Lappland sehen Sie Griffe aus Maserbirke und Rentiergeweih, und keine zwei Stücke sehen gleich aus."
+]
+},
+{
+"id": "tekijat",
+"h2": "Drei Hersteller in Lappland",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Kommen Sie hierher, wenn Sie sehen möchten, wo Ihr Messer entsteht. Puukkos und Taschenmesser werden in der eigenen Werkstatt gefertigt, die Sie an Werktagen besuchen können. Ein Taschenmesser ist das einfachste Geschenk, denn es passt in jede Hosentasche. Die gravierten Meistermesser kosten im Onlineshop rund 700 Euro und sind eher etwas für Sammler als für Angler."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Schmuck aus Rentiergeweih",
+"tekee": "Fertigt in der eigenen Werkstatt",
+"matka": "Nah am Zentrum von Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo und Levi",
+"kappaleet": [
+"Ein Gebrauchsmesser zu einem vernünftigen Preis ist die Stärke von Wood Jewel. Nach eigenen Angaben entwirft das Unternehmen seine Messer zuerst für den Gebrauch, und es fertigt rund 50.000 Stück im Jahr. Der Name auf der Klinge kostet nichts extra. Die Werkstatt steht in Kolari, für die meisten Reisenden sind aber die Läden in [Levi](/de/levi/) und [Äkäslompolo](/de/yllas/) näher."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Geweihprodukte",
+"tekee": "Fertigt in der eigenen Werkstatt in Kolari",
+"matka": "In der Fußgängerzone im Zentrum von Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi und Polarkreis",
+"kappaleet": [
+"Marttiini hat Puukkos, Leukus, Filetiermesser und Schärfer unter einem Dach. In den Läden gibt es auch zweite Wahl, lassen Sie sich diese also zeigen und beurteilen Sie den Fehler selbst. Die Gravur ist in allen eigenen Läden der Marke im Preis enthalten."
+],
+"kortti": {
+"myy": "Puukkos, Leukus und Küchenmesser",
+"tekee": "Eigene Messermarke, keine Werkstatt im Laden",
+"matka": "Zentrum von Rovaniemi und Weihnachtsmanndorf",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "Im Flugzeug gehört das Messer in den Frachtraum",
+"kappaleet": [
+"Finavia, der Betreiber der finnischen Flughäfen, schreibt vor, alle Messer ins aufgegebene Gepäck zu packen. Wenn Sie nur mit Handgepäck fliegen, können Sie ein Puukko nicht mitnehmen. Bitten Sie den Laden dann, es per Post zu schicken. Alle drei Hersteller versenden auch außerhalb Finnlands, Länder und Kosten sind aber verschieden. Prüfen Sie, was in Ihrem Land für das Tragen von Messern gilt, bevor Sie es zu Hause einstecken."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Modelle von Marttiini können Sie schon vor der Reise bei [Lapland Gifts](https://laplandgifts.com/de/brand/marttiini/) vergleichen.",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/de/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Wofür benutzt man ein Puukko?",
+"vastaus": "Zum Schnitzen, zum Kochen im Freien, zum Ausnehmen von Fisch und für alle kleinen Arbeiten, die eine kurze, scharfe Klinge brauchen."
+},
+{
+"id": "k2",
+"kysymys": "Was ist der Unterschied zwischen Puukko und Leuku?",
+"vastaus": "Größe und Zweck. Das Puukko ist ein kleines Schnitzmesser. Das Leuku ist groß und breit, man hackt damit Äste und zerlegt Fleisch."
+},
+{
+"id": "k3",
+"kysymys": "Darf ich ein Puukko ins Flugzeug mitnehmen?",
+"vastaus": "Nicht in die Kabine. Packen Sie es in der Scheide ins aufgegebene Gepäck."
+},
+{
+"id": "k4",
+"kysymys": "Wo bekomme ich ein Puukko mit meinem Namen?",
+"vastaus": "Wood Jewel und Marttiini gravieren die Klinge beim Kauf kostenlos. Planen Sie etwas mehr Zeit ein, wenn im Laden viel los ist."
+}
+]
+}

@@ -1,0 +1,106 @@
+{
+"title": "Puukko knives from Lapland and where to buy one",
+"kuvaus": "How a puukko differs from a leuku, where the name on the blade is free, three knife makers in Lapland and how to pack a knife when you fly.",
+"h1": "Buying a puukko knife in Lapland",
+"johdanto": "A good puukko is a gift that will still be in use ten years from now. We explain when you need a puukko and when a leuku, where engraving is free and how a knife travels home. For sellers, we picked three knife makers from Lapland.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko or leuku",
+"kappaleet": [
+"A puukko is for carving. It is small, thin and precise, equally good for shaving kindling and for whittling a stick to grill a sausage on. The leuku is the big knife of Lapland’s reindeer herders and works more like a hatchet, for clearing branches and cutting up meat. Its edge is ground at a steeper angle, so it is poor at fine carving. That is why herders traditionally carried both. The small souvenir leuku falls in between, too light for chopping and too broad for carving. If you are buying one knife and do not live in the woods, choose a puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Hold it before you choose",
+"kappaleet": [
+"Grip the handle as if you were about to work. All your fingers should fit on it. Pull the knife from its sheath and push it back, because it should sit there firmly. The silversmith at Samekki says a Sámi knife is made to click into its sheath, since losing it in the wild would be a real loss. In Lapland you will see handles of curly birch and reindeer antler, and no two pieces look the same."
+]
+},
+{
+"id": "tekijat",
+"h2": "Three makers in Lapland",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Come here if you want to see where your knife is made. Puukko and pocket knives are made in the shop’s own workshop, which you can visit on working days. A pocket knife is the easiest gift, because it fits in a pocket. The engraved master knives cost around 700 euros in the online shop and are meant for collectors more than for anglers."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and reindeer antler jewellery",
+"tekee": "Made in its own workshop",
+"matka": "Close to Rovaniemi city centre",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo and Levi",
+"kappaleet": [
+"A working knife at a reasonable price is what Wood Jewel does best. The company says it designs its knives for use first, and it makes about 50,000 of them a year. A name on the blade costs nothing extra. The workshop is in Kolari, but the shops in [Levi](/levi/) and [Äkäslompolo](/yllas/) are closer for most visitors."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and antler items",
+"tekee": "Made in its own workshop in Kolari",
+"matka": "On the pedestrian street in central Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi and the Arctic Circle",
+"kappaleet": [
+"Marttiini has puukko knives, leuku knives, filleting knives and sharpeners under one roof. The shops also sell factory seconds, so ask to see them and judge the flaw for yourself. Engraving is included in the price at all the brand’s own shops."
+],
+"kortti": {
+"myy": "Puukko, leuku and kitchen knives",
+"tekee": "Its own knife brand, no workshop in the shop",
+"matka": "Rovaniemi city centre and Santa Claus Village",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "On a plane, a knife goes in the hold",
+"kappaleet": [
+"Finavia, which runs Finland’s airports, tells passengers to pack all knives in checked baggage. If you fly with hand luggage only, you cannot take a puukko with you. Ask the shop to post it instead. All three makers ship outside Finland, though the countries and charges vary. Check your own country’s rules on carrying a knife before you put it in your pocket at home."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "You can compare Marttiini models before your trip on [Lapland Gifts](https://laplandgifts.com/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "What is a puukko knife for?",
+"vastaus": "Carving wood, preparing food outdoors, cleaning fish and any small job that needs a short, sharp blade."
+},
+{
+"id": "k2",
+"kysymys": "What is the difference between a puukko and a leuku?",
+"vastaus": "Size and purpose. A puukko is a small carving knife. A leuku is large and broad, used for chopping branches and cutting up meat."
+},
+{
+"id": "k3",
+"kysymys": "Can I take a puukko on a plane?",
+"vastaus": "Not in the cabin. Pack it in checked baggage, in its sheath."
+},
+{
+"id": "k4",
+"kysymys": "Where can I get a puukko with my name on it?",
+"vastaus": "Wood Jewel and Marttiini both engrave the blade for free when you buy. Allow a little extra time if the shop is busy."
+}
+]
+}

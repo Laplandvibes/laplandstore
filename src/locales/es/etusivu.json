@@ -1,0 +1,175 @@
+{
+"title": "Tiendas y artesanía de Laponia, pueblo a pueblo",
+"kuvaus": "Dónde comprar en Laponia un cuchillo, una kuksa, artesanía sami o un jersey de lana. Le decimos quién fabrica lo suyo, quién vende lo de otros y cómo llegar.",
+"h1": "Tiendas y artesanía de Laponia",
+"johdanto": "El mismo recuerdo se vende por toda Laponia, pero es fácil pasar de largo ante la tienda del propio artesano. Hemos reunido tiendas desde Rovaniemi hasta Inari y de cada una le decimos si hace ella misma sus productos. Elija más abajo la localidad en la que está o el objeto que busca.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Elija una localidad",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"En una misma ciudad tiene tres centros comerciales, un taller de cuchillos y las artesanas que hacen los bolsos de cuero de reno. Sirve tanto para los regalos como para reponer las botas de invierno que se quedaron en casa."
+],
+"linkki": "/es/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Pueblo de Papá Noel",
+"kappaleet": [
+"Seis tiendas cerca del Círculo Polar Ártico. Dos de ellas ponen un nombre en el regalo sin coste adicional."
+],
+"linkki": "/es/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"A todo se llega andando. En el centro encontrará cuchillos, plumíferos, comida para la cabaña y un sitio donde dejar el equipaje."
+],
+"linkki": "/es/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Son dos pueblos, y el de las compras es Äkäslompolo. En una misma calle hay tres direcciones donde se vende artesanía."
+],
+"linkki": "/es/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"Mermelada de bayas del pueblo, manoplas de la cima del fell y un jersey de lana de una granja familiar."
+],
+"linkki": "/es/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Inari",
+"kappaleet": [
+"Es el punto fuerte del norte en artesanía sami y joyas. En dos de las tiendas, las joyas se hacen en el mismo edificio."
+],
+"linkki": "/es/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "Otras paradas que merecen la pena en Laponia",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Colina Pentik, Posio",
+"kappaleet": [
+"En Posio, junto a la fábrica de cerámica, hay una tienda con modelos descatalogados, piezas de prueba y artículos de segunda calidad. Quien colecciona vajilla antigua de Pentik encontrará tazas de las décadas de 1970 y 1980. El museo de tazas de café es gratuito, y de un edificio a otro se pasa por corredores acristalados. Es motivo suficiente para ir en coche hasta Posio, aunque tenga el armario de la vajilla lleno."
+],
+"kortti": {
+"myy": "Cerámica, piezas de prueba y vajilla antigua de Pentik",
+"tekee": "Se hace en la fábrica de al lado",
+"matka": "En Posio, junto a la fábrica de cerámica",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Este taller de plata de Hetta vende joyas tradicionales de Laponia y su propia colección. En la misma visita le reparan o le pulen una joya y puede ver el museo, que describimos en la [página de talleres](/es/workshops/)."
+],
+"kortti": {
+"myy": "Joyas de plata, colgantes de asta y prendas de punto locales",
+"tekee": "Hace sus propias joyas",
+"matka": "En el pueblo de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"En la misma dirección que Hetta Silver hay una tienda de ropa para toda la familia. No es una tienda de recuerdos, pero si se dejó el gorro por el camino, aquí encontrará otro. Entre las marcas están Luhta, Nanso y Rukka."
+],
+"kortti": {
+"myy": "Ropa y accesorios para toda la familia",
+"tekee": "Vende otras marcas",
+"matka": "En el pueblo de Hetta, Enontekiö",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"Si va en coche de Rovaniemi a Levi o a Ylläs, puede elegir la ruta que sigue el río Tornionjoki. En Pello, una casa con cuatro tiendas reúne Pentik, Marimekko, artículos de pesca y artesanía local, y en su Kauppahalli se venden cuchillos de chef forjados en Pello. Puede dejar el coche cargando mientras compra."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, equipo de aire libre y artesanía",
+"tekee": "Cuatro tiendas, sobre todo trabajos de otros",
+"matka": "En Pello, a orillas del río Tornionjoki",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Los voluntarios de la sociedad artística de Salla llevan este café de arte, donde se exponen y se venden obras de gente del lugar. Con un café delante, puede ponerse usted también a hacer manualidades. No hay obligación de comprar."
+],
+"kortti": {
+"myy": "Arte y artesanía de autores de Salla",
+"tekee": "Obras de los miembros de la sociedad artística local",
+"matka": "En el pueblo de Salla",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Busque por objeto",
+"kappaleet": [
+"Conviene probar en la mano el [puukko](/es/puukko/), el cuchillo finlandés, antes de comprarlo, y en su página le contamos también cómo viaja en avión. La [kuksa](/es/kuksa/), una taza de madera, se estrena con café. Los sellos de la [artesanía sami](/es/sami-handicraft/) se explican en su propia página, y en la de [pieles y asta de reno](/es/reindeer-hides-and-antler/) encontrará consejos de cuidado. Si quiere ver a los artesanos trabajando, empiece por los [talleres](/es/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "Cómo hemos elegido las tiendas",
+"kappaleet": [
+"Aquí están las tiendas de las que encontramos datos comprobables en la web de la propia empresa o en la oficial de la localidad. Cuando no se indica quién fabrica los productos, también lo decimos. No hemos visitado en persona todas las tiendas. En Laponia los horarios cambian según la temporada, así que cada ficha enlaza con el horario de la propia tienda."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si el viaje ya ha terminado o la maleta está llena, en estas [guías de regalos](https://laplandgifts.com/es/gift-guides/) verá qué se puede pedir a casa desde Laponia y el resto de Finlandia.",
+"ankkuri": "guías de regalos",
+"osoite": "https://laplandgifts.com/es/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué merece la pena traer de Laponia?",
+"vastaus": "Un objeto útil que tenga un artesano detrás. Un puukko, una kuksa, unas manoplas de lana o una joya de plata duran años, y la mermelada de bayas alegra al momento. Pregunte siempre dónde se ha hecho."
+},
+{
+"id": "k2",
+"kysymys": "¿Cómo sé si un recuerdo se ha hecho en Laponia?",
+"vastaus": "Pregunte el nombre del fabricante y la localidad. En este sitio, la ficha de cada tienda indica si hace sus propios productos o vende los de otros."
+},
+{
+"id": "k3",
+"kysymys": "¿Cuál es el mejor lugar de Laponia para ir de compras?",
+"vastaus": "Donde más tiendas hay es en Rovaniemi. Donde más fácil resulta comprar directamente al artesano es en Inari."
+}
+]
+}

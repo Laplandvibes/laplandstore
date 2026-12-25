@@ -1,0 +1,106 @@
+{
+"title": "Puukko, le couteau de Laponie et où l’acheter",
+"kuvaus": "Ce qui distingue un puukko d’un leuku, où le nom sur la lame est gratuit, trois fabricants de Laponie et comment transporter un couteau en avion.",
+"h1": "Acheter un puukko en Laponie",
+"johdanto": "Un bon puukko est un cadeau qui servira encore dans dix ans. Nous expliquons quand il faut un puukko et quand il faut un leuku, où la gravure est gratuite et comment le couteau rentre à la maison. Pour l’achat, nous avons retenu trois fabricants de Laponie.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko ou leuku",
+"kappaleet": [
+"Le puukko sert à tailler. Petit, fin et précis, il convient aussi bien au petit bois d’allumage qu’au bâton sur lequel on grille une saucisse. Le leuku est le grand couteau des éleveurs de rennes de Laponie. Il s’utilise plutôt comme une hachette, pour ébrancher et découper la viande. Son tranchant est affûté à un angle plus ouvert, il est donc peu adapté à la taille fine. C’est pourquoi les éleveurs emportaient traditionnellement les deux. Le petit leuku souvenir est entre les deux, trop léger pour fendre et trop large pour tailler. Si vous achetez un seul couteau et que vous ne vivez pas dans les bois, prenez un puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Prenez-le en main avant de choisir",
+"kappaleet": [
+"Saisissez le manche comme si vous alliez travailler. Tous vos doigts doivent y tenir. Sortez le couteau de son étui et remettez-le, il doit bien tenir en place. À l’atelier Samekki, on explique qu’un couteau sâme est fait pour s’enclencher dans son étui, car le perdre en pleine nature serait une vraie perte. En Laponie, vous verrez des manches en bouleau madré et en bois de renne, et il n’y en a pas deux pareils."
+]
+},
+{
+"id": "tekijat",
+"h2": "Trois fabricants de Laponie",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Venez ici si vous voulez voir où votre couteau est fabriqué. Les puukkos et les couteaux de poche sortent de l’atelier de la boutique, que l’on peut visiter les jours ouvrés. Un couteau de poche est le cadeau le plus simple, puisqu’il tient dans une poche. Les couteaux de maître gravés coûtent environ 700 euros dans la boutique en ligne et s’adressent aux collectionneurs plus qu’aux pêcheurs."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et bijoux en bois de renne",
+"tekee": "Fabriqué dans son propre atelier",
+"matka": "Près du centre de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo et Levi",
+"kappaleet": [
+"Un couteau de travail à un prix raisonnable, voilà le point fort de Wood Jewel. L’entreprise dit concevoir ses couteaux d’abord pour l’usage, et elle en fabrique environ 50 000 par an. Le nom sur la lame ne coûte rien de plus. L’atelier est à Kolari, mais pour la plupart des visiteurs, les boutiques de [Levi](/fr/levi/) et d’[Äkäslompolo](/fr/yllas/) sont plus proches."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et objets en bois de renne",
+"tekee": "Fabriqué dans son atelier de Kolari",
+"matka": "Dans la rue piétonne, au centre de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi et cercle polaire",
+"kappaleet": [
+"Marttiini réunit puukkos, leukus, couteaux à fileter et aiguiseurs sous un même toit. Les boutiques vendent aussi des seconds choix, demandez à les voir et jugez vous-même du défaut. La gravure est comprise dans le prix dans toutes les boutiques de la marque."
+],
+"kortti": {
+"myy": "Puukkos, leukus et couteaux de cuisine",
+"tekee": "Sa propre marque de couteaux, pas d’atelier en boutique",
+"matka": "Centre de Rovaniemi et Village du Père Noël",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "En avion, le couteau voyage en soute",
+"kappaleet": [
+"Finavia, qui gère les aéroports finlandais, demande de mettre tous les couteaux en bagage de soute. Si vous voyagez avec un bagage à main seulement, vous ne pouvez pas emporter de puukko. Demandez plutôt à la boutique de l’envoyer par la poste. Les trois fabricants expédient hors de Finlande, mais les pays et les frais varient. Vérifiez les règles de votre pays sur le port d’un couteau avant de le glisser dans votre poche une fois rentré."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Vous pouvez comparer les modèles Marttiini avant le voyage sur [Lapland Gifts](https://laplandgifts.com/fr/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/fr/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "À quoi sert un puukko ?",
+"vastaus": "À tailler le bois, à cuisiner dehors, à vider le poisson et à tous les petits travaux qui demandent une lame courte et bien affûtée."
+},
+{
+"id": "k2",
+"kysymys": "Quelle est la différence entre un puukko et un leuku ?",
+"vastaus": "La taille et l’usage. Le puukko est un petit couteau à tailler. Le leuku est grand et large, il sert à couper des branches et à découper la viande."
+},
+{
+"id": "k3",
+"kysymys": "Peut-on prendre un puukko dans l’avion ?",
+"vastaus": "Pas en cabine. Mettez-le dans son étui, en bagage de soute."
+},
+{
+"id": "k4",
+"kysymys": "Où trouver un puukko gravé à mon nom ?",
+"vastaus": "Wood Jewel et Marttiini gravent tous deux la lame gratuitement à l’achat. Prévoyez un peu plus de temps s’il y a du monde."
+}
+]
+}

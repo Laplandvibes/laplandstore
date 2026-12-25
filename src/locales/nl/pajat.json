@@ -1,0 +1,113 @@
+{
+"title": "Ambachtelijke werkplaatsen in Lapland die u kunt bezoeken",
+"kuvaus": "Zie waar een Fins mes of een zilveren sieraad ontstaat in vier werkplaatsen in Rovaniemi, Inari en Hetta, en maak in de vijfde zelf een souvenir.",
+"h1": "Werkplaatsen in Lapland waar de deur openstaat",
+"johdanto": "Veel winkels hebben het over handwerk, maar weinig winkels laten u meekijken. Op deze pagina staan alleen werkplaatsen die zelf zeggen dat ze bezoekers ontvangen. Geen ervan belooft een demonstratie, dus lees eerst wanneer u de meeste kans hebt om de maker te treffen.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Messen en gewei in Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"In de werkplaats van Lauri wordt gewerkt met hout, gewei, zilver en leer. Bezoekers zijn welkom op gewone werkdagen, dus kom doordeweeks. De winkel is ook op zaterdag open, maar dan kan het in de werkplaats stil zijn. Vraag naar Jouko, die hier al sinds 1999 werkt. De oorspronkelijke messenfabriek werd verwoest in de Laplandoorlog, en het huidige blokhuis werd in 1968 vanuit het dorp Alanampa hierheen verplaatst. De werkplaats zit vlak bij het centrum, aan de Pohjolankatu."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en sieraden van rendiergewei",
+"tekee": "Zelf gemaakt in de eigen werkplaats",
+"matka": "Vlak bij het centrum van Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Twee edelsmeden in het dorp Inari",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"De werkplaats van Samekki is op werkdagen ’s middags open voor publiek, en vaak is Sami Laiti er ’s ochtends al. Bel als u vroeg komt. Naast zilver gebruikt Laiti ook rendiergewei. Bedenk dat dit de werkplek van één persoon is. Zeg gedag, kijk rustig rond en vraag het eerst als u foto’s wilt maken."
+],
+"kortti": {
+"myy": "Zilveren broches, ringen en andere duodji",
+"tekee": "Gemaakt door de zilversmid zelf",
+"matka": "In het dorp Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Vanuit de winkel kunt u de goudsmid af en toe aan het werk zien. Een bezoek is goed te combineren met de tentoonstelling in Siida, aan de overkant van de weg. Vraag in welk sieraad goud uit Lemmenjoki zit."
+],
+"kortti": {
+"myy": "Zilveren en gouden sieraden, soms met goud uit Lemmenjoki",
+"tekee": "Gemaakt door de goudsmid zelf",
+"matka": "Tegenover Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "Een zilverwerkplaats en museum in Hetta",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"Op de planken en aan de muren van de werkplaats vindt u zo’n 250 oude gereedschappen en gebruiksvoorwerpen, waaronder zelfgemaakte schaven en ijzers die de dorpssmid heeft gesmeed. U betaalt geen entree. De werkplaats noemt zichzelf de oudste zilverwerkplaats van Enontekiö. Neem een botte puukko, een Fins mes, gerust mee, want hier worden puukko’s en bijlen geslepen. De werkplaats zit in het dorp Hetta, op Ruijantie 15. De openingstijden staan niet op internet, dus bel voordat u een lange rit maakt."
+],
+"kortti": {
+"myy": "Zilveren sieraden, hangers van gewei en lokaal breiwerk",
+"tekee": "Maakt de sieraden zelf",
+"matka": "In het dorp Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Maak zelf een souvenir",
+"kappaleet": [
+"Taveämmi is een ambachtsvrouw uit Inari die u leert werken met natuurlijke materialen uit de streek. In twee uur ziet u waar de materialen worden verzameld en hoe ze worden voorbereid, en maakt u een eigen werkstuk van begin tot eind. Boek via Visit Inari, want de workshop is er alleen op bepaalde avonden in het winterseizoen. Meedoen kan vanaf tien jaar, en wie jonger is dan 16 moet een volwassene bij zich hebben. Neem uw leesbril mee, adviseert de organisatie."
+]
+},
+{
+"id": "tavat",
+"h2": "Goede manieren in de werkplaats",
+"kappaleet": [
+"Een werkplaats is geen bezienswaardigheid maar iemands werkruimte. Raak geen gereedschap of onaf werk aan zonder het te vragen. Koopt u niets, bedank dan toch voor de tijd. Zelfs een kleine aankoop helpt de maker meer dan een foto op sociale media."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Andere culturele activiteiten voor dezelfde dagen vindt u op [Lapland Activities](https://laplandactivities.fi/nl/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/nl/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Welke werkplaatsen kan ik zonder reservering bezoeken?",
+"vastaus": "Bij Lauri, Samekki en Inarin Hopea kunt u tijdens openingstijden binnenlopen. Bel eerst als u naar Hetta Silver wilt. De workshop van Taveämmi moet u altijd boeken."
+},
+{
+"id": "k2",
+"kysymys": "Zie ik in een werkplaats zeker iemand aan het werk?",
+"vastaus": "Nee, dat is niet zeker. Op een werkdag hebt u de meeste kans, en een telefoontje vooraf voorkomt een vergeefse rit."
+}
+]
+}

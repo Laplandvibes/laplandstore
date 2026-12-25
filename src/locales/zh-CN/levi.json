@@ -1,0 +1,126 @@
+{
+"title": "莱维购物，纪念品、服装和食品超市",
+"kuvaus": "在莱维，去哪里买保暖外套、可以刻名字的礼物和度假木屋要备的食材，离开那天行李又寄存在哪里？本页介绍中心区的五家店。",
+"h1": "莱维的商店，从抵达到离开",
+"johdanto": "莱维的店铺之间走路就能到，不用专门留出一天来购物。我们按假期里用得上的顺序介绍，先是缺的外套和食物，再是晚上穿的衣服，最后是礼物。莱维的手工艺品店不多，哪几家说得出制作者，我们会直接告诉您。",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "抵达当天，冷得出乎意料",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"大家往往第一天晚上就发现，自己的外套太薄了。Lumi Shop 出售芬兰品牌 Joutsen 的羽绒服和床品，也有礼品和纪念品。店在 Levintie 路上，夹在 Design Hotel Levi 的前台和 Classic Pizza 之间。"
+],
+"kortti": {
+"myy": "Joutsen 羽绒服和纪念品",
+"tekee": "销售其他品牌",
+"matka": "Design Hotel Levi 旁边",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "食品超市和 Alko",
+"kappaleet": [
+"想把度假木屋的冰箱填满，可以去 K-Supermarket LeviMarket 或 S-market，两家都在中心区。国营酒类商店 Alko 在 Leviraitti 街上，和 S-market 同一栋楼。请带上身份证件，因为莱维的 Alko 会查验每一位看起来不到 30 岁的人，同行的人也都要查。"
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "除了滑雪裤，还有别的",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"晚餐要穿得比保暖内衣体面些，Fabe 就能救急。这是一家普通的男女服装店，正式场合和日常穿的都有，也没打算当纪念品店。地址是 Hiihtäjänkuja 10。"
+],
+"kortti": {
+"myy": "正式场合和日常穿的服装",
+"tekee": "销售其他品牌",
+"matka": "莱维中心",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko、Aarikka、Pentik 和 Shepherd 都在同一家店里，另外还有家用纺织品和服装。Lisbet 是于利托尔尼奥的商家，在当地还有一家店。在莱维想买芬兰设计送人，来这里最省事。地址是 Keskuskuja 2 B。"
+],
+"kortti": {
+"myy": "Marimekko、Aarikka、Pentik 和家用纺织品",
+"tekee": "销售其他品牌",
+"matka": "莱维中心",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "最后一天，买礼物、存行李",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"如果在莱维只买一件纪念品，就在这里买。Wood Jewel 的芬兰小刀 puukko、kuksa 木杯和驯鹿角制品，都在公司位于科拉里的工坊里制作，刀身可以免费刻名字。材料是芬兰的卷纹桦木、染色层压桦木和驯鹿角。最便宜的商品不到五欧元。店里也卖别人做的银饰、驯鹿毛皮和桑拿用纺织品，如果您想要他们自家做的，请问一声。店在步行街上，地址是 Torikuja 4 B。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角制品",
+"tekee": "在科拉里的自家工坊制作",
+"matka": "莱维中心的步行街上",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "圣诞老人邮局与商店",
+"kappaleet": [
+"在这里写一张明信片，会盖上圣诞老人的专用邮戳，再从红色的魔法信箱寄出。店里全年都有圣诞用品、纪念品和本地手工艺品。来这里最实用的理由是行李寄存，早上要退房、晚上才起飞的那天正好用得上。地址是 Leviraitti 26。"
+],
+"kortti": {
+"myy": "明信片、圣诞用品和纪念品",
+"tekee": "销售其他制作者的作品",
+"matka": "莱维中心",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "东西收拾好以后，去基蒂莱机场和科拉里火车站的巴士，请看[莱维交通指南](https://laplandtransport.com/cn/city/levi/)。",
+"ankkuri": "莱维交通指南",
+"osoite": "https://laplandtransport.com/cn/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "莱维有超市吗？",
+"vastaus": "有，中心区有 K-Supermarket LeviMarket 和 S-market。两家的营业时间请看[莱维旅游网站](https://www.levi.fi/en/info/openinghours/shops/)。"
+},
+{
+"id": "k2",
+"kysymys": "在莱维能买到手工做的纪念品吗？",
+"vastaus": "能。Wood Jewel 在科拉里自己制作芬兰小刀、kuksa 木杯和驯鹿角制品，在莱维中心出售。圣诞老人邮局还有本地制作者的作品。"
+},
+{
+"id": "k3",
+"kysymys": "离开那天，行李可以寄存在哪里？",
+"vastaus": "Leviraitti 街上的圣诞老人邮局可以寄存行李。价格和营业时间请向店里确认。"
+}
+]
+}

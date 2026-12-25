@@ -1,0 +1,175 @@
+{
+"title": "驯鹿毛皮和驯鹿角，保养与购买地点",
+"kuvaus": "驯鹿毛皮为什么会掉毛，该怎么吸尘，在拉普兰哪里能买到驯鹿毛皮，或者直接向制作者买驯鹿角首饰，本页都有说明。",
+"h1": "来自拉普兰的驯鹿毛皮和驯鹿角",
+"johdanto": "驯鹿的毛是空心的，所以毛皮很保暖，也会掉毛。知道毛皮适合放在哪里、怎么吸尘，就能用上很多年。页面后半部分介绍加工驯鹿角的手艺人，在他们那里能买到小巧轻便的礼物。",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "毛皮从哪里来",
+"kappaleet": [
+"驯鹿毛皮是肉类生产的副产品。芬兰广播公司 Yle 报道过，有一年秋天，几万张毛皮因为找不到买家，最后成了废料。所以，养驯鹿并不是为了毛皮。"
+]
+},
+{
+"id": "karva",
+"h2": "会掉毛，这很正常",
+"kappaleet": [
+"罗瓦涅米的 Pokka 从 1969 年起加工毛皮，他们说的，和每位毛皮主人发现的一样。空心的毛容易断，所以新毛皮会掉几个月的毛。之后会慢下来，但不会完全停止。所以，穿着深色裤子坐铺了毛皮的椅子，不是个好主意。"
+]
+},
+{
+"id": "hoito",
+"h2": "怎样保养毛皮",
+"luettelo": [
+"用带刷毛的吸头吸尘，功率调到最低，顺着毛的方向吸。",
+"把毛皮放在凉爽干燥的地方，避开阳光直射。",
+"不要让沉重的家具一直压在上面。",
+"如果铺在地上，请不时翻动一下。",
+"留意家里的狗和猫，别让它们凑过来把毛扯掉。"
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"平放最适合毛皮，因为这样皮板不会受到多余的拉力。很多人还是把它挂在墙上，这也可以。"
+]
+},
+{
+"id": "taljat",
+"h2": "在哪里买毛皮",
+"kappaleet": [
+"Pokka 在罗瓦涅米的工厂没有门市，不用专程开车过去。毛皮在纪念品店有卖。"
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska，罗瓦涅米",
+"kappaleet": [
+"这是市中心最方便的地址，店在中心广场边上的 Sampokeskus 里。把毛皮留到当天最后再买，就不用一直扛着那一卷。"
+],
+"kortti": {
+"myy": "礼品、贺卡、驯鹿毛皮和姆明产品",
+"tekee": "销售其他制作者的产品",
+"matka": "罗瓦涅米中心广场的 Sampokeskus 内",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House，圣诞老人村",
+"kappaleet": [
+"在圣诞老人村，Christmas House 的商店里就有毛皮，摆在毛绒玩具旁边。公交站就在门口，拿着大包裹会方便很多。"
+],
+"kortti": {
+"myy": "毛绒玩具、驯鹿毛皮和北极圈证书",
+"tekee": "销售其他制作者的产品",
+"matka": "圣诞老人村，公交站旁边",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel，莱维",
+"kappaleet": [
+"在莱维，毛皮可以去 Wood Jewel 买，那里还有用驯鹿毛皮做的小坐垫。在野外的篝火棚里或滑雪途中歇脚时，垫上它坐着就暖和，而且放得进背包。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角制品",
+"tekee": "在科拉里的自家工坊制作",
+"matka": "莱维中心的步行街上",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "驯鹿角，轻便的礼物",
+"kappaleet": [
+"驯鹿角可以做成纽扣、吊坠、钥匙扣和刀柄。直接向制作者买，您想问什么都可以当面问。"
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop，圣诞老人村",
+"kappaleet": [
+"Markku Valkama 做的钥匙扣，连星座图案都有。想给八位同事各送一份小礼物，在这里就能办好，每一个都带上各自的名字。"
+],
+"kortti": {
+"myy": "驯鹿角首饰、钥匙扣和 kuksa 木杯",
+"tekee": "自家制作驯鹿角制品",
+"matka": "圣诞老人村，北极圈标线旁边",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts，罗瓦涅米",
+"kappaleet": [
+"Lauri 的首饰只用拉普兰的驯鹿角制作。另外还有纽扣、针，以及送给吉他手的雕刻拨片。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角首饰",
+"tekee": "在自家工坊制作",
+"matka": "罗瓦涅米市中心附近",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver，埃农泰基厄",
+"kappaleet": [
+"在赫塔的这间银饰工坊，驯鹿角与银结合在一起。工坊制作吊坠和徽章，您可以要求加上自己的图案或文字。"
+],
+"kortti": {
+"myy": "银饰、驯鹿角吊坠和本地针织品",
+"tekee": "自家制作首饰",
+"matka": "埃农泰基厄的赫塔村",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo，阿卡斯隆波洛",
+"kappaleet": [
+"您在这些页面上能找到的最大一件鹿角作品，是一盏吊灯。它很难塞进行李箱，所以在爱上它之前，先问问怎么寄送。"
+],
+"kortti": {
+"myy": "kelo 枯松木和驯鹿角做的灯具、烛台",
+"tekee": "在阿卡斯隆波洛亲手制作",
+"matka": "陈列在阿卡斯隆波洛村的咖啡馆里",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "有驯鹿毛皮，是因为人们吃驯鹿肉。经典炒驯鹿肉的做法在 [Lapland Food](https://laplandfood.com/cn/poronkaristys/) 上。",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/cn/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "买驯鹿毛皮合乎道德吗？",
+"vastaus": "毛皮是肉类生产的副产品，有些毛皮完全没有得到利用。购买它，就是让本来可能变成废料的材料有了价值。如果您完全不用动物产品，那么副产品也仍然是动物产品。"
+},
+{
+"id": "k2",
+"kysymys": "驯鹿毛皮能用多久？",
+"vastaus": "Pokka 说，保养得当的毛皮可以传用好几代人。请小心对待，因为空心的毛容易断。"
+},
+{
+"id": "k3",
+"kysymys": "驯鹿毛皮适合在户外用吗？",
+"vastaus": "出游时当坐垫没问题。不要把它留在室外，因为毛皮要放在干燥、晒不到太阳的地方。"
+}
+]
+}

@@ -1,0 +1,126 @@
+{
+"title": "Levin kaupat, tuliaiset ja ruokaostokset",
+"kuvaus": "Mistä Leviltä saa lämpimän takin, tuliaisen nimikaiverruksella, ruokaa mökille ja säilytyspaikan laukuille lähtöpäivänä. Viisi liikettä keskustasta.",
+"h1": "Levin kaupat loman alusta lähtöpäivään",
+"johdanto": "Levin liikkeet ovat kävelymatkan päässä toisistaan, joten ostoksille ei tarvitse varata päivää. Tässä ne ovat siinä järjestyksessä kuin lomalla niitä tarvitsee, ensin puuttuva takki ja ruoka, sitten illan vaatteet ja lopuksi tuliaiset. Käsityöliikkeitä Levillä on vähän, ja kerromme suoraan, missä niistä tekijä on tiedossa.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "Saapumispäivänä kylmä yllättää",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"Oma takki osoittautuu ohueksi yleensä ensimmäisenä iltana. Lumi Shop myy suomalaisen Joutsenin untuvatakkeja ja vuodevaatteita, ja samalla hyllystä löytyy lahjoja ja matkamuistoja. Se on Levintiellä Design Hotel Levin vastaanoton ja Classic Pizzan välissä."
+],
+"kortti": {
+"myy": "Joutsenin untuvatakkeja ja matkamuistoja",
+"tekee": "Myy muiden merkkejä",
+"matka": "Design Hotel Levin vieressä",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "Ruokakaupat ja Alko",
+"kappaleet": [
+"Mökin jääkaappi täyttyy K-Supermarket LeviMarketissa tai S-marketissa, jotka ovat molemmat keskustassa. Alko on S-marketin kanssa samassa talossa Leviraitilla. Ota henkilötodistus mukaan, sillä Levin Alkossa ikä tarkistetaan kaikilta alle 30-vuotiailta näyttäviltä, myös koko seurueelta."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "Muutakin kuin toppahousut",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"Kun illallinen kaipaa siistimpää paitaa kuin kerrasto, Fabe pelastaa. Se on tavallinen vaatekauppa naisille ja miehille, juhlaan ja arkeen, eikä yritäkään olla tuliaisliike. Löydät sen osoitteesta Hiihtäjänkuja 10."
+],
+"kortti": {
+"myy": "Vaatteita juhlaan ja arkeen",
+"tekee": "Myy muiden merkkejä",
+"matka": "Levin keskustassa",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik ja Shepherd samassa liikkeessä, ja lisäksi kodin tekstiilejä ja vaatteita. Lisbet tulee Ylitorniolta, jossa sillä on toinen kauppa. Tämä on Levin helpoin paikka ostaa suomalaista designia lahjaksi. Osoite on Keskuskuja 2 B."
+],
+"kortti": {
+"myy": "Marimekkoa, Aarikkaa, Pentikiä ja kodin tekstiilejä",
+"tekee": "Myy muiden merkkejä",
+"matka": "Levin keskustassa",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "Viimeisenä päivänä tuliaiset ja laukut",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"Jos ostat Leviltä yhden tuliaisen, osta se täältä. Wood Jewelin puukot, kuksat ja poronsarviesineet tehdään yrityksen omalla verstaalla Kolarissa, ja puukon terään saa nimen ilmaiseksi. Raaka-aineet ovat suomalaista visakoivua, värjättyä viilukoivua ja poronsarvea. Halvimmat tuotteet maksavat alle viisi euroa. Myynnissä on myös muiden tekemiä hopeakoruja, taljoja ja saunatekstiilejä, joten kysy, jos haluat juuri heidän omaansa. Liike on kävelykadulla osoitteessa Torikuja 4 B."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvitöitä",
+"tekee": "Tekee itse Kolarin verstaalla",
+"matka": "Levin keskustan kävelykadulla",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "Joulupukin Postikonttori ja Puoti",
+"kappaleet": [
+"Kirjoita kortti täällä, niin se saa Joulupukin erikoisleiman ja lähtee punaisesta taikapostilaatikosta. Puodissa on joulutavaraa, matkamuistoja ja paikallisia käsitöitä ympäri vuoden. Käytännöllisin syy poiketa on matkatavarasäilytys, kun huone pitää luovuttaa aamulla ja lento lähtee illalla. Osoite on Leviraitti 26."
+],
+"kortti": {
+"myy": "Postikortteja, joulutuotteita ja matkamuistoja",
+"tekee": "Myy muiden töitä",
+"matka": "Levin keskustassa",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Kun ostokset on pakattu, bussit Kittilän kentälle ja Kolarin junalle löytyvät [Levin liikenneoppaasta](https://laplandtransport.com/fi/city/levi/).",
+"ankkuri": "Levin liikenneoppaasta",
+"osoite": "https://laplandtransport.com/fi/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Onko Levillä ruokakauppa?",
+"vastaus": "On, keskustassa on K-Supermarket LeviMarket ja S-market. Molempien ajat näet [Levin matkailusivulta](https://www.levi.fi/info/aukioloajat/kaupat/)."
+},
+{
+"id": "k2",
+"kysymys": "Saako Leviltä käsintehtyjä tuliaisia?",
+"vastaus": "Saa. Wood Jewel tekee puukkonsa, kuksansa ja sarvityönsä itse Kolarissa ja myy ne Levin keskustassa. Joulupukin Postikonttorissa on lisäksi paikallisten tekijöiden töitä."
+},
+{
+"id": "k3",
+"kysymys": "Minne laukut voi jättää lähtöpäivänä?",
+"vastaus": "Joulupukin Postikonttorissa Leviraitilla on matkatavarasäilytys. Tarkista hinta ja aukiolo liikkeestä."
+}
+]
+}

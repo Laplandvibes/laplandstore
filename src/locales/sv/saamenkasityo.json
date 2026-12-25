@@ -1,0 +1,115 @@
+{
+"title": "Samiskt hantverk (duodji), märken och butiker",
+"kuvaus": "Vad märkena Sámi Duodji och Sámi Made betyder, vad du ska fråga säljaren och var i Lappland du köper samiska smycken och annat hantverk gjort av samer.",
+"h1": "Samiskt hantverk och samiska smycken i Lappland",
+"johdanto": "Duodji är ett föremål som en same har gjort för hand, i en form som har slipats av generationers användning. Här får du veta vad de två märkena lovar, vad det betyder när märket saknas och i vilka butiker det är känt vem som har gjort föremålet. Smyckena är med eftersom det är lättast att ta fel just där.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Två märken, två olika löften",
+"kappaleet": [
+"Sámi Duodji visar att föremålet är gjort av en samisk hantverkare och följer traditionella material, tekniker och former. Sámi Made visar att tillverkaren är same eller ett samiskägt företag. Det märket kan även andra produkter än hantverk få, till och med digitala. Båda märkena ägs av det samiska folket och förvaltas av Samerådet. I Finland är det Sámi Duodji ry i Enare som sköter frågor om märket Sámi Duodji."
+]
+},
+{
+"id": "ilman",
+"h2": "Om märket saknas",
+"kappaleet": [
+"Att märket saknas bevisar ingenting i sig. Duodji Shop uppger att föremål som bara är gjorda som souvenirer inte märks, och alla samiska hantverkare nämner inte märket på sin webbplats. Då hjälper tre frågor. Vem har gjort det här, var är det gjort och av vilket material? Svarar säljaren med ett namn har du redan kommit långt. Är svaret svävande, köp föremålet för att du tycker om det och inte som samiskt hantverk."
+]
+},
+{
+"id": "korut",
+"h2": "Smycken och risku",
+"kappaleet": [
+"En risku är en silverbrosch och en del av den samiska dräkten. Silversmeden Sami Laiti i Enare skriver att många samer bär enbart en risku som ett tecken på sin identitet, så andra kan uppfatta också bäraren som same. Örhängen har inte samma tyngd. Det finns enligt Laiti ingen gemensamt överenskommen riktlinje för vad andra kan bära. Köper du av en samisk hantverkare bidrar du ändå till den personens försörjning. I Lappland säljs också vackra smycken som inte är samiskt hantverk. Inarin Hopea säger till exempel att de gör Lapplandssmycken, och det är en annan sak."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Här kan du köpa",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Enare",
+"kappaleet": [
+"Det här är det säkraste stället att börja på, för butiken uppger att den bara säljer produkter tillverkade av samer. Bakom den står samma förening som sköter märket Sámi Duodji i Finland. Butiken ligger i Sajos i byn Enare och skickar beställningar till många länder."
+],
+"kortti": {
+"myy": "Samiskt hantverk, smycken, böcker och musik",
+"tekee": "Säljer arbeten av samiska hantverkare",
+"matka": "I huset Sajos i byn Enare",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Enare",
+"kappaleet": [
+"Köp ditt smycke här om du vill träffa den som har gjort det. Sami Laiti gör smyckena ett och ett eller i små serier och kontrollerar varje smycke personligen. Laiti kallar sitt arbete duodji, men på webbplatsen nämns inte märket. På stämpeln ser du att smycket kommer från just den här verkstaden."
+],
+"kortti": {
+"myy": "Silverbroscher, ringar och annan duodji",
+"tekee": "Silversmeden tillverkar själv",
+"matka": "I byn Enare",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Enare",
+"kappaleet": [
+"I museibutiken är duodji en avdelning bland andra. Den passar dig som vill se utställningen först och välja sedan. Fråga vem som har gjort just det föremål du gillar, för i sortimentet finns också presentartiklar från småföretagare."
+],
+"kortti": {
+"myy": "Samiskt hantverk, textilier, godsaker och böcker",
+"tekee": "Hantverkares arbeten och egna produkter",
+"matka": "I Siida i byn Enare",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Om din resa inte når ända till Enare är Wigels renlädersväskor ett bra alternativ i Rovaniemi. De har märket Sámi Made, och de tillverkas av Jaana och Taija Aikio."
+],
+"kortti": {
+"myy": "Väskor och plånböcker av renläder",
+"tekee": "Wigel tillverkar sina egna lädervaror",
+"matka": "I centrala Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Samernas nationaldag firas den 6 februari, och [en egen artikel berättar om programmet](https://laplandvibes.com/sv/blog/sami-national-day-6-february/).",
+"ankkuri": "en egen artikel berättar om programmet",
+"osoite": "https://laplandvibes.com/sv/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Hur känner jag igen samiskt hantverk?",
+"vastaus": "Leta efter märket Sámi Duodji eller fråga efter hantverkarens namn och hemort. Ett färgglatt band eller en bit renhorn räcker inte för att göra ett föremål till samiskt hantverk."
+},
+{
+"id": "k2",
+"kysymys": "Får den som inte är same bära samiska smycken?",
+"vastaus": "Det finns ingen gemensamt överenskommen riktlinje, säger silversmeden Sami Laiti. En risku är ändå en stark symbol, och det är bra att veta när man bär den. Örhängen har inte samma betydelse."
+},
+{
+"id": "k3",
+"kysymys": "Var kan man köpa samiska smycken?",
+"vastaus": "Av silversmeden på Samekki och i Duodji Shop, båda i Enare. Siida Shop har smycken av flera hantverkare."
+}
+]
+}

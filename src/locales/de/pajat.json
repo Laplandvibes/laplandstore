@@ -1,0 +1,113 @@
+{
+"title": "Handwerkstätten in Lappland, die Sie besuchen können",
+"kuvaus": "Vier Werkstätten in Rovaniemi, Inari und Hetta, in denen Messer oder Silberbroschen entstehen, und eine, in der Sie Ihr Mitbringsel selbst machen.",
+"h1": "Werkstätten in Lappland mit offener Tür",
+"johdanto": "Von Handwerk reden viele Läden, aber nur wenige lassen Sie hinter die Theke schauen. Hier stehen nur Werkstätten, die selbst sagen, dass Besuch willkommen ist. Keine davon verspricht eine Vorführung, lesen Sie also zuerst, wann Sie am ehesten jemanden bei der Arbeit antreffen.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Messer und Geweih in Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"In der Werkstatt von Lauri wird mit Holz, Geweih, Silber und Leder gearbeitet. Besuch ist an normalen Arbeitstagen willkommen, kommen Sie also unter der Woche. Der Laden öffnet auch samstags, doch in der Werkstatt kann es dann still sein. Fragen Sie nach Jouko, der hier seit 1999 arbeitet. Die ursprüngliche Messerfabrik wurde im Lapplandkrieg zerstört, und das heutige Blockhaus wurde 1968 aus dem Dorf Alanampa hierher versetzt. Die Werkstatt liegt an der Pohjolankatu, nah am Zentrum."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Schmuck aus Rentiergeweih",
+"tekee": "Fertigt in der eigenen Werkstatt",
+"matka": "Nah am Zentrum von Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Zwei Schmuckwerkstätten in einem Dorf, Inari",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Die Werkstatt von Samekki ist an Wochentagen nachmittags für alle geöffnet, und oft ist Sami Laiti schon am Vormittag da. Rufen Sie vorher an, wenn Sie früh kommen möchten. Neben Silber wird auch Rentiergeweih verarbeitet. Denken Sie daran, dass hier jemand seinen Arbeitsplatz hat. Grüßen Sie, lassen Sie sich Zeit und fragen Sie, bevor Sie fotografieren."
+],
+"kortti": {
+"myy": "Silberbroschen, Ringe und anderes Duodji",
+"tekee": "Handarbeit aus der eigenen Silberwerkstatt",
+"matka": "Im Dorf Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Vom Laden aus können Sie manchmal bei der Goldschmiedearbeit zusehen. Der Besuch passt gut zur Ausstellung in Siida, gleich gegenüber. Fragen Sie, in welchen Stücken Gold vom Lemmenjoki steckt."
+],
+"kortti": {
+"myy": "Silber- und Goldschmuck, teils mit Gold vom Lemmenjoki",
+"tekee": "Fertigt in der eigenen Goldschmiedewerkstatt",
+"matka": "Gegenüber von Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "Eine Silberwerkstatt in Hetta, die auch Museum ist",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"In den Regalen und an den Wänden sind rund 250 alte Werkzeuge und Gebrauchsgegenstände zu sehen, darunter selbst gebaute Hobel und Bügeleisen vom Dorfschmied. Eintritt wird nicht verlangt. Nach eigenen Angaben ist es die älteste Silberwerkstatt in Enontekiö. Haben Sie ein stumpfes Messer dabei, bringen Sie es mit, denn hier werden Messer und Äxte geschärft. Sie finden die Werkstatt im Dorf Hetta, Ruijantie 15. Öffnungszeiten stehen nicht im Internet, rufen Sie also vor einer langen Fahrt an."
+],
+"kortti": {
+"myy": "Silberschmuck, Geweihanhänger und Strickwaren aus der Region",
+"tekee": "Fertigt den Schmuck selbst",
+"matka": "Im Dorf Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Das Mitbringsel selbst machen",
+"kappaleet": [
+"Taveämmi ist eine Handwerkerin aus Inari und zeigt, wie man mit Naturmaterialien aus der Gegend arbeitet. In zwei Stunden sehen Sie, wo die Materialien gesammelt und wie sie vorbereitet werden, und machen ein eigenes Stück von Anfang bis Ende. Buchen Sie über Visit Inari, denn der Workshop findet nur an bestimmten Abenden in der Wintersaison statt. Er ist ab zehn Jahren geeignet, und Kinder von 10 bis 15 Jahren brauchen eine erwachsene Begleitung. Bringen Sie Ihre Lesebrille mit, rät der Veranstalter."
+]
+},
+{
+"id": "tavat",
+"h2": "Gutes Benehmen in der Werkstatt",
+"kappaleet": [
+"Eine Werkstatt ist keine Sehenswürdigkeit, sondern ein Arbeitsraum. Fassen Sie Werkzeug und unfertige Stücke nicht ungefragt an. Wenn Sie nichts kaufen, bedanken Sie sich trotzdem für die Zeit. Auch ein kleiner Einkauf hilft mehr als ein Bild in den sozialen Medien."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Weitere Kulturangebote für dieselben Tage finden Sie bei [Lapland Activities](https://laplandactivities.fi/de/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/de/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Welche Werkstätten kann ich ohne Anmeldung besuchen?",
+"vastaus": "Bei Lauri, Samekki und Inarin Hopea können Sie während der Öffnungszeiten einfach vorbeikommen. Rufen Sie bei Hetta Silver vorher an, und buchen Sie den Workshop von Taveämmi immer im Voraus."
+},
+{
+"id": "k2",
+"kysymys": "Sehe ich auf jeden Fall jemanden bei der Arbeit?",
+"vastaus": "Nein, das kann niemand versprechen. An einem Wochentag sind die Chancen am besten, und ein Anruf vor der Abfahrt erspart Ihnen vielleicht einen vergeblichen Weg."
+}
+]
+}

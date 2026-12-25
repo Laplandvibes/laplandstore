@@ -1,0 +1,126 @@
+{
+"title": "于拉斯的商店，阿卡斯隆波洛与于拉斯耶尔维",
+"kuvaus": "于拉斯有两个村子，各有自己的商店。手工艺品、枯松木灯具、度假木屋的食材和礼物分别在哪里买，先看这一页，就不用绕着山丘白跑。",
+"h1": "于拉斯的商店，一村一村逛",
+"johdanto": "出门购物之前，先看看您住在哪个村子。阿卡斯隆波洛和于拉斯耶尔维分别在山丘的两侧，手工艺品店大多在阿卡斯隆波洛。本页告诉您每个村子卖什么，以及什么时候值得去山丘的另一边。",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Tunturintie，于拉斯的购物街",
+"kappaleet": [
+"三个地址都在阿卡斯隆波洛的同一条路上，门牌是 6 号、16 号和 22 号。车停在一处，其余的走路就到。"
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki，Tunturintie 6",
+"kappaleet": [
+"1970 年的三月和四月，Maila Alatalo 开始在自己出生的老家院子里，卖自制的手工艺品、驯鹿角和驯鹿毛皮。两年后，院子里迁来了一栋房子，如今店铺已由第二代经营。店家自称是于拉斯同类店铺中最大的一家。您可以在这里找用 kelo（站着枯干发灰的松木）、骨头、鹿角和玻璃做的物件，每样只做一件，也可以买一副连指手套和一双便鞋，当晚就穿上。店就在村子的路口。"
+],
+"kortti": {
+"myy": "木器、鹿角制品、皮具、首饰和针织品",
+"tekee": "以其他制作者的手工艺品为主",
+"matka": "阿卡斯隆波洛的路口",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel，Tunturintie 16",
+"kappaleet": [
+"在这里买的芬兰小刀 puukko，没走多远的路。它在科拉里的工坊制作，而阿卡斯隆波洛就属于科拉里市镇。公司每年制作约 5 万把小刀，刀身可以免费刻名字。如果您坐火车或开车途经科拉里，工坊附近的 Jokijalantie 路上还有一家门店。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角制品",
+"tekee": "在科拉里的自家工坊制作",
+"matka": "阿卡斯隆波洛村内",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo，Tunturintie 22",
+"kappaleet": [
+"于拉斯最别致的手工艺品，有一部分陈列在咖啡馆里。阿卡斯隆波洛的 Vesa Kaulanen 用 kelo 枯松木和驯鹿角制作台灯、壁灯和烛台，有些木料还有河狸帮过忙。灯具和木屋名牌可以按您要的尺寸定做。展销设在 Cafe & Kitchen Well。从远处开车来之前，请先打电话，因为展出的只有眼下做好的成品。"
+],
+"kortti": {
+"myy": "kelo 枯松木和驯鹿角做的灯具、烛台",
+"tekee": "在阿卡斯隆波洛亲手制作",
+"matka": "陈列在阿卡斯隆波洛村的咖啡馆里",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "买食品、去 Alko，一趟就够",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa 在 Sannanrannantie 路上，是村子的中心。除了食品货架，还有本地小型生产商的产品、奶酪柜台、拉普兰特产区和有 25 个座位的 Kota Bistro。国营酒类商店 Alko 在同一栋楼里，大厅还有游客信息点。度假屋换客的日子人多，可以提前在网上选好商品，到店直接取走。"
+],
+"kortti": {
+"myy": "食品杂货、小型生产商的美食和纪念品",
+"tekee": "销售其他制作者的产品",
+"matka": "阿卡斯隆波洛中心",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "于拉斯耶尔维这一侧",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"住在于拉斯耶尔维，不必为了买礼物绕过山丘。Ylläspuoti 在湖边出售纪念品和手工艺品，地址是 Tirroniementie 2，店里也有 UniKelo 的灯。商品都由别人制作。村里的食品店是 K-Market Eelin kauppa，滑雪中心还有一家小一些的商店。"
+],
+"kortti": {
+"myy": "纪念品和手工艺品",
+"tekee": "销售其他制作者的作品",
+"matka": "于拉斯耶尔维村内",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "没有车，怎么往返两村",
+"kappaleet": [
+"滑雪巴士从阿卡斯隆波洛和于拉斯耶尔维开往山丘，也开到山丘的另一侧。出门购物前，请先看时刻表。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "滑雪巴士、机场巴士和科拉里火车站接驳巴士的信息，请看[于拉斯交通指南](https://laplandtransport.com/cn/city/yllas/)。",
+"ankkuri": "于拉斯交通指南",
+"osoite": "https://laplandtransport.com/cn/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "于拉斯有哪些食品店？",
+"vastaus": "阿卡斯隆波洛有 K-Market Jounin Kauppa，于拉斯耶尔维村里有 K-Market Eelin kauppa。另外，于拉斯耶尔维的滑雪中心还有一家较小的食品店。"
+},
+{
+"id": "k2",
+"kysymys": "Jounin Kauppa 卖什么？",
+"vastaus": "食品、特色奶酪、小型生产商的美食、拉普兰特产、纪念品、衣服和家居日用品。还可以在 Kota Bistro 用餐。"
+},
+{
+"id": "k3",
+"kysymys": "于拉斯有 Alko 吗？",
+"vastaus": "有，在阿卡斯隆波洛，和 K-Market Jounin Kauppa 在同一栋楼里。"
+}
+]
+}

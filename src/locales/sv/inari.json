@@ -1,0 +1,120 @@
+{
+"title": "Butiker i Enare, smyckesverkstäder och samiskt hantverk",
+"kuvaus": "I Enare köper du smycken av smeden själv och samiskt hantverk i en butik som känner sina hantverkare. Fyra ställen och en bra ordning att besöka dem i.",
+"h1": "Butiker i Enare, i hantverkarnas spår",
+"johdanto": "I byn Enare finns fyra butiker där det lönar sig att fråga vem som har gjort föremålet. I två av dem arbetar hantverkaren i huset. Rundan börjar på museet, för efter utställningen ser du på ett bälte eller en risku, en silverbrosch, med andra ögon.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Kom på en vardag",
+"kappaleet": [
+"Under vintersäsongen har tre av de fyra butikerna öppet bara på vardagar. På lördagar kan du gå in på Siida Shop, men på söndagar är även den stängd. På sommaren är det lättare, för då har Siida och Inarin Hopea öppet varje dag. Exakta tider finns på butikernas egna webbplatser, [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) och [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Först till Siida och sedan över vägen",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"I det samiska museets utställning möter du dagens samiska hantverkare och konstnärer sida vid sida med historien. I butiken i entrén håller du samma material i handen, tenntråd, horn och sisna, alltså läder av garvat renskinn. Arbetena kommer från olika delar av Sápmi, och många finns bara i små serier. Till ett barn eller en språkälskare passar en bok på enaresamiska, skoltsamiska eller nordsamiska. Försäljningen är momsfri, så det finns ingen moms att begära tillbaka. Adressen är Inarintie 46."
+],
+"kortti": {
+"myy": "Samiskt hantverk, textilier, godsaker och böcker",
+"tekee": "Hantverkares arbeten och egna produkter",
+"matka": "I Siida i byn Enare",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Mitt emot Siida gör guldsmeden Matti Qvick smycken i den egna verkstaden. En del av dem innehåller guld från Lemmenjoki, vaskat här i samma kommun. I sortimentet finns örhängen, hängen, ringar och smycken för män, och ibland kan du följa smedens arbete från butiken. Företaget kallar sina produkter Lapplandssmycken, inte samiskt hantverk, och det är tydligt sagt. Adressen är Inarintie 61."
+],
+"kortti": {
+"myy": "Silver- och guldsmycken, en del med guld från Lemmenjoki",
+"tekee": "Guldsmeden tillverkar själv",
+"matka": "Mitt emot Siida i Enare",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "En silververkstad i ett gammalt timmerhus",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Silversmeden Sami Laiti för vidare arbetet efter sin far Petteri Laiti, i en verkstad i ett kulturmärkt hus som stod klart 1945. Hit kommer man för riskubroscher i silver, ringar, spännen och knappar. Fråga varifrån modellen på en risku kommer, för på smyckena till den samiska dräkten berättar mönstren något om bäraren. Beställningsarbeten tas inte emot just nu, så välj bland det som är färdigt. Laiti undervisar också, så ring och kom överens om tiden om du vill komma på morgonen. Adressen är Lehtolantie 5."
+],
+"kortti": {
+"myy": "Silverbroscher, ringar och annan duodji",
+"tekee": "Silversmeden tillverkar själv",
+"matka": "I byn Enare",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Tyg, böcker och samisk musik",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Butiken i det samiska kulturcentret Sajos säljer duodji, alltså arbeten av samiska hantverkare, och hantverkarna sätter sina priser själva. Den grundades av deras egen förening, Sámi Duodji ry. Förutom smycken och sjalar finns här kläde, band och annat material till ditt eget handarbete, böcker på tre samiska språk och musik. Adressen är Menesjärventie 2."
+],
+"kortti": {
+"myy": "Samiskt hantverk, smycken, böcker och musik",
+"tekee": "Säljer arbeten av samiska hantverkare",
+"matka": "I huset Sajos i byn Enare",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "När du vill göra något själv",
+"kappaleet": [
+"Hos Taveämmi gör du en egen souvenir av lokala naturmaterial. Visit Inari säljer platserna till workshoppen, som tar två timmar, och åldersgränsen är tio år. Fler verkstäder att besöka finns på [sidan om verkstäder](/sv/workshops/), och vad märkena betyder förklaras på [sidan om samiskt hantverk](/sv/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Ett lunchställe och en kort promenad mellan butikerna hittar du på [sidan om resmålet Enare](https://laplandvibes.com/sv/destination/inari/).",
+"ankkuri": "sidan om resmålet Enare",
+"osoite": "https://laplandvibes.com/sv/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Var i Enare kan jag köpa hantverk gjort av samer?",
+"vastaus": "Duodji Shop säljer arbeten av samiska hantverkare, och på Samekki är silversmeden själv same. Siida Shop har samiskt hantverk vid sidan av museibutikens övriga sortiment."
+},
+{
+"id": "k2",
+"kysymys": "Kan jag se en silversmed i arbete i Enare?",
+"vastaus": "Ibland, men det är inget som utlovas. Hos Samekki får du besöka verkstaden under öppettiderna, och hos Inarin Hopea kan du då och då följa arbetet."
+},
+{
+"id": "k3",
+"kysymys": "Vilka butiker i Enare har öppet på helgen?",
+"vastaus": "På vintern har Siida Shop öppet på lördagar. På söndagar är de här fyra butikerna stängda. Under sommarsäsongen har Siida och Inarin Hopea öppet varje dag."
+}
+]
+}

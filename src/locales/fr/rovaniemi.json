@@ -1,0 +1,175 @@
+{
+"title": "Shopping à Rovaniemi, des centres aux ateliers",
+"kuvaus": "Où acheter un couteau à l’atelier, un sac en cuir de renne ou les vêtements d’hiver oubliés. Neuf adresses pour faire vos achats à Rovaniemi.",
+"h1": "Où faire du shopping à Rovaniemi",
+"johdanto": "En une journée à Rovaniemi, vous pouvez voir un atelier de couteaux, la boutique d’un musée d’art et trois centres commerciaux. Cette page indique quelles boutiques fabriquent ce qu’elles vendent, et où aller quand vos chaussures vous lâchent. Celles du Village du Père Noël ont [leur propre page](/fr/santa-claus-village/), car on s’y rend en bus.",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "Trois boutiques où l’on sait qui fabrique",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"L’orfèvre Johannes Lauri a ouvert une fabrique de couteaux dans la rue Pohjolankatu en 1924, et on en fabrique toujours dans la même rue. L’atelier produit des puukkos, des couteaux de poche et des bijoux en bois de renne, et les jours ouvrés vous pouvez regarder avant d’acheter. Votre nom est gravé sur la kuksa sans supplément. Même les moufles et les chaussettes ont une origine connue, une grand-mère de la région. La boutique se trouve dans la cour d’une vieille maison en rondins, au 25 Pohjolankatu, près du centre."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et bijoux en bois de renne",
+"tekee": "Fabriqué dans son propre atelier",
+"matka": "Près du centre de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, la boutique d’usine de Wigel",
+"kappaleet": [
+"Venez ici pour un cuir de renne qui supporte l’usage quotidien. Les sacs, portefeuilles et accessoires Wigel sont dessinés et fabriqués par une mère et sa fille, Jaana et Taija Aikio. La mère de Jaana, Anna Wigelius, a commencé à Utsjoki en 1984, et certains patrons viennent encore d’elle. Les produits portent le label Sámi Made, qui indique qu’ils viennent d’une personne sâme ou d’une entreprise détenue par des Sâmes. Les rayons accueillent aussi d’autres petits fabricants finlandais. L’adresse est le 24 Valtakatu, dans le centre."
+],
+"kortti": {
+"myy": "Sacs et portefeuilles en cuir de renne",
+"tekee": "Wigel fabrique sa maroquinerie",
+"matka": "Centre de Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini au Rinteenkulma",
+"kappaleet": [
+"Marttiini a été fondé à Rovaniemi en 1928. La boutique du centre-ville n’est pas un atelier, mais le choix est large et un nom est gravé gratuitement sur la lame à l’achat. Demandez les seconds choix si le couteau est pour votre propre ceinture et non pour un paquet cadeau. La boutique est dans le centre commercial Rinteenkulma. Notre [page sur le puukko](/fr/puukko/) explique comment le choisir et l’emballer."
+],
+"kortti": {
+"myy": "Puukkos, leukus et couteaux de cuisine",
+"tekee": "Sa propre marque de couteaux, pas d’atelier en boutique",
+"matka": "Centre de Rovaniemi et Village du Père Noël",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "Des cadeaux qui n’ont pas l’air de souvenirs",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"La maison de la culture Korundi abrite un musée d’art, et sa boutique vend le travail de designers du Nord. On y trouve Kaima Design, Lila Design et Sointu Design, le cadeau vient donc avec un nom. Voyez d’abord l’exposition, puis faites un tour à la boutique. L’adresse est Lapinkävijäntie 4, et la boutique ouvre aussi les soirs de concert."
+],
+"kortti": {
+"myy": "Design et art du Nord",
+"tekee": "Vend le travail de designers cités par leur nom",
+"matka": "Dans la maison de la culture Korundi, à Rovaniemi",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuska vend des cadeaux aux habitants de Rovaniemi depuis 1987. Vous y trouverez des cartes, des cadeaux de naissance, des peaux de renne et des poupées de Laponie, et la deuxième boutique de Tiinuska est entièrement consacrée aux Moomins. Les produits viennent d’autres fabricants, dont des artisans finlandais. Elle est au rez-de-chaussée du Sampokeskus, sur la place centrale."
+],
+"kortti": {
+"myy": "Cadeaux, cartes, peaux et produits Moomin",
+"tekee": "Vend les produits d’autres fabricants",
+"matka": "Au Sampokeskus, sur la place centrale de Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "La boutique Taito Lappi",
+"kappaleet": [
+"Quelqu’un qui tricote préfère la laine aux moufles toutes faites. L’association artisanale Taito Lappi vend des fils, des kits et des modèles de la région, et tient ses propres ateliers de tissage à Rovaniemi et à Pello. La boutique a déménagé à Salmenperä 2, ne vous fiez donc pas à un ancien repère sur la carte. Vérifiez les horaires avant de venir, car elle n’ouvre que certains jours de la semaine et ferme en juillet pour les vacances d’été."
+],
+"kortti": {
+"myy": "Fils, kits et modèles de la région",
+"tekee": "En partie, l’association a ses propres ateliers de tissage",
+"matka": "À Rovaniemi",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "Des centres commerciaux presque côte à côte",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"C’est l’endroit des courses de vacances. Un K-Supermarket, le magasin d’alcools Alko, un bureau de poste, Partioaitta et Intersport sont sous le même toit, avec Marttiini pour les cadeaux. Il y a plus de 30 boutiques. Au parking, la première heure est gratuite pendant les heures d’ouverture du centre. L’adresse est le 25 Koskikatu."
+],
+"kortti": {
+"myy": "Plus de 30 boutiques, dont Marttiini et Partioaitta",
+"tekee": "Centre commercial",
+"matka": "Centre de Rovaniemi",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"Venez ici si votre valise a manqué l’avion. H&M, Lindex, KappAhl et Luhta Brand Store s’occupent des vêtements, et le Made In Suomi Shop vend des objets conçus et fabriqués en Finlande. Le parking chauffé est gratuit pendant deux heures. Revontuli est juste à côté de Rinteenkulma, au 27 B Koskikatu."
+],
+"kortti": {
+"myy": "Chaînes de vêtements et Made In Suomi Shop",
+"tekee": "Centre commercial",
+"matka": "Centre de Rovaniemi, à côté de Rinteenkulma",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Selon Sampokeskus, jusqu’à 40 pour cent de ses boutiques sont des entreprises locales. Marimekko et Pentik y sont, tout comme Tiinuska. Le bâtiment donne sur la place centrale et a des entrées dans plusieurs rues."
+],
+"kortti": {
+"myy": "Plus de 30 boutiques et restaurants, dont Marimekko et Pentik",
+"tekee": "Centre commercial",
+"matka": "Sur la place centrale de Rovaniemi",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Le bus 8 vers le Village du Père Noël et les liaisons avec l’aéroport sont expliqués dans le [guide des transports de Rovaniemi](https://laplandtransport.com/fr/city/rovaniemi/).",
+"ankkuri": "guide des transports de Rovaniemi",
+"osoite": "https://laplandtransport.com/fr/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Y a-t-il un centre commercial à Rovaniemi ?",
+"vastaus": "Il y en a trois, tous dans le centre. Rinteenkulma et Revontuli sont côte à côte dans la rue Koskikatu, et Sampokeskus est sur la place centrale."
+},
+{
+"id": "k2",
+"kysymys": "Qu’acheter à Rovaniemi ?",
+"vastaus": "Un objet fabriqué en ville. Les couteaux et les bijoux en bois de renne de Lauri sortent de son propre atelier, et les sacs en cuir de renne Wigel sont faits à la main à Rovaniemi."
+},
+{
+"id": "k3",
+"kysymys": "Où trouver des vêtements d’hiver si mes bagages sont perdus ?",
+"vastaus": "Revontuli réunit plusieurs chaînes de vêtements, et Partioaitta et Intersport, au Rinteenkulma, vendent des tenues de plein air."
+}
+]
+}

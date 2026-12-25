@@ -1,0 +1,146 @@
+{
+"title": "Village du Père Noël, les boutiques et quoi acheter",
+"kuvaus": "Quelles boutiques du Village du Père Noël gravent un nom gratuitement, qui fabrique ses produits et où trouver le certificat du cercle polaire.",
+"h1": "Les boutiques du Village du Père Noël",
+"johdanto": "Au Village du Père Noël, les mêmes rennes, couteaux et peluches reviennent de rayon en rayon. Mieux vaut savoir à l’avance quelles sont les deux boutiques qui gravent un nom et laquelle travaille elle-même le bois de renne. Voici six boutiques, avec une bonne raison d’entrer dans chacune, toutes sur la même petite promenade.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Un cadeau avec un nom dessus",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Commencez ici si vous voulez un petit objet qui ne sort pas d’une usine. Dans un atelier de Rovaniemi, Markku Valkama fabrique des porte-clés, des bijoux et des décapsuleurs en bois de renne, et grave un nom à la main sans supplément. Sur une kuksa, le nom est pyrogravé dans le bois, gratuitement aussi. Dans la boutique en ligne, la plupart des petits objets coûtent environ 20 euros ou moins. La boutique est dans la cabane Roosevelt, à côté de la ligne du cercle polaire. Construite en 1950, c’est le plus ancien bâtiment du village."
+],
+"kortti": {
+"myy": "Bijoux en bois de renne, porte-clés et kuksas",
+"tekee": "Fabrique ses objets en bois de renne",
+"matka": "Au Village du Père Noël, à côté de la ligne du cercle polaire",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini au cercle polaire",
+"kappaleet": [
+"Si votre liste compte quelqu’un qui pêche, chasse ou cuisine, passez chez Marttiini. Un nom est gravé gratuitement sur la lame à l’achat, et la boutique fait aussi les paquets cadeaux. Elle est près du bureau de poste principal du Père Noël. La marque a une autre boutique dans le centre de Rovaniemi, vous n’êtes donc pas obligé de choisir un couteau avec les doigts gelés."
+],
+"kortti": {
+"myy": "Puukkos, leukus et couteaux de cuisine",
+"tekee": "Sa propre marque de couteaux, pas d’atelier en boutique",
+"matka": "Centre de Rovaniemi et Village du Père Noël",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Deux boutiques dans la maison des cadeaux",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Ici, le thème, ce sont les aurores boréales. On les retrouve dans toute la gamme, avec des bijoux, des objets en bois de renne et des poupées de Laponie. La plupart des articles viennent d’autres fabricants, une partie est de la maison. La boutique est au cercle polaire depuis 2009, dans la maison des cadeaux, au milieu du village."
+],
+"kortti": {
+"myy": "Cadeaux sur le thème des aurores, bijoux et bois de renne",
+"tekee": "Surtout d’autres fabricants",
+"matka": "Dans la maison des cadeaux, au milieu du village",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"Le même bâtiment propose aussi toute la gamme classique, avec des couteaux, des kuksas, de la maroquinerie et des produits à manger. L’entreprise dit fabriquer des souvenirs depuis 40 ans, mais tout ce qui est en rayon n’est pas d’elle. Demandez qui l’a fait si cela compte pour vous. Les deux boutiques sont si proches que comparer les prix prend une minute."
+],
+"kortti": {
+"myy": "Souvenirs, couteaux, kuksas et maroquinerie",
+"tekee": "En partie ses produits, en partie ceux d’autres fabricants",
+"matka": "Dans la maison des cadeaux, au milieu du village",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Du Père Noël à la boutique",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Les familles finissent souvent ici. Rencontrer le Père Noël est gratuit, et dans la boutique le renne Viti et le husky Sisu attendent en peluche. On y trouve aussi le certificat du cercle polaire, des peaux de renne et des articles du club de football local, le FC Santa Claus. Ne la confondez pas avec la Christmas House Shop, plus grande, dans la même cour."
+],
+"kortti": {
+"myy": "Peluches, peaux et certificats du cercle polaire",
+"tekee": "Vend les produits d’autres fabricants",
+"matka": "Au Village du Père Noël, à côté de l’arrêt de bus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "De la céramique de Posio sous un plafond de graines",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Levez les yeux dès l’entrée. Le plafond est couvert par Riding the Wind, une œuvre d’Anu Pentik faite de centaines de graines en céramique. La vaisselle est fabriquée à l’usine de Posio, la tasse vient donc vraiment de Laponie. Les textiles et les objets pour la maison changent avec les saisons. L’adresse est Joulumaantie 1."
+],
+"kortti": {
+"myy": "Céramique fabriquée à Posio et textiles",
+"tekee": "Sa propre marque, céramique fabriquée à Posio",
+"matka": "Au Village du Père Noël",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Y aller en bus",
+"kappaleet": [
+"Le bus local 8 et le bus de l’aéroport s’arrêtent tous deux à côté de Christmas House. Le bus de l’aéroport relie la gare, le centre-ville, le village et l’aéroport, et il n’accepte pas les espèces. En voiture, le parking devant Christmas House est gratuit. Pour les boutiques en ville, voyez notre [page Rovaniemi](/fr/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Le bureau du Père Noël, la poste principale et tout le reste sont présentés dans ce [guide du Village du Père Noël](https://laplandchristmas.com/fr/santa-village/).",
+"ankkuri": "guide du Village du Père Noël",
+"osoite": "https://laplandchristmas.com/fr/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Qu’est-ce qui est gratuit au Village du Père Noël ?",
+"vastaus": "Rencontrer le Père Noël à Christmas House est gratuit, mais la photo est payante. Franchir la ligne du cercle polaire est gratuit aussi, pas le certificat."
+},
+{
+"id": "k2",
+"kysymys": "Où faire graver un nom sur un souvenir ?",
+"vastaus": "Rovaniemi Souvenirs Shop grave le bois de renne et pyrograve les kuksas. Marttiini grave les lames de couteau. Aucun des deux ne fait payer ce service."
+},
+{
+"id": "k3",
+"kysymys": "Comment aller de Rovaniemi au Village du Père Noël ?",
+"vastaus": "Prenez le bus 8 ou le bus de l’aéroport. Les deux s’arrêtent à côté de Christmas House."
+}
+]
+}

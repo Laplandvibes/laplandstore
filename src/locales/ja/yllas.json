@@ -1,0 +1,126 @@
+{
+"title": "ユッラスのお店、アカスロンポロとユッラスヤルヴィ",
+"kuvaus": "ユッラスには2つの村があり、それぞれにお店があります。フェルをぐるりと回らなくても、手工芸品、立ち枯れの松のランプ、コテージ用の食料品、お土産が買える場所を紹介します。",
+"h1": "ユッラスのお店を村ごとに案内",
+"johdanto": "買い物に出かける前に、どちらの村に泊まっているかを確かめましょう。アカスロンポロとユッラスヤルヴィはフェル（なだらかな山）をはさんで反対側にあり、手工芸品の店はほとんどがアカスロンポロにあります。このページでは、それぞれの村で買えるものと、フェルの向こう側まで出かけたほうがよいのはどんなときかを紹介します。",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "買い物はアカスロンポロのTunturintieで",
+"kappaleet": [
+"お店は3か所、同じ道沿いの6番、16番、22番にあります。車を一度停めれば、あとは歩いて回れます。"
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki、Tunturintie 6",
+"kappaleet": [
+"Maila Alataloさんは1970年、生家の庭先で、手作りの工芸品、トナカイの角、毛皮を3月と4月に売り始めました。2年後にはその場所に建物が移され、今は2代目が店を営んでいます。同じ種類の店としてはユッラスで最大だと、自ら名乗っています。ケロ（立ち枯れて灰色になった松）、骨、角、ガラスでできた作り手の一点ものを探すもよし、その夜から使うミトンや室内履きを買うもよし。店は村の交差点にあります。"
+],
+"kortti": {
+"myy": "木、角、革の工芸品、ジュエリー、ニット",
+"tekee": "主に他の作り手の手工芸品",
+"matka": "アカスロンポロの交差点",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel、Tunturintie 16",
+"kappaleet": [
+"ここで買うプーッコ（puukko、フィンランドの小型ナイフ）は、遠くから運ばれてきたものではありません。アカスロンポロと同じ自治体、コラリの工房で作られています。会社は年間約5万本のプーッコを作り、刃には無料で名前を入れてくれます。列車や車でコラリを通るなら、工房に近いJokijalantieにも店があります。"
+],
+"kortti": {
+"myy": "ナイフ、ククサ、トナカイの角細工",
+"tekee": "コラリの自社工房で制作",
+"matka": "アカスロンポロ村",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo、Tunturintie 22",
+"kappaleet": [
+"ユッラスでもとりわけ個性的な手工芸品の一部は、カフェに展示されています。アカスロンポロのVesa Kaulanenさんは、ケロとトナカイの角で卓上ランプ、壁掛け照明、燭台を作っています。なかには、ビーバーが木の加工を手伝ったものもあります。コテージの表札やランプは、好みの寸法で注文できます。展示販売の会場はCafe & Kitchen Wellです。並んでいるのは今できあがっている品だけなので、遠くから行くときは先に電話をしましょう。"
+],
+"kortti": {
+"myy": "ケロ（立ち枯れた松）と角の照明や燭台",
+"tekee": "アカスロンポロで手作り",
+"matka": "アカスロンポロ村のカフェに展示",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "食料品とAlkoを一度に",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Sannanrannantieに立つJounin Kauppaは、村の中心的な存在です。食料品のほか、地元の小さな生産者の商品、チーズ売り場、ラップランド製品のコーナー、25席のKota Bistroがあります。同じ建物に国営の酒類販売店Alkoが入り、ロビーには旅行者向けの案内所もあります。宿泊客が入れ替わる忙しい日は、オンラインで先に買い物を済ませ、受け取るだけにすることもできます。"
+],
+"kortti": {
+"myy": "食料品、小規模生産者の食品、お土産",
+"tekee": "他の作り手の商品を販売",
+"matka": "アカスロンポロの中心部",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "ユッラスヤルヴィ側では",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"ユッラスヤルヴィに泊まっているなら、お土産のためにフェルを回り込む必要はありません。Ylläspuotiは湖のほとりのTirroniementie 2にある店で、お土産と手工芸品を売っています。UniKeloのランプもあります。商品は他の作り手によるものです。村の食料品店はK-Market Eelin kauppaで、スキー場にも小さめの店があります。"
+],
+"kortti": {
+"myy": "お土産と手工芸品",
+"tekee": "他の作り手の作品を販売",
+"matka": "ユッラスヤルヴィ村",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "車なしで村の間を移動する",
+"kappaleet": [
+"スキーバスは、アカスロンポロとユッラスヤルヴィからフェルへ、さらにその反対側まで走っています。買い物に出る前に時刻表を確認しましょう。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "スキーバス、空港バス、コラリ駅からのバスの情報は、[ユッラスの交通ガイド](https://laplandtransport.com/ja/city/yllas/)にあります。",
+"ankkuri": "ユッラスの交通ガイド",
+"osoite": "https://laplandtransport.com/ja/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "ユッラスにはどんな食料品店がありますか？",
+"vastaus": "アカスロンポロにはK-Market Jounin Kauppa、ユッラスヤルヴィ村にはK-Market Eelin kauppaがあります。ユッラスヤルヴィのスキー場にも、小さめの食料品店があります。"
+},
+{
+"id": "k2",
+"kysymys": "Jounin Kauppaでは何を売っていますか？",
+"vastaus": "食料品、スペシャルティチーズ、小さな生産者のおいしいもの、ラップランド製品、お土産、服、日用品です。Kota Bistroで食事もできます。"
+},
+{
+"id": "k3",
+"kysymys": "ユッラスにAlkoはありますか？",
+"vastaus": "はい、アカスロンポロのK-Market Jounin Kauppaと同じ建物にあります。"
+}
+]
+}

@@ -1,0 +1,175 @@
+{
+"title": "トナカイの毛皮と角、お手入れ方法と買える店",
+"kuvaus": "トナカイの毛皮はなぜ毛が抜けるのか、掃除機はどうかけるのか。毛皮やトナカイの角のジュエリーを、ラップランドで作り手から直接買える店も紹介します。",
+"h1": "ラップランドのトナカイの毛皮と角",
+"johdanto": "トナカイの毛は中が空洞です。だから毛皮は暖かく、そして毛が抜けます。どこに置けばよいか、どう掃除機をかければよいかを知っておけば、何年も使えます。ページの後半では、小さくて軽いお土産が買える、トナカイの角の作り手を紹介します。",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "毛皮はどこから来るのか",
+"kappaleet": [
+"トナカイの毛皮は、食肉生産の副産物です。フィンランドの公共放送Yleは、ある年の秋に、買い手の見つからなかった毛皮が何万枚も廃棄されたと報じています。つまりトナカイは、毛皮のために育てられているわけではありません。"
+]
+},
+{
+"id": "karva",
+"h2": "毛は抜けるもの、それが普通です",
+"kappaleet": [
+"ロヴァニエミのPokkaは、1969年から毛皮を作ってきました。同社の説明は、毛皮を持っている人なら誰でもうなずくものです。空洞の毛は折れやすいため、新しい毛皮は数か月のあいだ毛が抜けます。その後は落ち着きますが、完全に止まることはありません。濃い色のズボンをはくなら、椅子に毛皮を敷くのはやめておきましょう。"
+]
+},
+{
+"id": "hoito",
+"h2": "毛皮を長持ちさせるには",
+"luettelo": [
+"掃除機はブラシノズルを付け、いちばん弱い設定で、毛の流れに沿ってかけます。",
+"涼しく乾いた場所に置き、直射日光を避けます。",
+"重い家具を載せたままにしないようにします。",
+"床に敷いている場合は、ときどき向きを変えます。",
+"犬や猫が毛をむしらないように気をつけます。"
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"毛皮にいちばんよいのは、平らに置くことです。皮に余計な負担がかかりません。とはいえ壁に掛ける人も多く、それでもかまいません。"
+]
+},
+{
+"id": "taljat",
+"h2": "毛皮を買える店",
+"kappaleet": [
+"ロヴァニエミにあるPokkaの工場には売店がないので、車を走らせても買えません。毛皮はお土産店で売られています。"
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska、ロヴァニエミ",
+"kappaleet": [
+"中心部でいちばん行きやすいのが、中央広場に面したSampokeskusの中にあるこの店です。丸めた毛皮を持ち歩かずに済むよう、その日の最後に買いましょう。"
+],
+"kortti": {
+"myy": "ギフト、カード、トナカイの毛皮、ムーミングッズ",
+"tekee": "他の作り手の商品を販売",
+"matka": "ロヴァニエミ中央広場のSampokeskus内",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House、サンタクロース村",
+"kappaleet": [
+"サンタクロース村では、Christmas Houseのショップで、ぬいぐるみの隣に毛皮が並んでいます。バス停が店の目の前なので、大きな包みを抱えていても助かります。"
+],
+"kortti": {
+"myy": "ぬいぐるみ、トナカイの毛皮、北極圏到達証明書",
+"tekee": "他の作り手の商品を販売",
+"matka": "サンタクロース村、バス停の隣",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel、レヴィ",
+"kappaleet": [
+"レヴィでは、Wood Jewelで毛皮を買えます。トナカイの毛皮でできた小さなシートパッドもあり、風よけ小屋やスキーコースでの休憩に、暖かく座れます。リュックにも入る大きさです。"
+],
+"kortti": {
+"myy": "ナイフ、ククサ、トナカイの角細工",
+"tekee": "コラリの自社工房で制作",
+"matka": "レヴィ中心部の歩行者専用通り",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "軽いお土産なら、トナカイの角",
+"kappaleet": [
+"角からは、ボタン、ペンダント、キーホルダー、ナイフの柄が作られます。作り手から買えば、何でも聞くことができます。"
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop、サンタクロース村",
+"kappaleet": [
+"Markku Valkamaさんのキーホルダーには、星座のマークが入ったものまであります。同僚8人に小さな贈り物を用意したいときは、ここで決まりです。一つずつ違う名前を入れてもらえます。"
+],
+"kortti": {
+"myy": "トナカイの角のジュエリー、キーホルダー、ククサ",
+"tekee": "角細工を自ら制作",
+"matka": "サンタクロース村、北極圏の境界線の隣",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts、ロヴァニエミ",
+"kappaleet": [
+"Lauriのジュエリーは、ラップランドのトナカイの角だけで作られています。ボタン、針、そしてギターを弾く人に贈りたい、彫刻入りのピックもあります。"
+],
+"kortti": {
+"myy": "ナイフ、ククサ、トナカイの角のジュエリー",
+"tekee": "自社工房で制作",
+"matka": "ロヴァニエミ中心部の近く",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver、エノンテキオ",
+"kappaleet": [
+"ヘッタにあるこの銀工房では、角と銀を組み合わせています。ペンダントやピンバッジを作っていて、好きな模様や文字を頼むこともできます。"
+],
+"kortti": {
+"myy": "シルバージュエリー、トナカイの角のペンダント、地元のニット",
+"tekee": "ジュエリーを自ら制作",
+"matka": "エノンテキオのヘッタ村",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo、アカスロンポロ",
+"kappaleet": [
+"このサイトで紹介する中でいちばん大きな角細工は、シャンデリアです。スーツケースにはまず入らないので、ひと目ぼれする前に発送について聞いておきましょう。"
+],
+"kortti": {
+"myy": "ケロ（立ち枯れた松）と角の照明や燭台",
+"tekee": "アカスロンポロで手作り",
+"matka": "アカスロンポロ村のカフェに展示",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "毛皮が生まれるのは、トナカイの肉を食べるからです。トナカイ肉の炒め煮（poronkäristys）のレシピは[Lapland Food](https://laplandfood.com/ja/poronkaristys/)にあります。",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/ja/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "トナカイの毛皮を買うのは、倫理的に問題ありませんか？",
+"vastaus": "毛皮は食肉生産の副産物で、まったく使われずに終わったものもあります。毛皮を買うことで、廃棄されるかもしれない素材に価値が生まれます。ただし、動物由来の製品を一切使わない方にとっては、副産物も動物由来の製品であることに変わりありません。"
+},
+{
+"id": "k2",
+"kysymys": "トナカイの毛皮はどのくらい長持ちしますか？",
+"vastaus": "Pokkaによると、きちんと手入れをした毛皮は何世代も使えることがあるそうです。空洞の毛は折れやすいので、やさしく扱ってください。"
+},
+{
+"id": "k3",
+"kysymys": "トナカイの毛皮は屋外でも使えますか？",
+"vastaus": "アウトドアで座るときの敷物としてなら使えます。ただし、乾いた、日の当たらない場所で保管する必要があるので、外に置いたままにはしないでください。"
+}
+]
+}

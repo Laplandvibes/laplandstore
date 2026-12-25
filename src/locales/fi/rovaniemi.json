@@ -1,0 +1,175 @@
+{
+"title": "Rovaniemen kaupat, kauppakeskukset ja käsityöpajat",
+"kuvaus": "Mistä Rovaniemeltä saa puukon suoraan pajasta, poronnahkalaukun tekijältään, lapaslangat tai unohtuneet talvivaatteet. Yhdeksän ostospaikkaa.",
+"h1": "Rovaniemen kaupat ja käsityöliikkeet",
+"johdanto": "Rovaniemellä pääsee samana päivänä veitsipajaan, taidemuseon kauppaan ja kolmeen kauppakeskukseen. Tältä sivulta näet, missä liikkeessä tavaran takana on oma tekijä ja mistä haet talvikengät, kun omat kastuivat. Joulupukin Pajakylän kaupat ovat [omalla sivullaan](/fi/santa-claus-village/), koska sinne lähdetään bussilla.",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "Kolme liikettä, joissa tuotteella on tekijä",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Kultaseppä Johannes Lauri perusti veitsitehtaan Pohjolankadulle vuonna 1924, ja samalla kadulla tehdään veitsiä yhä. Pajassa syntyy puukkoja, linkkuveitsiä ja poronsarvikoruja, ja arkipäivinä voit katsoa työtä ennen kuin ostat. Kuksaan saa nimen ilman lisämaksua. Lapaset ja sukat neuloo paikallinen isoäiti, joten nekään eivät tule tukusta. Liike on vanhassa hirsitalopihassa Pohjolankatu 25:ssä, keskustan tuntumassa."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvikoruja",
+"tekee": "Tekee itse omassa pajassa",
+"matka": "Rovaniemen keskustan tuntumassa",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Wigelin tehtaanmyymälä",
+"kappaleet": [
+"Täältä ostetaan poronnahkaa, joka kestää käyttöä. Wigelin laukut, lompakot ja asusteet suunnittelevat ja tekevät äiti ja tytär, Jaana ja Taija Aikio. Työn aloitti Jaanan äiti Anna Wigelius Utsjoella vuonna 1984, ja osa kaavoista on yhä hänen. Tuotteilla on Sámi Made -merkki, joka kertoo, että valmistaja on saamelainen tai saamelaisomisteinen yritys. Hyllyissä on myös muiden suomalaisten pientekijöiden töitä. Liike on keskustassa osoitteessa Valtakatu 24."
+],
+"kortti": {
+"myy": "Poronnahkaisia laukkuja ja lompakoita",
+"tekee": "Wigelin nahkatyöt tehdään itse",
+"matka": "Rovaniemen keskustassa",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini Rinteenkulmassa",
+"kappaleet": [
+"Marttiini perustettiin Rovaniemellä vuonna 1928. Keskustan myymälä ei ole paja, mutta valikoima on laaja ja terään kaiverretaan nimi oston yhteydessä ilmaiseksi. Kysy myös kakkoslaatua, jos puukko tulee omaan käyttöön eikä lahjapaperiin. Myymälä on kauppakeskus Rinteenkulmassa. Puukon valinnasta ja kuljettamisesta kerrotaan lisää [puukkosivulla](/fi/puukko/)."
+],
+"kortti": {
+"myy": "Puukkoja, leukuja ja keittiöveitsiä",
+"tekee": "Oma veitsimerkki, ei pajaa myymälässä",
+"matka": "Rovaniemen keskustassa ja Joulupukin Pajakylässä",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "Lahja, joka ei näytä matkamuistolta",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"Korundin kulttuuritalossa on taidemuseo, ja sen kaupassa myydään pohjoisten suunnittelijoiden töitä. Mukana ovat esimerkiksi Kaima Design, Lila Design ja Sointu Design, eli saat lahjan mukana myös tekijän nimen. Käy ensin näyttelyssä ja vasta sitten kassalla. Osoite on Lapinkävijäntie 4, ja kauppa on auki myös konsertti-iltoina."
+],
+"kortti": {
+"myy": "Pohjoista designia ja taidetta",
+"tekee": "Myy nimettyjen suunnittelijoiden töitä",
+"matka": "Korundin taidetalossa Rovaniemellä",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuska on myynyt lahjoja rovaniemeläisille vuodesta 1987. Valikoimassa on kortteja, vauvalahjoja, porontaljoja ja Lapin nukkeja, ja Tiinuskan toinen liike myy pelkkiä Muumi-tuotteita. Tavara on muiden tekemää, osa kotimaista käsityötä. Liike on Sampokeskuksen ensimmäisessä kerroksessa keskusaukiolla."
+],
+"kortti": {
+"myy": "Lahjoja, kortteja, taljoja ja Muumi-tuotteita",
+"tekee": "Myy muiden tuotteita",
+"matka": "Sampokeskuksessa Rovaniemen keskusaukiolla",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Taito Lapin myymälä",
+"kappaleet": [
+"Neuloja ilahtuu enemmän langasta kuin valmiista lapasesta. Käsityöyhdistys Taito Lappi myy lankoja, tarvikepaketteja ja peräpohjalaisia malleja, ja sillä on omat kutomot Rovaniemellä ja Pellossa. Myymälä on muuttanut osoitteeseen Salmenperä 2, joten älä luota vanhaan karttamerkintään. Tarkista aukiolo ennen lähtöä, sillä liike on auki vain osan viikosta ja pitää heinäkuussa kesätauon."
+],
+"kortti": {
+"myy": "Lankoja, tarvikepaketteja ja peräpohjalaisia malleja",
+"tekee": "Osin itse, yhdistyksellä on omat kutomot",
+"matka": "Rovaniemellä",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "Kauppakeskukset seisovat lähes vierekkäin",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"Hoida täällä lomaviikon käytännön asiat. Saman katon alla ovat K-Supermarket, Alko, Posti, Partioaitta ja Intersport sekä tuliaisiin Marttiini. Liikkeitä on yli 30. Parkkitalossa ensimmäinen tunti on ilmainen kauppakeskuksen aukioloaikana. Osoite on Koskikatu 25."
+],
+"kortti": {
+"myy": "Yli 30 liikettä, joukossa Marttiini ja Partioaitta",
+"tekee": "Kauppakeskus",
+"matka": "Rovaniemen keskustassa",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"Tänne kannattaa tulla, jos matkalaukku jäi matkalle. H&M, Lindex, KappAhl ja Luhta Brand Store hoitavat vaatteet, ja Made In Suomi Shop myy Suomessa suunniteltua ja valmistettua. Lämpimässä pysäköintihallissa saa seistä kaksi tuntia ilmaiseksi. Revontuli on Rinteenkulman naapurissa Koskikatu 27 B:ssä."
+],
+"kortti": {
+"myy": "Vaateketjuja ja Made In Suomi Shop",
+"tekee": "Kauppakeskus",
+"matka": "Rovaniemen keskustassa Rinteenkulman vieressä",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Sampokeskus kertoo, että jopa 40 prosenttia sen liikkeistä on paikallisia yrityksiä. Marimekko ja Pentik ovat täällä, samoin Tiinuska. Talo on keskusaukion laidalla, ja sisään pääsee usealta kadulta."
+],
+"kortti": {
+"myy": "Yli 30 liikettä ja ravintolaa, joukossa Marimekko ja Pentik",
+"tekee": "Kauppakeskus",
+"matka": "Rovaniemen keskusaukiolla",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Bussin 8 reitti keskustasta Pajakylään ja lentokentän kulkuyhteydet ovat [Rovaniemen liikenneoppaassa](https://laplandtransport.com/fi/city/rovaniemi/).",
+"ankkuri": "Rovaniemen liikenneoppaassa",
+"osoite": "https://laplandtransport.com/fi/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Onko Rovaniemellä kauppakeskus?",
+"vastaus": "Niitä on kolme, ja kaikki ovat keskustassa. Rinteenkulma ja Revontuli ovat vierekkäin Koskikadulla, ja Sampokeskus on keskusaukiolla."
+},
+{
+"id": "k2",
+"kysymys": "Mitä Rovaniemeltä kannattaa ostaa?",
+"vastaus": "Osta sellaista, mitä kaupungissa tehdään. Laurin puukot ja sarvikorut syntyvät omassa pajassa, ja Wigelin poronnahkalaukut tehdään käsin Rovaniemellä."
+},
+{
+"id": "k3",
+"kysymys": "Mistä saa talvivaatteita, jos matkatavarat katoavat?",
+"vastaus": "Revontulessa on useita vaateketjuja, ja ulkoiluvarusteet löytyvät Rinteenkulman Partioaitasta ja Intersportista."
+}
+]
+}

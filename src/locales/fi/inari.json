@@ -1,0 +1,120 @@
+{
+"title": "Inarin kaupat, korupajat ja saamenkäsityö",
+"kuvaus": "Inarissa korun voi ostaa sepältä itseltään ja saamenkäsityön liikkeestä, joka tuntee tekijänsä. Neljä paikkaa ja järjestys, jossa ne kannattaa kiertää.",
+"h1": "Inarin kaupat tekijän jäljillä",
+"johdanto": "Inarin kirkonkylällä on neljä liikettä, joissa kannattaa kysyä, kuka esineen on tehnyt. Kahdessa niistä tekijä on itse talossa. Kiertojärjestys alkaa museosta, koska näyttelyn jälkeen osaat katsoa vyötä ja riskua toisin silmin.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Lähde liikkeelle arkena",
+"kappaleet": [
+"Talvikaudella kolme neljästä palvelee vain arkisin. Lauantaina ovi aukeaa Siida Shopiin, sunnuntaina ei sinnekään. Kesällä tilanne on parempi, sillä silloin Siida ja Inarin Hopea ovat auki joka päivä. Tarkat ajat näet liikkeiden omilta sivuilta, joita ovat [Siida](https://siida.fi/vierailijalle/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/pages/paja) ja [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Ensin Siidaan ja sitten tien yli",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"Saamelaismuseon näyttelyssä nykyiset saamenkäsityön tekijät ja taiteilijat kulkevat rinnan historian kanssa. Aulan kaupassa samat materiaalit ovat kädessäsi, tinalanka, sarvi ja sisna eli parkittu poronnahka. Töitä tulee eri puolilta Saamenmaata, ja monesta on vain pieni erä. Lapselle tai kielten ystävälle sopii kirja inarin-, koltan- tai pohjoissaameksi. Myynti on arvonlisäverotonta, joten mitään ei tarvitse hakea takaisin. Osoite on Inarintie 46."
+],
+"kortti": {
+"myy": "Saamenkäsityötä, tekstiilejä, herkkuja ja kirjoja",
+"tekee": "Käsityöläisten töitä ja omaa tuotantoa",
+"matka": "Siidassa Inarin kirkonkylällä",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Siidaa vastapäätä kultaseppä Matti Qvick tekee korunsa omassa pajassaan. Osassa on Lemmenjoen kultaa, joka on huuhdottu tässä samassa kunnassa. Valikoimassa on korvakoruja, riipuksia, sormuksia ja miesten koruja, ja välillä sepän työtä voi seurata myymälästä. Yritys kutsuu tuotteitaan Lapin koruiksi, ei saamenkäsityöksi, ja se on reilusti sanottu. Osoite on Inarintie 61."
+],
+"kortti": {
+"myy": "Hopea- ja kultakoruja, osassa Lemmenjoen kultaa",
+"tekee": "Kultaseppä tekee itse",
+"matka": "Vastapäätä Siidaa Inarissa",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Hopeapaja vanhassa hirsitalossa",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Hopeaseppä Sami Laiti jatkaa isänsä Petteri Laitin työtä pajassa, joka on vuonna 1945 valmistuneessa suojellussa talossa. Täältä haetaan hopeariskuja, sormuksia, hakasia ja nappeja. Kysy, mistä päin riskun malli on kotoisin, sillä saamenpuvun koruissa kuviot kertovat käyttäjästään. Tilaustöitä ei nyt oteta, joten valitse siitä, mitä on valmiina. Laiti myös opettaa, ja siksi aamukäynnistä kannattaa sopia puhelimella. Osoite on Lehtolantie 5."
+],
+"kortti": {
+"myy": "Hopeariskuja, sormuksia ja muuta duodjia",
+"tekee": "Hopeaseppä tekee itse",
+"matka": "Inarin kirkonkylällä",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Kangasta, kirjoja ja saamelaista musiikkia",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Saamelaiskulttuurikeskus Sajoksessa toimiva kauppa myy saamelaisten käsityöntekijöiden töitä, ja tekijät päättävät hintansa itse. Liikkeen perusti saamenkäsityöntekijöiden oma yhdistys Sámi Duodji ry. Korujen ja huivien lisäksi täältä saa verkaa, nauhoja ja muita tarvikkeita omaan työhön, kirjoja kolmella saamen kielellä sekä musiikkia. Osoite on Menesjärventie 2."
+],
+"kortti": {
+"myy": "Saamenkäsitöitä, koruja, kirjoja ja musiikkia",
+"tekee": "Myy saamelaisten tekijöiden töitä",
+"matka": "Sajoksessa Inarin kirkonkylällä",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Kun haluat tehdä itse",
+"kappaleet": [
+"Taveämmin pajassa valmistat oman matkamuiston paikallisista luonnonmateriaaleista. Kahden tunnin pajan paikat myy Visit Inari, ja ikäraja on kymmenen vuotta. Muut vierailtavat pajat ovat [pajasivulla](/fi/workshops/), ja merkkien merkitys selitetään [saamenkäsityön sivulla](/fi/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Lounaspaikan ja lyhyen kävelyn ostosten väliin löydät [Inarin kohdesivulta](https://laplandvibes.com/fi/destination/inari/).",
+"ankkuri": "Inarin kohdesivulta",
+"osoite": "https://laplandvibes.com/fi/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mistä Inarista saa saamelaisten tekemiä käsitöitä?",
+"vastaus": "Duodji Shop myy saamelaisten käsityöntekijöiden töitä, ja Samekissa hopeaseppä on itse saamelainen. Siida Shopissa on saamenkäsityötä muun museokaupan valikoiman rinnalla."
+},
+{
+"id": "k2",
+"kysymys": "Voiko Inarissa nähdä hopeasepän työssä?",
+"vastaus": "Toisinaan voi, mutta sitä ei luvata. Samekissa saa käydä pajassa aukioloaikana, ja Inarin Hopeassa työtä voi seurata ajoittain."
+},
+{
+"id": "k3",
+"kysymys": "Mitä kauppoja Inarissa on auki viikonloppuna?",
+"vastaus": "Talvella Siida Shop on auki lauantaisin. Sunnuntaina nämä neljä liikettä ovat kiinni. Kesäkaudella Siida ja Inarin Hopea palvelevat joka päivä."
+}
+]
+}

@@ -1,0 +1,130 @@
+{
+"title": "Kuksa pflegen und kaufen, Tipps aus Lappland",
+"kuvaus": "Wie Sie eine neue Kuksa mit Kaffee vorbereiten, warum Spülmittel tabu ist und wo Sie in Lappland eine Kuksa mit Ihrem Namen bekommen.",
+"h1": "Die Kuksa, ein Holzbecher, der mit der Zeit besser wird",
+"johdanto": "Eine neue Kuksa schmeckt anfangs nach Salz, und viele reißen wegen falscher Ratschläge. Hier finden Sie Anleitungen aus erster Hand zum Vorbereiten und Pflegen sowie vier Läden in Lappland, die Kuksas verkaufen. Die Tipps stammen von Lasse Laulainen, zum Zeitpunkt des Interviews mit dem Rundfunk Yle schon fast 30 Jahre in der Kuksa-Herstellung.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "Mit Kaffee vorbereiten",
+"luettelo": [
+"Gießen Sie Kaffee in den Becher und warten Sie zwei Minuten. Trinken Sie ihn nicht, denn er zieht Salz aus dem Holz.",
+"Schütten Sie den Kaffee weg und lassen Sie den Becher ein paar Stunden trocknen.",
+"Nehmen Sie einen Esslöffel warmen, feuchten Kaffeesatz aus dem Filter. Reiben Sie ihn mit dem Daumen kräftig in die Wände, bis der Satz trocken ist."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Die Öle des Kaffees ziehen ins Holz und bilden einen Film, der Wasser abweist. Danach nimmt der Becher keinen Geschmack mehr an und reißt nicht so leicht. Lag Ihrer Kuksa eine eigene Anleitung bei, folgen Sie dieser, denn nicht jede Kuksa ist gleich behandelt."
+]
+},
+{
+"id": "virheet",
+"h2": "Drei Wege, eine Kuksa zu ruinieren",
+"kappaleet": [
+"Der erste ist, einen neuen Becher mit Hochprozentigem zu füllen. Diesen Rat hört man sogar in Läden, doch laut Laulainen geht Schnaps durch das Holz hindurch, und das nächste heiße oder kalte Getränk kann den Becher sprengen. Der zweite ist Spülmittel, das ins Holz zieht und im nächsten Kaffee wieder auftaucht. Der dritte ist Lack. Ein lackierter Becher ist für Laulainen Dekoration und keine Kuksa. Im Alltag genügt es, zu trinken und den Becher trocknen zu lassen. Nach Erbsensuppe spült auch Laulainen ihn aus."
+]
+},
+{
+"id": "tunnistus",
+"h2": "So sehen Sie, was Sie kaufen",
+"kappaleet": [
+"In Lappland macht man Kuksas aus Birkenmaserknollen oder aus Maserbirke. Ein gekochter Becher schmeckt außen salzig, weil das Holz in Salzwasser gekocht wurde. Im selben Regal steht vielleicht eine Kupilka, die wie eine Kuksa aussieht, aber aus Holzfaser und Kunststoff besteht. Sie darf in die Spülmaschine und ist praktisch für Kinder beim Wandern, kommt aber aus Nordkarelien und nicht aus Lappland."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Wo Sie eine Kuksa kaufen können",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Bei Lauri vergleichen Sie Maserknolle und Maserbirke direkt nebeneinander, mit Griff für einen oder zwei Finger, und es gibt auch eine kleine für Schnaps. Einige sind mit Rentiergeweih verziert. Im Onlineshop liegen die Preise bei etwa 30 bis 130 Euro, die Namensgravur ist enthalten."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Schmuck aus Rentiergeweih",
+"tekee": "Fertigt in der eigenen Werkstatt",
+"matka": "Nah am Zentrum von Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Weihnachtsmanndorf",
+"kappaleet": [
+"Hier wird Ihr Name ins Holz gebrannt, während Sie warten, und das kostenlos. Ein guter Halt, wenn die ganze Familie je einen Becher möchte und der Weihnachtsmann nebenan wartet."
+],
+"kortti": {
+"myy": "Geweihschmuck, Schlüsselanhänger und Kuksas",
+"tekee": "Fertigt die Geweihprodukte selbst",
+"matka": "Im Weihnachtsmanndorf, neben der Polarkreislinie",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi und Äkäslompolo",
+"kappaleet": [
+"Im Skiurlaub ist Wood Jewel wahrscheinlich der nächste Kuksa-Laden. Becher und andere Holzwaren kommen aus der firmeneigenen Werkstatt in Kolari. Fragen Sie nach der Gravur, denn kostenlos ist sie bei Messerklingen."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Geweihprodukte",
+"tekee": "Fertigt in der eigenen Werkstatt in Kolari",
+"matka": "In der Fußgängerzone im Zentrum von Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Weihnachtsmanndorf",
+"kappaleet": [
+"Eine gewöhnliche Souvenir-Kuksa finden Sie im Geschenkehaus. Fragen Sie, ob der Becher geölt oder lackiert ist, denn die Kaffeebehandlung ist für unbehandeltes Holz gedacht."
+],
+"kortti": {
+"myy": "Souvenirs, Messer, Kuksas und Lederwaren",
+"tekee": "Teils eigene, teils fremde Produkte",
+"matka": "Im Geschenkehaus mitten im Dorf",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Ist Ihre Reise schon vorbei, finden Sie Kuksas und andere Holzarbeiten in der [Handwerksabteilung von Lapland Gifts](https://laplandgifts.com/de/handicrafts/).",
+"ankkuri": "Handwerksabteilung von Lapland Gifts",
+"osoite": "https://laplandgifts.com/de/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Kann man aus einer Kuksa Kaffee trinken?",
+"vastaus": "Ja, und Kaffee ist sogar das beste erste Getränk, denn er versiegelt das Holz. Nach einem Monat Gebrauch können Sie alles daraus trinken, sagt Lasse Laulainen."
+},
+{
+"id": "k2",
+"kysymys": "Wie reinigt man eine Kuksa?",
+"vastaus": "Nicht mit Spülmittel. Lasse Laulainen würde sie gar nicht waschen und spült den Becher nur nach Suppe aus."
+},
+{
+"id": "k3",
+"kysymys": "Wie behandelt man eine neue Kuksa mit Kaffee?",
+"vastaus": "Lassen Sie Kaffee zwei Minuten im Becher stehen und schütten Sie ihn weg. Nach ein paar Stunden Trocknen reiben Sie warmen Kaffeesatz in die Wände, bis er trocken ist."
+},
+{
+"id": "k4",
+"kysymys": "Aus welchem Holz ist eine Kuksa?",
+"vastaus": "Aus Birkenmaserknolle oder Maserbirke. Lauri Handicrafts in Rovaniemi fertigt Becher aus beidem, Sie können sie dort also vergleichen."
+},
+{
+"id": "k5",
+"kysymys": "Wo kann ich eine Kuksa mit meinem Namen kaufen?",
+"vastaus": "In Rovaniemi. Lauri Handicrafts graviert den Namen, und der Rovaniemi Souvenirs Shop brennt ihn ins Holz, beides kostenlos."
+}
+]
+}

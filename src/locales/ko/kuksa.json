@@ -1,0 +1,130 @@
+{
+"title": "쿡사 길들이기와 관리법, 라플란드 구입처",
+"kuvaus": "새 쿡사를 커피로 길들이는 방법, 주방 세제로 씻으면 안 되는 이유, 라플란드에서 이름을 새긴 쿡사를 살 수 있는 곳을 안내합니다.",
+"h1": "쓸수록 좋아지는 나무 컵, 쿡사",
+"johdanto": "나무 컵 쿡사(kuksa)는 새것일 때 짠맛이 나고, 잘못된 조언 때문에 갈라지는 것도 많습니다. 이 페이지에는 쿡사를 만드는 사람이 알려 주는 길들이기와 관리법, 그리고 라플란드에서 컵을 살 수 있는 가게 네 곳이 있습니다. 조언을 한 사람은 Lasse Laulainen으로, 핀란드 방송사 Yle와 인터뷰할 당시 30년 가까이 쿡사를 만들어 왔습니다.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "커피로 길들이기",
+"luettelo": [
+"컵에 커피를 붓고 2분 동안 그대로 두세요. 나무에서 소금기가 빠져나오는 중이니 마시지 마세요.",
+"커피를 따라 버리고 컵을 두어 시간 말리세요.",
+"커피 필터에서 따뜻하고 젖은 커피 찌꺼기를 한 큰술 덜어 내세요. 찌꺼기가 마를 때까지 엄지손가락으로 컵 안쪽 벽에 힘주어 문지르세요."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"커피의 기름이 나무에 스며들어 표면에 물을 밀어내는 막을 남깁니다. 그러면 쿡사가 음료 맛을 빨아들이지 않고 쉽게 갈라지지도 않습니다. 모든 쿡사가 같은 방식으로 처리된 것은 아니니, 컵에 설명서가 딸려 있다면 그것을 따르세요."
+]
+},
+{
+"id": "virheet",
+"h2": "쿡사를 망치는 세 가지 방법",
+"kappaleet": [
+"첫째는 새 컵에 독한 술을 가득 붓는 것입니다. 이런 조언은 가게에서도 여전히 들을 수 있지만, Laulainen에 따르면 독한 술은 나무를 통과해 버리고, 그다음에 담는 뜨겁거나 찬 음료 때문에 컵이 쩍 갈라질 수 있습니다. 둘째는 주방 세제로, 나무에 스며들었다가 다음 커피에서 맛이 납니다. 셋째는 니스를 칠한 컵입니다. Laulainen이 보기에 그런 컵은 장식품이지 쿡사가 아닙니다. 평소에는 마시고 나서 마르게 두기만 하면 충분합니다. 완두콩 수프를 먹은 뒤에는 Laulainen도 자기 컵을 헹굽니다."
+]
+},
+{
+"id": "tunnistus",
+"h2": "무엇을 사는지 알아보는 법",
+"kappaleet": [
+"라플란드에서 쿡사는 자작나무 옹이혹이나 컬리버치(물결무늬 자작나무)로 만듭니다. 삶은 컵은 겉면에서 짠맛이 나는데, 나무를 소금물에 삶았기 때문입니다. 같은 선반 바로 옆에 Kupilka가 있을 수도 있습니다. 쿡사처럼 보이지만 목섬유와 플라스틱으로 만든 컵입니다. 식기세척기에 넣어도 되고 아이와 함께 가는 나들이에 알맞지만, 라플란드가 아니라 북카렐리야에서 만듭니다."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "쿡사를 살 수 있는 곳",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, 로바니에미",
+"kappaleet": [
+"Lauri에서는 옹이혹으로 만든 컵과 컬리버치로 만든 컵을 나란히 볼 수 있습니다. 손잡이는 손가락 하나용과 두 개용이 있고, 독한 술을 한 모금 마시는 작은 쿡사도 있습니다. 일부는 순록 뿔로 장식했습니다. 온라인 상점 가격은 약 30유로에서 130유로이며, 이름 새김이 포함되어 있습니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 쿡사 컵, 순록 뿔 장신구",
+"tekee": "자체 공방에서 직접 제작",
+"matka": "로바니에미 시내 근처",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, 산타클로스 마을",
+"kappaleet": [
+"이곳에서는 들른 자리에서 바로 나무를 태워 이름을 넣어 주고 돈은 받지 않습니다. 온 가족이 각자 컵을 갖고 싶어 하고 산타클로스가 바로 옆에서 기다릴 때 좋은 곳입니다."
+],
+"kortti": {
+"myy": "순록 뿔 장신구, 열쇠고리, 쿡사 컵",
+"tekee": "순록 뿔 제품을 직접 제작",
+"matka": "산타클로스 마을, 북극권 경계선 옆",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, 레비와 애캐슬롬폴로",
+"kappaleet": [
+"스키 여행을 왔다면 가장 가까운 쿡사 가게는 Wood Jewel입니다. 컵과 다른 목공예품은 콜라리에 있는 회사 공방에서 옵니다. 무료로 새겨 준다고 약속하는 것은 핀란드 칼 푸코(puukko)의 칼날이니, 쿡사에 이름을 새기는 것은 따로 물어보세요."
+],
+"kortti": {
+"myy": "푸코 나이프, 쿡사 컵, 순록 뿔 공예품",
+"tekee": "콜라리의 자체 공방에서 직접 제작",
+"matka": "레비 중심가의 보행자 거리",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, 산타클로스 마을",
+"kappaleet": [
+"평범한 기념품 쿡사는 산타클로스 선물의 집에 있습니다. 커피로 길들이는 방법은 아무 처리도 하지 않은 나무를 위한 것이니, 컵에 기름을 먹였는지 니스를 칠했는지 물어보세요."
+],
+"kortti": {
+"myy": "기념품, 푸코 나이프, 쿡사 컵, 가죽 제품",
+"tekee": "일부는 자체 제품, 일부는 다른 제작자의 제품",
+"matka": "마을 한가운데 산타클로스 선물의 집 안",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "라플란드 여행이 이미 끝났다면 [Lapland Gifts의 수공예품 코너](https://laplandgifts.com/kr/handicrafts/)에서 쿡사와 다른 목공예품을 볼 수 있습니다.",
+"ankkuri": "Lapland Gifts의 수공예품 코너",
+"osoite": "https://laplandgifts.com/kr/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "쿡사로 무엇을 마실 수 있나요?",
+"vastaus": "커피부터 시작하세요. 쿡사를 만드는 사람에 따르면 한 달 동안 쓴 컵으로는 무엇이든 마실 수 있습니다."
+},
+{
+"id": "k2",
+"kysymys": "쿡사는 씻어야 하나요?",
+"vastaus": "주방 세제로는 씻지 마세요. 쿡사를 만드는 사람은 아예 씻지 않는 쪽을 택하며, 수프를 먹은 뒤에만 컵을 헹굽니다."
+},
+{
+"id": "k3",
+"kysymys": "쿡사를 커피로 어떻게 길들이나요?",
+"vastaus": "먼저 컵에 커피를 2분 동안 담아 두었다가 따라 버립니다. 두어 시간 말린 뒤, 따뜻한 커피 찌꺼기가 마를 때까지 안쪽 벽에 문지릅니다."
+},
+{
+"id": "k4",
+"kysymys": "쿡사는 어떤 나무로 만드나요?",
+"vastaus": "자작나무 옹이혹이나 컬리버치로 만듭니다. 로바니에미의 Lauri Handicrafts는 두 가지 나무로 모두 컵을 만들기 때문에 가게에서 차이를 볼 수 있습니다."
+},
+{
+"id": "k5",
+"kysymys": "이름을 새긴 쿡사는 어디에서 살 수 있나요?",
+"vastaus": "로바니에미에서 살 수 있습니다. Lauri Handicrafts는 이름을 새기고 Rovaniemi Souvenirs Shop은 나무를 태워 이름을 넣으며, 두 곳 모두 무료입니다."
+}
+]
+}

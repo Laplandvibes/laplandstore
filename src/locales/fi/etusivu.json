@@ -1,0 +1,175 @@
+{
+"title": "Lapin putiikit ja käsityöt paikkakunnittain",
+"kuvaus": "Mistä Lapista kannattaa ostaa puukko, kuksa, saamenkäsityö tai villapaita. Kerromme, kuka tekee itse, kuka myy muiden töitä ja miten perille pääsee.",
+"h1": "Lapin putiikit ja käsityöt",
+"johdanto": "Samaa matkamuistoa myydään ympäri Lappia, mutta tekijän oma kauppa jää helposti huomaamatta. Olemme koonneet liikkeet Rovaniemeltä Inariin ja kerromme jokaisesta, tekeekö se tuotteensa itse. Valitse alta paikkakunta, jossa olet, tai esine, jota etsit.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Valitse paikkakunta",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"Kolme kauppakeskusta, veitsipaja ja poronnahkalaukkujen tekijät mahtuvat samaan kaupunkiin. Täällä hoituvat sekä tuliaiset että unohtuneet talvikengät."
+],
+"linkki": "/fi/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Joulupukin Pajakylä",
+"kappaleet": [
+"Kuusi kauppaa napapiirin tuntumassa. Kaksi niistä laittaa nimen lahjaan ilman lisämaksua."
+],
+"linkki": "/fi/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"Kaikki on kävelymatkan päässä. Puukot, untuvatakit, mökin ruoat ja säilytyspaikka laukuille löytyvät keskustasta."
+],
+"linkki": "/fi/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Kaksi kylää, joista Äkäslompolo on ostospaikka. Yhden tien varrella on kolme osoitetta, joissa myydään käsityötä."
+],
+"linkki": "/fi/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"Marjahilloa kylältä, lapaset tunturin laelta ja villapaita perhetilalta."
+],
+"linkki": "/fi/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Inari",
+"kappaleet": [
+"Pohjoisen vahvin paikka saamenkäsitöille ja koruille. Kahdessa liikkeessä koru tehdään samassa talossa."
+],
+"linkki": "/fi/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "Muualla Lapissa pysähtymisen arvoiset",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik-mäki, Posio",
+"kappaleet": [
+"Posiolla keramiikkatehtaan vieressä on myymälä, josta saa poistuvia malleja, koe-eriä ja kakkoslaatua. Vanhojen Pentik-astioiden keräilijä löytää 1970- ja 1980-lukujen kuppeja. Kahvikuppimuseoon pääsee ilmaiseksi, ja talosta toiseen kuljetaan lasikäytäviä pitkin. Se on riittävä syy ajaa Posiolle, vaikka astiakaappi olisi täynnä."
+],
+"kortti": {
+"myy": "Keramiikkaa, koe-eriä ja vanhoja Pentik-astioita",
+"tekee": "Tekee itse viereisellä tehtaalla",
+"matka": "Posiolla keramiikkatehtaan vieressä",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Hetan hopeapajasta saa perinteisiä Lapin koruja ja pajan omaa mallistoa. Samalla käynnillä koru korjataan tai kiillotetaan ja katsotaan museo, josta kerrotaan [pajasivulla](/fi/workshops/)."
+],
+"kortti": {
+"myy": "Hopeakoruja, sarviriipuksia ja paikallisia neuleita",
+"tekee": "Tekee korut itse",
+"matka": "Hetan kylällä Enontekiöllä",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"Samassa osoitteessa Hetta Silverin kanssa on vaatekauppa koko perheelle. Se ei ole tuliaisliike, mutta jos pipo unohtui matkan varrelle, täältä saa uuden. Merkkejä ovat esimerkiksi Luhta, Nanso ja Rukka."
+],
+"kortti": {
+"myy": "Vaatteita ja asusteita koko perheelle",
+"tekee": "Myy muiden merkkejä",
+"matka": "Hetan kylällä Enontekiöllä",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"Rovaniemeltä Leville tai Ylläkselle ajava voi valita reitin Tornionjoen vartta. Pellossa neljän liikkeen talossa on Pentikiä, Marimekkoa, kalastusvälineitä ja paikallista käsityötä, ja Kauppahallissa Pellossa taottuja kokkiveitsiä. Auton saa lataukseen ostosten ajaksi."
+],
+"kortti": {
+"myy": "Pentikiä, Marimekkoa, erävarusteita ja käsitöitä",
+"tekee": "Neljä liikettä, pääosin muiden töitä",
+"matka": "Pellossa Tornionjoen rannalla",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Sallan taideseuran vapaaehtoiset pitävät taidekahvilaa, jossa on esillä ja myynnissä sallalaisten töitä. Kahvikupin ääressä saa itsekin tehdä käsitöitä. Ostopakkoa ei ole."
+],
+"kortti": {
+"myy": "Sallalaisten taiteilijoiden töitä ja käsitöitä",
+"tekee": "Taideseuran jäsenten omia töitä",
+"matka": "Sallan kirkonkylällä",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Etsi esineen mukaan",
+"kappaleet": [
+"[Puukko](/fi/puukko/) kannattaa kokeilla kädessä ennen ostoa, ja sivulla kerrotaan myös, miten se matkustaa lentokoneessa. Uusi [kuksa](/fi/kuksa/) otetaan käyttöön kahvilla. [Saamenkäsityön](/fi/sami-handicraft/) merkit selitetään omalla sivullaan, ja [taljojen ja sarvitöiden](/fi/reindeer-hides-and-antler/) sivulta saat hoito-ohjeen. Jos haluat nähdä tekijän työssä, aloita [pajoista](/fi/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "Miten liikkeet on valittu",
+"kappaleet": [
+"Mukana on liikkeitä, joista löytyi tarkistettavaa tietoa yrityksen omalta tai paikkakunnan viralliselta sivulta. Kun valmistajaa ei kerrota, sanomme senkin. Emme ole käyneet jokaisessa liikkeessä itse. Aukioloajat vaihtuvat Lapissa kauden mukaan, joten jokaisen kohdalla on linkki liikkeen omiin aikoihin."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Jos matka on jo ohi tai laukku täynnä, [lahjaoppaista](https://laplandgifts.com/fi/gift-guides/) näet, mitä Lapista ja muualta Suomesta voi tilata kotiin.",
+"ankkuri": "lahjaoppaista",
+"osoite": "https://laplandgifts.com/fi/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mitä Lapista kannattaa tuoda tuliaisiksi?",
+"vastaus": "Käyttöesine, jolla on tekijä. Puukko, kuksa, villalapaset tai hopeakoru kestävät vuosia, ja marjahillo ilahduttaa heti. Kysy aina, missä esine on tehty."
+},
+{
+"id": "k2",
+"kysymys": "Mistä tietää, onko matkamuisto tehty Lapissa?",
+"vastaus": "Kysy valmistajan nimi ja paikkakunta. Tällä sivustolla näet jokaisen liikkeen kohdalla, tekeekö se itse vai myykö muiden töitä."
+},
+{
+"id": "k3",
+"kysymys": "Missä Lapissa on parhaat ostosmahdollisuudet?",
+"vastaus": "Eniten kauppoja on Rovaniemellä. Suoraan tekijältä ostat helpoimmin Inarissa."
+}
+]
+}

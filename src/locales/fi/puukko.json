@@ -1,0 +1,106 @@
+{
+"title": "Lapin puukko, mistä ostaa ja miten valita",
+"kuvaus": "Puukon ja leukun ero, ilmainen nimikaiverrus, kolme Lapin puukontekijää ja se, minne puukko pakataan lentokoneessa.",
+"h1": "Lapin puukko tuliaisena ja työkaluna",
+"johdanto": "Hyvä puukko on lahja, jota käytetään vielä kymmenen vuoden päästä. Kerromme, milloin tarvitset puukon ja milloin leukun, missä nimi tulee terään ilmaiseksi ja miten veitsi matkustaa kotiin. Myyjiksi valitsimme kolme lappilaista veitsimerkkiä.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko vai leuku",
+"kappaleet": [
+"Puukolla vuollaan. Se on pieni, ohutteräinen ja tarkka, ja sillä syntyvät niin kiehiset kuin makkaratikku. Leuku on Lapin poromiesten iso veitsi, jota käytetään enemmän vesurin tapaan, eli sillä karsitaan oksia ja paloitellaan lihaa. Sen terän kulma on jyrkempi, joten hienoon vuolemiseen se sopii huonosti. Poromiehen vyöllä onkin perinteisesti ollut molemmat. Pienikokoinen matkamuistoleuku jää välimuodoksi, koska se on liian kevyt hakkaamiseen ja liian leveä vuolemiseen. Jos ostat yhden veitsen etkä asu metsässä, ota puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Kokeile kädessä ennen kuin valitset",
+"kappaleet": [
+"Purista kahvaa niin kuin aikoisit tehdä töitä. Sormien pitää mahtua sille kokonaan. Vedä puukko tupesta ja työnnä takaisin, sillä sen pitää istua tupessa napakasti. Samekin hopeaseppä kertoo, että saamelainen puukko tehdään napsahtamaan tuppeensa, koska hukattu puukko olisi erämaassa iso vahinko. Kahvoissa näkee Lapissa visakoivua ja poronsarvea, ja jokainen pala on eri näköinen."
+]
+},
+{
+"id": "tekijat",
+"h2": "Kolme tekijää Lapissa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Kun haluat nähdä, missä veitsesi syntyy, mene tänne. Puukot ja linkkuveitset tehdään omassa pajassa, jossa voi käydä arkisin. Linkkuveitsi on helpoin lahja, sillä se mahtuu taskuun. Kaiverretut mestaripuukot maksavat verkkokaupassa noin 700 euroa ja ovat enemmän keräilijän kuin kalamiehen hankinta."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvikoruja",
+"tekee": "Tekee itse omassa pajassa",
+"matka": "Rovaniemen keskustan tuntumassa",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo ja Levi",
+"kappaleet": [
+"Käyttöpuukko kohtuuhintaan on Wood Jewelin vahvuus. Yritys sanoo suunnittelevansa puukkonsa ensisijaisesti käyttöön, ja päätuotetta tehdään noin 50 000 kappaletta vuodessa. Nimen saa terään ilman lisämaksua. Käsityön lähteelle pääsee Kolarissa, mutta [Levin](/fi/levi/) ja [Äkäslompolon](/fi/yllas/) myymälät ovat useimmille lähempänä."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvitöitä",
+"tekee": "Tekee itse Kolarin verstaalla",
+"matka": "Levin keskustan kävelykadulla",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi ja Napapiiri",
+"kappaleet": [
+"Marttiinilta löytyvät saman katon alta puukot, leukut, fileointiveitset ja teroittimet. Myymälöissä on myös kakkoslaatua, joten pyydä se nähtäväksi ja arvioi vika itse. Kaiverrus kuuluu hintaan kaikissa merkin omissa kaupoissa."
+],
+"kortti": {
+"myy": "Puukkoja, leukuja ja keittiöveitsiä",
+"tekee": "Oma veitsimerkki, ei pajaa myymälässä",
+"matka": "Rovaniemen keskustassa ja Joulupukin Pajakylässä",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "Lentokoneessa puukko kuuluu ruumaan",
+"kappaleet": [
+"Finavia neuvoo pakkaamaan kaikki veitset ruumaan menevään laukkuun. Pelkällä käsimatkatavaralla lentävä ei siis saa puukkoa mukaansa. Pyydä silloin liikettä lähettämään se. Kaikki kolme tekijää postittavat tilauksia Suomen ulkopuolelle, mutta maat ja maksut vaihtelevat. Tarkista vielä oman maasi säännöt veitsen kantamisesta ennen kuin otat sen taskuun kotona."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Marttiinin malleja voi vertailla rauhassa myös [laplandgiftsissä](https://laplandgifts.com/fi/brand/marttiini/) ennen matkaa.",
+"ankkuri": "laplandgiftsissä",
+"osoite": "https://laplandgifts.com/fi/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mihin puukkoa käytetään?",
+"vastaus": "Vuolemiseen, retkiruoan laittoon, kalan perkaamiseen ja kaikkeen pieneen, missä tarvitaan terävä ja lyhyt terä."
+},
+{
+"id": "k2",
+"kysymys": "Mitä eroa on puukolla ja leukulla?",
+"vastaus": "Koko ja työ. Puukko on pieni vuolemisveitsi. Leuku on iso ja leveä, ja sillä hakataan oksia ja paloitellaan lihaa."
+},
+{
+"id": "k3",
+"kysymys": "Saako puukon ottaa lentokoneeseen?",
+"vastaus": "Matkustamoon ei. Pakkaa se ruumaan menevään laukkuun tuppi päällä."
+},
+{
+"id": "k4",
+"kysymys": "Mistä saa puukon omalla nimellä?",
+"vastaus": "Wood Jewel ja Marttiini kaivertavat nimen terään ostajalle ilmaiseksi. Varaa siihen hetki aikaa, jos kaupassa on ruuhkaa."
+}
+]
+}

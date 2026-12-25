@@ -1,0 +1,120 @@
+{
+"title": "Tiendas de Inari, talleres de joyas y artesanía sami",
+"kuvaus": "En Inari puede comprar una joya a quien la hace y artesanía sami en una tienda que conoce a sus artesanos. Cuatro sitios y el orden para visitarlos.",
+"h1": "Tiendas de Inari tras la pista del artesano",
+"johdanto": "En el pueblo de Inari hay cuatro tiendas donde merece la pena preguntar quién ha hecho la pieza. En dos de ellas, el artesano trabaja en la propia casa. El recorrido empieza en el museo, porque después de la exposición mirará con otros ojos un cinturón o un risku, el broche de plata de los sami.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Vaya entre semana",
+"kappaleet": [
+"En la temporada de invierno, tres de las cuatro abren solo de lunes a viernes. El sábado encontrará abierta Siida Shop y el domingo, ni siquiera esa. En verano es más fácil, porque Siida e Inarin Hopea abren entonces todos los días. El horario exacto está en las webs de [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) y [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Primero Siida y luego, al otro lado de la carretera",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"En la exposición del museo sami, los artesanos y artistas sami de hoy comparten espacio con la historia. En la tienda del vestíbulo tendrá en la mano los mismos materiales, como el hilo de estaño, el asta y la sisna, que es cuero de reno curtido. Las piezas llegan de distintas partes de Sápmi, la tierra de los sami, y de muchas hay solo una serie pequeña. Para un niño o para quien ama los idiomas, hay libros en sami de Inari, sami skolt y sami del norte. La venta está exenta de IVA, así que después no hay nada que reclamar. La dirección es Inarintie 46."
+],
+"kortti": {
+"myy": "Artesanía sami, textiles, delicias y libros",
+"tekee": "Trabajos de artesanos y productos propios",
+"matka": "En Siida, en el pueblo de Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Enfrente de Siida, el orfebre Matti Qvick hace sus joyas en su propio taller. Algunas llevan oro de Lemmenjoki, extraído por bateo en este mismo municipio. Hay pendientes, colgantes, anillos y joyas para hombre, y a veces se puede seguir el trabajo desde la tienda. La empresa llama a sus productos joyas de Laponia, no artesanía sami, y está dicho con claridad. La dirección es Inarintie 61."
+],
+"kortti": {
+"myy": "Joyas de plata y oro, algunas con oro de Lemmenjoki",
+"tekee": "Las hace el propio orfebre",
+"matka": "Enfrente de Siida, en Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Un taller de plata en una antigua casa de troncos",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"El platero Sami Laiti continúa el trabajo de su padre, Petteri Laiti, en un taller situado en una casa protegida que se terminó en 1945. Aquí se viene a por riskus de plata, anillos, cierres y botones. Pregunte de qué zona es el diseño del risku, porque en las joyas del traje sami los motivos dicen algo de quien las lleva. Ahora no se aceptan encargos, así que elija entre lo que ya está hecho. Laiti también da clases, y por eso conviene llamar antes de ir por la mañana. La dirección es Lehtolantie 5."
+],
+"kortti": {
+"myy": "Riskus (broches de plata), anillos y otro duodji",
+"tekee": "Las hace a mano el propio platero",
+"matka": "En el pueblo de Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Telas, libros y música sami",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Esta tienda del centro cultural sami Sajos vende trabajos de artesanos sami, y son ellos quienes fijan sus precios. La fundó Sámi Duodji ry, la asociación de los propios artesanos sami. Además de joyas y pañuelos hay paño, cintas y otros materiales para sus labores, libros en tres lenguas sami y música. La dirección es Menesjärventie 2."
+],
+"kortti": {
+"myy": "Artesanía sami, joyas, libros y música",
+"tekee": "Vende trabajos de artesanos sami",
+"matka": "En el edificio Sajos, en el pueblo de Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Si prefiere hacerlo con sus propias manos",
+"kappaleet": [
+"En el taller de Taveämmi hará su propio recuerdo con materiales naturales de la zona. Las plazas del taller, de dos horas, las vende Visit Inari, y la edad mínima es de diez años. Los demás talleres que puede visitar están en la [página de talleres](/es/workshops/), y el significado de los sellos se explica en la [página de artesanía sami](/es/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Encontrará un sitio para comer y un paseo corto entre compras en la [página del destino Inari](https://laplandvibes.com/es/destination/inari/).",
+"ankkuri": "página del destino Inari",
+"osoite": "https://laplandvibes.com/es/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Dónde comprar en Inari artesanía hecha por los sami?",
+"vastaus": "Duodji Shop vende trabajos de artesanos sami, y en Samekki el propio platero es sami. En Siida Shop hay artesanía sami junto al resto del surtido de la tienda del museo."
+},
+{
+"id": "k2",
+"kysymys": "¿Se puede ver trabajar a un platero en Inari?",
+"vastaus": "A veces sí, pero nadie lo promete. En Samekki puede visitar el taller en horario de apertura, y en Inarin Hopea se puede seguir el trabajo en algunos momentos."
+},
+{
+"id": "k3",
+"kysymys": "¿Qué tiendas de Inari abren el fin de semana?",
+"vastaus": "En invierno, Siida Shop abre los sábados. Los domingos, estas cuatro tiendas están cerradas. En la temporada de verano, Siida e Inarin Hopea abren todos los días."
+}
+]
+}

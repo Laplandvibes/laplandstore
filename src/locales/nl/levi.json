@@ -1,0 +1,126 @@
+{
+"title": "Winkels in Levi voor souvenirs, kleding en boodschappen",
+"kuvaus": "Waar vindt u in Levi een warme jas, een cadeau met naam, boodschappen voor uw huisje en bagageopslag op de laatste dag? Vijf winkels in het centrum.",
+"h1": "Winkels in Levi, van aankomst tot vertrek",
+"johdanto": "De winkels in Levi liggen op loopafstand van elkaar, dus u hoeft er geen hele dag voor uit te trekken. We zetten ze in de volgorde waarin u ze op vakantie nodig hebt, eerst de jas die ontbreekt en het eten, dan kleding voor de avond en tot slot de cadeaus. Levi heeft weinig ambachtswinkels, en we zeggen duidelijk waar de maker bekend is.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "Op de aankomstdag verrast de kou",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"Dat uw jas te dun is, merkt u meestal op de eerste avond. Lumi Shop verkoopt donsjacks en beddengoed van het Finse merk Joutsen, en in dezelfde schappen liggen cadeaus en souvenirs. De winkel zit aan de Levintie, tussen de receptie van Design Hotel Levi en Classic Pizza."
+],
+"kortti": {
+"myy": "Donsjacks van Joutsen en souvenirs",
+"tekee": "Verkoopt andere merken",
+"matka": "Naast Design Hotel Levi",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "Supermarkten en Alko",
+"kappaleet": [
+"De koelkast in uw huisje vult u bij K-Supermarket LeviMarket of S-market, allebei in het centrum. Alko, de staatswinkel voor alcohol, zit in hetzelfde gebouw als S-market aan de Leviraitti. Neem uw identiteitsbewijs mee. Alko in Levi controleert de leeftijd van iedereen die jonger dan 30 lijkt, en dat geldt voor het hele gezelschap."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "Eens iets anders dan een skibroek",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"Fabe redt u als het diner om een netter shirt vraagt dan uw thermokleding. Het is een gewone kledingwinkel voor dames en heren, voor feestjes en voor elke dag, en wil ook geen souvenirwinkel zijn. U vindt Fabe op Hiihtäjänkuja 10."
+],
+"kortti": {
+"myy": "Kleding voor feestjes en voor elke dag",
+"tekee": "Verkoopt andere merken",
+"matka": "In het centrum van Levi",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik en Shepherd in één winkel, met daarnaast woontextiel en kleding. Lisbet komt uit Ylitornio, waar de andere winkel zit. Nergens in Levi koopt u makkelijker Fins design als cadeau. Het adres is Keskuskuja 2 B."
+],
+"kortti": {
+"myy": "Marimekko, Aarikka, Pentik en woontextiel",
+"tekee": "Verkoopt andere merken",
+"matka": "In het centrum van Levi",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "De laatste dag, cadeaus en koffers",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"Koopt u in Levi maar één souvenir, koop het dan hier. Wood Jewel maakt puukko’s (Finse messen), kuksa’s (houten bekers) en producten van rendiergewei in de eigen werkplaats in Kolari, en in het lemmet van een puukko komt gratis een naam. De materialen zijn Fins maserberkenhout, gekleurd gelamineerd berkenhout en rendiergewei. De goedkoopste artikelen kosten minder dan vijf euro. De winkel verkoopt ook zilveren sieraden, rendierhuiden en saunatextiel van anderen, dus vraag ernaar als u iets van Wood Jewel zelf wilt. U vindt de winkel aan de voetgangersstraat, op Torikuja 4 B."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en producten van gewei",
+"tekee": "Zelf gemaakt in de werkplaats in Kolari",
+"matka": "Aan de voetgangersstraat in het centrum van Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "Postkantoor en Winkel van de Kerstman",
+"kappaleet": [
+"Schrijf hier een kaart, dan krijgt die het speciale poststempel van de Kerstman en vertrekt hij uit de rode toverbrievenbus. De winkel heeft het hele jaar kerstspullen, souvenirs en lokaal handwerk. De meest praktische reden om langs te gaan is de bagageopslag, voor de dag dat u ’s ochtends uw kamer uit moet en pas ’s avonds vliegt. Het adres is Leviraitti 26."
+],
+"kortti": {
+"myy": "Ansichtkaarten, kerstartikelen en souvenirs",
+"tekee": "Verkoopt werk van anderen",
+"matka": "In het centrum van Levi",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Zijn de souvenirs ingepakt? De bussen naar het vliegveld van Kittilä en naar de trein in Kolari staan in de [vervoersgids voor Levi](https://laplandtransport.com/nl/city/levi/).",
+"ankkuri": "vervoersgids voor Levi",
+"osoite": "https://laplandtransport.com/nl/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Is er een supermarkt in Levi?",
+"vastaus": "Ja, in het centrum zitten K-Supermarket LeviMarket en S-market. De openingstijden van beide staan op de [toeristische website van Levi](https://www.levi.fi/en/info/openinghours/shops/)."
+},
+{
+"id": "k2",
+"kysymys": "Kan ik in Levi handgemaakte souvenirs kopen?",
+"vastaus": "Ja. Wood Jewel maakt puukko’s, kuksa’s en producten van gewei zelf in Kolari en verkoopt ze in het centrum van Levi. In het Postkantoor van de Kerstman ligt ook werk van lokale makers."
+},
+{
+"id": "k3",
+"kysymys": "Waar laat ik mijn bagage op de laatste dag?",
+"vastaus": "Het Postkantoor van de Kerstman aan de Leviraitti heeft bagageopslag. Vraag in de winkel naar de prijs en de openingstijden."
+}
+]
+}

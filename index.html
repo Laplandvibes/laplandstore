@@ -1,49 +1,15 @@
 <!doctype html>
-<html lang="fi">
+<html lang="en">
   <head>
-    <!-- LV-LOCALE-TITLE (managed by scripts/inject_locale_titles.mjs) -->
-    <script>
-      (function () {
-        try {
-          var T = {"en":"Lapland Shops and Crafts from Rovaniemi to Inari","fi":"Lapin putiikit ja käsityöt Rovaniemeltä Inariin","de":"Boutiquen und Handwerk in Lappland, von Rovaniemi bis Inari","ja":"ラップランドのお店と工芸品、ロヴァニエミからイナリまで","es":"Tiendas y artesanía de Laponia, de Rovaniemi a Inari","pt-br":"Lojas e artesanato da Lapônia, de Rovaniemi a Inari","zh-cn":"拉普兰精品店与手工艺品，从罗瓦涅米到伊纳里","kr":"라플란드 상점과 공예품, 로바니에미에서 이나리까지","fr":"Boutiques et artisanat de Laponie, de Rovaniemi à Inari","it":"Botteghe e artigianato della Lapponia, da Rovaniemi a Inari","nl":"Winkels en ambacht in Lapland, van Rovaniemi tot Inari","sv":"Butiker och hantverk i Lappland, från Rovaniemi till Inari"};
-          var path = location.pathname || '/';
-          var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
-          var loc = 'en';
-          for (var p in map) {
-            if (path === '/' + p || path.indexOf('/' + p + '/') === 0) { loc = map[p]; break; }
-          }
-          // Otsikkovartija: T:ta kaytetaan vain, kun sivulla ei ole otsikkoa tai muunkielinen
-          // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
-          // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
-          // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "Lapin putiikit ja käsityöt Rovaniemeltä Inariin";
-          var aseta = function () {
-            try {
-              var nyt = (document.title || '').trim();
-              if (T[loc] && (!nyt || (nyt === oletus && loc !== 'en'))) document.title = T[loc];
-            } catch (e) { /* fail silent */ }
-          };
-          if (document.readyState === 'loading') {
-            document.addEventListener('readystatechange', function kun() {
-              document.removeEventListener('readystatechange', kun);
-              aseta();
-            });
-          } else aseta();
-        } catch (e) { /* fail silent */ }
-      })();
-    </script>
-    <!-- /LV-LOCALE-TITLE -->
     <!-- LV-SYNC-LOCALE-REDIRECT (managed by scripts/inject_sync_redirect.mjs) -->
     <script>
       (function () {
         try {
           var path = location.pathname || '/';
-          // Already on a locale prefix? — never override
           var prefixes = ['/fi','/de','/ja','/es','/br','/cn','/kr','/fr','/it','/nl','/sv'];
           for (var i = 0; i < prefixes.length; i++) {
             if (path === prefixes[i] || path.indexOf(prefixes[i] + '/') === 0) return;
           }
-          // Only redirect from bare root or sub-pages without a locale prefix
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', 'pt-br': 'br', 'zh-cn': 'cn', ko: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var stored = null;
           try { stored = localStorage.getItem('lv_locale_choice'); } catch (e) {}
@@ -51,13 +17,13 @@
           if (stored) {
             var k = stored.toLowerCase();
             if (map[k]) target = '/' + map[k];
-            else if (k === 'en') return; // explicit EN choice — stay
+            else if (k === 'en') return;
           }
           if (!target) {
             var langs = navigator.languages || [navigator.language || 'en'];
             for (var j = 0; j < langs.length; j++) {
               var l = (langs[j] || '').toLowerCase();
-              if (l.indexOf('en') === 0) return; // EN browser — stay on /
+              if (l.indexOf('en') === 0) return;
               if (l.indexOf('fi') === 0) { target = '/fi'; break; }
               if (l.indexOf('de') === 0) { target = '/de'; break; }
               if (l.indexOf('ja') === 0) { target = '/ja'; break; }
@@ -76,50 +42,52 @@
           if (location.search) dest += location.search;
           if (location.hash) dest += location.hash;
           location.replace(dest);
-        } catch (err) { /* fail silent — fall through to React-based redirect */ }
+        } catch (err) { /* fail silent */ }
       })();
     </script>
     <!-- /LV-SYNC-LOCALE-REDIRECT -->
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
-    <title>Lapin putiikit ja käsityöt Rovaniemeltä Inariin</title>
+    <title>Lapland shops and crafts, town by town</title>
+    <meta name="description" content="Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there." />
+    <link rel="preload" href="/fonts/SchibstedGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandStore.fi" />
-    <meta property="og:title" content="Lapin putiikit ja käsityöt Rovaniemeltä Inariin" />
-    <meta property="og:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
+    <meta property="og:title" content="Lapland shops and crafts, town by town" />
+    <meta property="og:description" content="Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there." />
     <meta property="og:url" content="https://laplandstore.fi/" />
-    <meta property="og:locale" content="fi_FI" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image:alt" content="Kuksa cups in a souvenir shop in Inari. #LAPLANDSTORE" />
     <link rel="canonical" href="https://laplandstore.fi/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="twitter:title" content="Lapin putiikit ja käsityöt Rovaniemeltä Inariin" />
-    <meta name="twitter:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
+    <meta name="twitter:site" content="@laplandvibes" />
+    <meta name="twitter:creator" content="@laplandvibes" />
+    <meta name="twitter:title" content="Lapland shops and crafts, town by town" />
+    <meta name="twitter:description" content="Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there." />
     <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
          ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->
     <!-- LV-EVASTEET -->
-      <!-- Open Graph image (1200×630 JPEG) -->
+    <!-- Open Graph image (1200×630 JPEG) -->
     <meta property="og:image" content="https://laplandstore.fi/og.jpg?v=29f15998" />
     <meta property="og:image:secure_url" content="https://laplandstore.fi/og.jpg?v=29f15998" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="A leather-sheathed puukko knife and a wooden-handled axe on a tree stump among wood chips. #LAPLANDSTORE" />
-    <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://laplandstore.fi/og.jpg?v=29f15998" />
-    <meta name="twitter:image:alt" content="A leather-sheathed puukko knife and a wooden-handled axe on a tree stump among wood chips. #LAPLANDSTORE" />
-      <!-- Favicon stack (LV ecosystem unified design) -->
+    <meta name="twitter:image:alt" content="Kuksa cups in a souvenir shop in Inari. #LAPLANDSTORE" />
+    <!-- Favicon stack (LV ecosystem unified design) -->
     <link rel="icon" href="/favicon.svg?v=20261114" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261114" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#002F6C" />
     <meta name="apple-mobile-web-app-title" content="LaplandStore" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <!-- JSON-LD: Organization + WebSite. Etusivun putiikkilista (ItemList) tulee tiedostosta scripts/putiikit-html.mjs. -->
+    <!-- JSON-LD: Organization + WebSite. Sivujen omat ItemList- ja FAQPage-tiedot lisää scripts/lisaa-jsonld.mjs. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -131,11 +99,7 @@
           "alternateName": "#LaplandStore",
           "url": "https://laplandstore.fi/",
           "logo": "https://laplandstore.fi/og-default.jpg",
-          "parentOrganization": {
-            "@type": "Organization",
-            "name": "LaplandVibes",
-            "url": "https://laplandvibes.com/"
-          },
+          "parentOrganization": { "@type": "Organization", "name": "LaplandVibes", "url": "https://laplandvibes.com/" },
           "sameAs": [
             "https://www.facebook.com/laplandvibes",
             "https://www.instagram.com/laplandvibesofficial",
@@ -154,8 +118,6 @@
       ]
     }
     </script>
-    <!-- GetYourGuiden kumppanianalytiikka ladataan vasta evästesuostumuksen jälkeen,
-         ks. src/lib/consent.ts. -->
     <!-- Umami Cloud — cookieless analytics, no consent gate needed (writes nothing to the browser) -->
     <script async src="https://cloud.umami.is/script.js" data-website-id="522fe23f-e601-4938-bf6f-97314733123a" data-domains="laplandstore.fi,www.laplandstore.fi" data-exclude-hash="true"></script>
   </head>

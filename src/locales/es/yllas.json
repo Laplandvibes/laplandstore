@@ -1,0 +1,126 @@
+{
+"title": "Tiendas de Ylläs en Äkäslompolo y Ylläsjärvi",
+"kuvaus": "Ylläs tiene dos pueblos y cada uno sus propias tiendas. Dónde comprar artesanía, una lámpara de pino viejo, comida y regalos sin rodear el fell en balde.",
+"h1": "Las tiendas de Ylläs, pueblo a pueblo",
+"johdanto": "Antes de salir de compras, mire en qué pueblo se aloja. Äkäslompolo y Ylläsjärvi están en lados opuestos del fell, el monte bajo y redondeado de Laponia, y la mayoría de las tiendas de artesanía están en Äkäslompolo. Aquí verá qué se vende en cada pueblo y cuándo merece la pena pasar al otro lado.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Tunturintie, en Äkäslompolo, es la calle comercial de Ylläs",
+"kappaleet": [
+"Hay tres direcciones en la misma calle, en los números 6, 16 y 22. Puede dejar el coche en un sitio y hacer el resto a pie."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"En 1970, Maila Alatalo empezó a vender su artesanía, astas de reno y pieles en el patio de su casa natal, en marzo y abril. Dos años después se trasladó allí un edificio, y hoy la tienda la lleva ya la segunda generación. Se presenta como la más grande de Ylläs en su género. Busque aquí objetos de kelo (pino seco y gris que murió en pie), hueso, asta y vidrio, hechos de uno en uno por sus autores, o unas manoplas y unas zapatillas de casa para esa misma noche. La tienda está en el cruce del pueblo."
+],
+"kortti": {
+"myy": "Piezas de madera, asta y cuero, joyas y prendas de punto",
+"tekee": "Sobre todo artesanía de otros",
+"matka": "En el cruce de Äkäslompolo",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"El puukko (cuchillo finlandés) que compre aquí habrá hecho un viaje corto. Se fabrica en el taller de Kolari, en el mismo municipio que Äkäslompolo. La empresa hace unos 50.000 puukkos al año y graba gratis un nombre en la hoja. Si llega por Kolari en tren o en coche, hay otra tienda cerca del taller, en Jokijalantie."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y piezas de asta de reno",
+"tekee": "Se hace en su propio taller de Kolari",
+"matka": "En el pueblo de Äkäslompolo",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"Parte de la artesanía más original de Ylläs se expone en un café. Vesa Kaulanen, de Äkäslompolo, hace lámparas de mesa, apliques y portavelas de kelo y asta de reno, y con algunas maderas le ha echado una mano un castor. Puede encargar a medida una lámpara o el cartel con el nombre de su cabaña. La exposición con venta está en Cafe & Kitchen Well. Llame antes de venir desde lejos, porque solo se expone lo que está terminado en ese momento."
+],
+"kortti": {
+"myy": "Lámparas y portavelas de kelo y asta de reno",
+"tekee": "Se hace a mano en Äkäslompolo",
+"matka": "Expuesto en un café del pueblo de Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "La compra y Alko en una sola parada",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa, en Sannanrannantie, es el centro de la vida del pueblo. Además de alimentación tiene artículos de pequeños productores locales, un mostrador de quesos, una sección de productos de Laponia y el Kota Bistro, de 25 plazas. En el mismo edificio está Alko, la tienda estatal de bebidas alcohólicas, y en el vestíbulo hay un punto de información para viajeros. En los ajetreados días de cambio de huéspedes, puede hacer la compra por internet de antemano y pasar solo a recogerla."
+],
+"kortti": {
+"myy": "Comida, delicias de pequeños productores y recuerdos",
+"tekee": "Vende productos de otros",
+"matka": "En el centro de Äkäslompolo",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "En el lado de Ylläsjärvi",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"Si se aloja en Ylläsjärvi, no tiene que rodear el fell para comprar regalos. Ylläspuoti vende recuerdos y artesanía a orillas del lago, en Tirroniementie 2, y también tiene lámparas de UniKelo. Los productos los hacen otros. El supermercado del pueblo es K-Market Eelin kauppa, y hay una tienda más pequeña en la estación de esquí."
+],
+"kortti": {
+"myy": "Recuerdos y artesanía",
+"tekee": "Vende trabajos de otros",
+"matka": "En el pueblo de Ylläsjärvi",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "De un pueblo a otro sin coche",
+"kappaleet": [
+"El esquibús va de Äkäslompolo y de Ylläsjärvi al fell y al otro lado. Mire el horario antes de salir de compras."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Los datos del esquibús, del autobús del aeropuerto y del autobús de la estación de Kolari están en la [guía de transporte de Ylläs](https://laplandtransport.com/es/city/yllas/).",
+"ankkuri": "guía de transporte de Ylläs",
+"osoite": "https://laplandtransport.com/es/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué supermercados hay en Ylläs?",
+"vastaus": "En Äkäslompolo está K-Market Jounin Kauppa y en el pueblo de Ylläsjärvi, K-Market Eelin kauppa. Además, la estación de esquí de Ylläsjärvi tiene una tienda de alimentación más pequeña."
+},
+{
+"id": "k2",
+"kysymys": "¿Qué se vende en Jounin Kauppa?",
+"vastaus": "Alimentación, quesos especiales, delicias de pequeños productores, productos de Laponia, recuerdos, ropa y artículos para el hogar. En el Kota Bistro se puede comer."
+},
+{
+"id": "k3",
+"kysymys": "¿Hay tienda Alko en Ylläs?",
+"vastaus": "Sí, en Äkäslompolo, en el mismo edificio que K-Market Jounin Kauppa."
+}
+]
+}

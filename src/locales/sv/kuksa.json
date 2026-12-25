@@ -1,0 +1,130 @@
+{
+"title": "Kuksa, kåsa i trä från Lappland, skötsel och butiker",
+"kuvaus": "Så inviger du en ny kuksa, en kåsa i trä, med kaffe. Läs varför du inte ska använda diskmedel och var i Lappland du köper en med ditt eget namn.",
+"h1": "Kuksa, kåsan i trä som blir bättre när den används",
+"johdanto": "En ny kuksa smakar salt i början, och många spricker på grund av fel råd. Här får du en kuksamakares anvisningar för hur du inviger och sköter kåsan, och fyra butiker i Lappland där du kan köpa en. Råden kommer från Lasse Laulainen, som hade gjort kuksor i nästan 30 år när finska public service-bolaget Yle gjorde en intervju.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "Inviga kuksan med kaffe",
+"luettelo": [
+"Häll kaffe i koppen och låt det stå i två minuter. Drick det inte, för nu löses salt ut ur träet.",
+"Häll bort kaffet och låt koppen torka i ett par timmar.",
+"Ta en matsked varm, blöt kaffesump ur filtret. Gnid in den hårt i insidan med tummen tills sumpen är torr."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Fettet i kaffet tränger in i träet och lämnar en hinna på ytan som stöter bort vatten. Efter det tar kuksan inte åt sig smaken av drycken och spricker inte lika lätt. Fick du med en anvisning till koppen ska du följa den, för alla kuksor har inte behandlats på samma sätt."
+]
+},
+{
+"id": "virheet",
+"h2": "Tre sätt att förstöra en kuksa",
+"kappaleet": [
+"Det första är att fylla en ny kopp med sprit. Rådet hörs fortfarande även i butiker, men enligt Laulainen går spriten rakt igenom träet, och nästa heta eller kalla dryck kan få koppen att spricka. Det andra är diskmedel, som sugs in i träet och känns i nästa kopp kaffe. Det tredje är en lackad kopp, som enligt Laulainen är en prydnad och inte någon kuksa alls. I vardagen räcker det att du dricker och sedan låter koppen torka. Efter ärtsoppa sköljer även Laulainen ur sin."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Så ser du vad du köper",
+"kappaleet": [
+"I Lappland görs en kuksa av björkvril eller masurbjörk. Utsidan på en kokt kopp smakar salt, eftersom träet har kokats i saltvatten. På samma hylla kan det stå en Kupilka, som ser ut som en kuksa men är gjord av träfiber och plast. Den tål maskindisk och passar bra till barn på utflykt, men den tillverkas i Norra Karelen och inte i Lappland."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Här kan du köpa en kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Hos Lauri ser du koppar av vril och masurbjörk sida vid sida, handtag för ett eller två fingrar och en liten kuksa för sprit. En del är dekorerade med renhorn. Priserna i webbutiken ligger på omkring 30 till 130 euro, och då ingår namngravyren."
+],
+"kortti": {
+"myy": "Knivar, kuksor och smycken av renhorn",
+"tekee": "Tillverkar själv i egen verkstad",
+"matka": "Nära centrum i Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Santa Claus Village",
+"kappaleet": [
+"Här bränns namnet in i träet medan du är på plats, och det kostar inget. Ett bra ställe när hela familjen vill ha varsin kopp och jultomten väntar alldeles intill."
+],
+"kortti": {
+"myy": "Smycken av renhorn, nyckelringar och kuksor",
+"tekee": "Tillverkar sin egen hornslöjd",
+"matka": "I Santa Claus Village, intill polcirkelns linje",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi och Äkäslompolo",
+"kappaleet": [
+"Är du på skidsemester ligger Wood Jewel närmast till hands för en kuksa. Kopparna och de andra träsakerna kommer från företagets verkstad i Kolari. Fråga särskilt om namngravyr, för det är på knivblad den utlovas gratis."
+],
+"kortti": {
+"myy": "Knivar, kuksor och hornslöjd",
+"tekee": "Tillverkar själv i verkstaden i Kolari",
+"matka": "På gågatan i centrala Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Santa Claus Village",
+"kappaleet": [
+"En vanlig souvenirkuksa hittar du i Jultomtens presenthus. Fråga om koppen är oljad eller lackad, för kaffebehandlingen är avsedd för obehandlat trä."
+],
+"kortti": {
+"myy": "Souvenirer, knivar, kuksor och lädervaror",
+"tekee": "Delvis egna, delvis andras produkter",
+"matka": "I Jultomtens presenthus, mitt i byn",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Är Lapplandsresan redan över kan du titta på kuksor och annan träslöjd bland [hantverket hos Lapland Gifts](https://laplandgifts.com/sv/handicrafts/).",
+"ankkuri": "hantverket hos Lapland Gifts",
+"osoite": "https://laplandgifts.com/sv/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vad kan man dricka ur en kuksa?",
+"vastaus": "Börja med kaffe. När koppen har använts i en månad kan du enligt kuksamakaren dricka vad som helst ur den."
+},
+{
+"id": "k2",
+"kysymys": "Ska man diska en kuksa?",
+"vastaus": "Inte med diskmedel. Kuksamakaren skulle inte diska den alls och sköljer bara ur koppen efter soppa."
+},
+{
+"id": "k3",
+"kysymys": "Hur behandlar jag en kuksa med kaffe?",
+"vastaus": "Först får kaffet stå i koppen i två minuter, sedan hälls det bort. Efter ett par timmars torkning gnider du in varm kaffesump i insidan tills sumpen är torr."
+},
+{
+"id": "k4",
+"kysymys": "Vilket träslag görs en kuksa av?",
+"vastaus": "Björkvril eller masurbjörk. I Rovaniemi gör Lauri Handicrafts koppar av båda, så du kan se skillnaden i butiken."
+},
+{
+"id": "k5",
+"kysymys": "Var får jag en kuksa med mitt namn på?",
+"vastaus": "I Rovaniemi. Lauri Handicrafts graverar namnet och Rovaniemi Souvenirs Shop bränner in det i träet, båda gratis."
+}
+]
+}

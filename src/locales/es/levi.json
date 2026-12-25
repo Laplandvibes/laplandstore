@@ -1,0 +1,126 @@
+{
+"title": "Tiendas en Levi para recuerdos, ropa y comida",
+"kuvaus": "Dónde comprar en Levi ropa de abrigo, un regalo con nombre grabado y comida para la cabaña, y dónde dejar las maletas el último día. Cinco tiendas del centro.",
+"h1": "Tiendas de Levi, del primer día al último",
+"johdanto": "En Levi se va andando de una tienda a otra, así que no hace falta reservar un día entero para las compras. Las presentamos en el orden en que suelen hacer falta durante las vacaciones, primero el abrigo que falta y la comida, luego la ropa para la noche y al final los regalos. En Levi hay pocas tiendas de artesanía, y decimos claramente en cuáles se sabe quién es el artesano.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "El día de llegada, cuando sorprende el frío",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"Que el abrigo es demasiado fino se suele descubrir la primera noche. Lumi Shop vende plumíferos y ropa de cama de la marca finlandesa Joutsen, y en los mismos estantes hay regalos y recuerdos. Está en Levintie, entre la recepción de Design Hotel Levi y Classic Pizza."
+],
+"kortti": {
+"myy": "Plumíferos de Joutsen y recuerdos",
+"tekee": "Vende otras marcas",
+"matka": "Junto a Design Hotel Levi",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "Supermercados y Alko",
+"kappaleet": [
+"La nevera de la cabaña se llena en K-Supermarket LeviMarket o en S-market, los dos en el centro. Alko, la tienda estatal de bebidas alcohólicas, comparte edificio con S-market en Leviraitti. Lleve un documento de identidad, porque en el Alko de Levi comprueban la edad de todo el que aparente menos de 30 años, y también la de todo su grupo."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "Algo más que pantalones de esquí",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"Cuando la cena pide algo más elegante que la ropa térmica, Fabe le saca del apuro. Es una tienda de ropa normal para mujer y hombre, de fiesta y de diario, y no pretende ser una tienda de recuerdos. La encontrará en Hiihtäjänkuja 10."
+],
+"kortti": {
+"myy": "Ropa de fiesta y de diario",
+"tekee": "Vende otras marcas",
+"matka": "En el centro de Levi",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik y Shepherd en una misma tienda, además de textiles para el hogar y ropa. Lisbet viene de Ylitornio, donde tiene otra tienda. Es el sitio más fácil de Levi para comprar un regalo de diseño finlandés. La dirección es Keskuskuja 2 B."
+],
+"kortti": {
+"myy": "Marimekko, Aarikka, Pentik y textiles para el hogar",
+"tekee": "Vende otras marcas",
+"matka": "En el centro de Levi",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "El último día, regalos y maletas",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"Si compra un solo recuerdo en Levi, que sea aquí. Los puukkos (cuchillos finlandeses), las kuksas (tazas de madera) y los objetos de asta de reno de Wood Jewel se hacen en el taller de la empresa en Kolari, y en la hoja del puukko le graban un nombre gratis. Los materiales son abedul rizado finlandés, láminas de abedul teñidas y asta de reno. Los artículos más baratos cuestan menos de cinco euros. También se venden joyas de plata, pieles de reno y textiles para la sauna hechos por otros, así que pregunte si quiere una pieza de la casa. La tienda está en la calle peatonal, en Torikuja 4 B."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y piezas de asta de reno",
+"tekee": "Se hace en su propio taller de Kolari",
+"matka": "En la calle peatonal del centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "Oficina de Correos y Tienda de Papá Noel",
+"kappaleet": [
+"La postal que escriba aquí llevará el matasellos especial de Papá Noel y saldrá de un buzón mágico rojo. La tienda tiene artículos navideños, recuerdos y artesanía local todo el año. El motivo más práctico para entrar es la consigna de equipaje, para cuando hay que dejar la habitación por la mañana y el vuelo sale por la noche. La dirección es Leviraitti 26."
+],
+"kortti": {
+"myy": "Postales, artículos navideños y recuerdos",
+"tekee": "Vende trabajos de otros",
+"matka": "En el centro de Levi",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Con las compras ya en la maleta, encontrará los autobuses al aeropuerto de Kittilä y al tren de Kolari en la [guía de transporte de Levi](https://laplandtransport.com/es/city/levi/).",
+"ankkuri": "guía de transporte de Levi",
+"osoite": "https://laplandtransport.com/es/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Hay supermercado en Levi?",
+"vastaus": "Sí, en el centro están K-Supermarket LeviMarket y S-market. El horario de los dos figura en la [web de turismo de Levi](https://www.levi.fi/en/info/openinghours/shops/)."
+},
+{
+"id": "k2",
+"kysymys": "¿Se venden en Levi recuerdos hechos a mano?",
+"vastaus": "Sí. Wood Jewel hace sus propios puukkos, kuksas y piezas de asta en Kolari y los vende en el centro de Levi. Además, en la Oficina de Correos de Papá Noel hay trabajos de artesanos locales."
+},
+{
+"id": "k3",
+"kysymys": "¿Dónde dejar las maletas el último día?",
+"vastaus": "La Oficina de Correos de Papá Noel, en Leviraitti, tiene consigna de equipaje. Consulte el precio y el horario en la tienda."
+}
+]
+}

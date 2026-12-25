@@ -1,0 +1,120 @@
+{
+"title": "Inari shops, silversmiths and Sámi handicrafts",
+"kuvaus": "In Inari you can buy jewellery from the smith and Sámi handicrafts from a shop that knows its makers. Four places, in the order we would visit them.",
+"h1": "Inari shops where you can meet the maker",
+"johdanto": "Inari village has four shops where it pays to ask who made what you are holding. In two of them the maker works in the building. Our route starts at the museum, because after the exhibition you will look at a belt or a brooch with different eyes.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Come on a weekday",
+"kappaleet": [
+"In the winter season three of the four are open on weekdays only. On Saturday you will get into Siida Shop, and on Sunday not even there. Summer is easier, since Siida and Inarin Hopea then open every day. Exact hours are on the shops’ own websites, [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) and [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Siida first, then across the road",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"In the Sámi Museum’s exhibition, today’s Sámi craftspeople and artists stand side by side with history. In the lobby shop you can pick up the same materials, pewter thread, antler and sisna, which is tanned reindeer hide. The work comes from all over Sápmi, and many items exist only in small batches. For a child or a language lover, there are books in Inari, Skolt and Northern Sámi. Sales here are free of VAT, so there is nothing to claim back. The address is Inarintie 46."
+],
+"kortti": {
+"myy": "Sámi handicrafts, textiles, treats and books",
+"tekee": "Work by craftspeople, plus its own products",
+"matka": "In Siida, Inari village",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Opposite Siida, goldsmith Matti Qvick makes the jewellery in a workshop on site. Some pieces contain gold from Lemmenjoki, a river in this same municipality. There are earrings, pendants, rings and jewellery for men, and at times you can watch the work. The company calls its pieces Lapland jewellery, not Sámi handicraft, which is honest of it. The address is Inarintie 61."
+],
+"kortti": {
+"myy": "Silver and gold jewellery, some with Lemmenjoki gold",
+"tekee": "Made by the goldsmith",
+"matka": "Opposite Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "A silver workshop in an old log house",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Silversmith Sami Laiti carries on the work of Petteri Laiti, the previous generation, in a listed house completed in 1945. People come here for silver brooches called risku, and for rings, clasps and buttons. Ask where the design of a brooch comes from, because the patterns worn with Sámi dress say something about the wearer. Custom orders are not being taken at the moment, so choose from what is ready. Laiti also teaches, so phone ahead if you want to visit in the morning. The address is Lehtolantie 5."
+],
+"kortti": {
+"myy": "Silver brooches, rings and other duodji",
+"tekee": "Handmade by the silversmith",
+"matka": "In Inari village",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Cloth, books and Sámi music",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"This shop in the Sámi cultural centre Sajos sells work by Sámi craftspeople, and the makers set their own prices. It was founded by Sámi Duodji ry, the craftspeople’s own association. Besides jewellery and shawls there is broadcloth, ribbon and other materials for your own projects, books in three Sámi languages, and music. The address is Menesjärventie 2."
+],
+"kortti": {
+"myy": "Sámi handicrafts, jewellery, books and music",
+"tekee": "Sells work by Sámi makers",
+"matka": "In the Sajos building in Inari village",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "If you would like to make something yourself",
+"kappaleet": [
+"At Taveämmi’s workshop you make your own souvenir from local natural materials. Visit Inari sells places on the two-hour session, and the minimum age is ten. Other workshops you can visit are on our [workshops page](/workshops/), and the certification marks are explained on the [Sámi handicraft page](/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "For lunch and a short walk between shops, see the [Inari destination page](https://laplandvibes.com/destination/inari/).",
+"ankkuri": "Inari destination page",
+"osoite": "https://laplandvibes.com/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Where can I buy handicrafts made by Sámi people in Inari?",
+"vastaus": "Duodji Shop sells work by Sámi craftspeople, and the silversmith at Samekki is Sámi. Siida Shop has Sámi handicrafts alongside the rest of its museum shop range."
+},
+{
+"id": "k2",
+"kysymys": "Can I watch a silversmith at work in Inari?",
+"vastaus": "Sometimes, but nobody promises it. You can visit the Samekki workshop during opening hours, and at Inarin Hopea you can sometimes watch the work."
+},
+{
+"id": "k3",
+"kysymys": "Which shops in Inari are open at the weekend?",
+"vastaus": "In winter, Siida Shop opens on Saturdays. On Sundays all four are closed. In summer, Siida and Inarin Hopea open every day."
+}
+]
+}

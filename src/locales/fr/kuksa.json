@@ -1,0 +1,130 @@
+{
+"title": "Kuksa, entretien et où en acheter en Laponie",
+"kuvaus": "Comment préparer une kuksa neuve avec du café, pourquoi éviter le liquide vaisselle et où acheter en Laponie une kuksa à votre nom.",
+"h1": "La kuksa, une tasse en bois qui se bonifie",
+"johdanto": "Une kuksa neuve a d’abord un goût de sel, et beaucoup se fendent à cause de mauvais conseils. Voici comment la préparer et l’entretenir, selon une personne du métier, et quatre boutiques de Laponie qui en vendent. Les conseils sont de Lasse Laulainen, qui fabriquait des kuksas depuis presque 30 ans au moment d’un entretien avec la radiotélévision Yle.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "La préparer avec du café",
+"luettelo": [
+"Versez du café dans la tasse et attendez deux minutes. Ne le buvez pas, car il fait sortir le sel du bois.",
+"Jetez le café et laissez sécher la tasse une ou deux heures.",
+"Prenez dans le filtre une cuillère à soupe de marc de café chaud et humide. Frottez-en fort les parois avec le pouce jusqu’à ce que le marc soit sec."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Les huiles du café pénètrent dans le bois et y laissent un film qui repousse l’eau. Ensuite, la tasse ne prend plus le goût des boissons et se fend moins facilement. Si votre tasse est livrée avec une notice, suivez-la, car toutes les kuksas ne sont pas traitées de la même façon."
+]
+},
+{
+"id": "virheet",
+"h2": "Trois façons d’abîmer une kuksa",
+"kappaleet": [
+"La première est de remplir une tasse neuve d’alcool fort. On l’entend même dans les boutiques, mais selon Laulainen, l’alcool traverse le bois, et la boisson suivante, chaude ou froide, peut alors fendre la tasse. La deuxième est le liquide vaisselle, qui s’imprègne et revient dans le café suivant. La troisième est le vernis. Pour Laulainen, une tasse vernie est un objet de décoration, pas une kuksa. Au quotidien, il suffit de boire et de laisser sécher. Après une soupe de pois, même Laulainen rince la tasse."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Savoir ce que l’on achète",
+"kappaleet": [
+"En Laponie, une kuksa est en loupe de bouleau ou en bouleau madré. L’extérieur d’une tasse bouillie a un goût de sel, parce que le bois a cuit dans de l’eau salée. Sur la même étagère, vous verrez peut-être une Kupilka, qui ressemble à une kuksa mais qui est en fibre de bois et en plastique. Elle passe au lave-vaisselle et convient bien à un enfant en randonnée, mais elle est fabriquée en Carélie du Nord, pas en Laponie."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Où acheter une kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Chez Lauri, on compare côte à côte la loupe et le bouleau madré, avec une anse pour un doigt ou pour deux, et il y a une petite tasse pour l’eau-de-vie. Certaines sont décorées de bois de renne. Dans la boutique en ligne, les prix vont d’environ 30 à 130 euros, gravure du nom comprise."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et bijoux en bois de renne",
+"tekee": "Fabriqué dans son propre atelier",
+"matka": "Près du centre de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Village du Père Noël",
+"kappaleet": [
+"Ici, votre nom est pyrogravé dans le bois pendant votre visite, gratuitement. C’est un bon arrêt quand toute la famille veut sa tasse et que le Père Noël attend à côté."
+],
+"kortti": {
+"myy": "Bijoux en bois de renne, porte-clés et kuksas",
+"tekee": "Fabrique ses objets en bois de renne",
+"matka": "Au Village du Père Noël, à côté de la ligne du cercle polaire",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi et Äkäslompolo",
+"kappaleet": [
+"Si vous êtes au ski, Wood Jewel est sans doute la boutique de kuksas la plus proche. Les tasses et les autres objets en bois viennent de l’atelier de l’entreprise, à Kolari. Renseignez-vous sur la gravure, car l’offre gratuite concerne les lames de couteau."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et objets en bois de renne",
+"tekee": "Fabriqué dans son atelier de Kolari",
+"matka": "Dans la rue piétonne, au centre de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Village du Père Noël",
+"kappaleet": [
+"Dans la maison des cadeaux, vous trouverez une kuksa souvenir ordinaire. Demandez si la tasse est huilée ou vernie, car le traitement au café est prévu pour du bois brut."
+],
+"kortti": {
+"myy": "Souvenirs, couteaux, kuksas et maroquinerie",
+"tekee": "En partie ses produits, en partie ceux d’autres fabricants",
+"matka": "Dans la maison des cadeaux, au milieu du village",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si votre voyage est déjà terminé, vous trouverez des kuksas et d’autres objets en bois au [rayon artisanat de Lapland Gifts](https://laplandgifts.com/fr/handicrafts/).",
+"ankkuri": "rayon artisanat de Lapland Gifts",
+"osoite": "https://laplandgifts.com/fr/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Peut-on boire du café dans une kuksa ?",
+"vastaus": "Oui, et c’est même la meilleure boisson pour commencer, car le café imperméabilise le bois. Après un mois d’usage, on peut y boire ce que l’on veut, dit Lasse Laulainen."
+},
+{
+"id": "k2",
+"kysymys": "Comment nettoyer une kuksa ?",
+"vastaus": "Pas avec du liquide vaisselle. Lasse Laulainen conseille de ne pas la laver du tout et de rincer la tasse seulement après une soupe."
+},
+{
+"id": "k3",
+"kysymys": "Comment traiter une kuksa neuve avec du café ?",
+"vastaus": "Laissez du café deux minutes dans la tasse, puis jetez-le. Après une ou deux heures de séchage, frottez les parois avec du marc chaud jusqu’à ce qu’il soit sec."
+},
+{
+"id": "k4",
+"kysymys": "En quel bois est une kuksa ?",
+"vastaus": "En loupe de bouleau ou en bouleau madré. À Rovaniemi, Lauri Handicrafts fabrique des tasses dans les deux, vous pouvez donc comparer sur place."
+},
+{
+"id": "k5",
+"kysymys": "Où acheter une kuksa à mon nom ?",
+"vastaus": "À Rovaniemi. Lauri Handicrafts grave le nom et Rovaniemi Souvenirs Shop le pyrograve dans le bois, gratuitement dans les deux cas."
+}
+]
+}

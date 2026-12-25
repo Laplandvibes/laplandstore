@@ -1,0 +1,113 @@
+{
+"title": "Talleres de artesanía de Laponia que se pueden visitar",
+"kuvaus": "Cuatro talleres de Rovaniemi, Inari y Hetta donde verá dónde nace un puukko o una joya de plata, y uno donde hará usted su propio recuerdo.",
+"h1": "Talleres de artesanía de Laponia con la puerta abierta",
+"johdanto": "Muchas tiendas hablan de artesanía, pero pocas le dejan pasar a mirar. En esta página solo están los talleres que dicen ellos mismos que reciben visitas. Ninguno promete una demostración, así que lea antes cuándo es más probable encontrar al artesano.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Cuchillos y asta en Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"En el taller de Lauri se trabajan la madera, el asta, la plata y el cuero. Las visitas son bienvenidas en los días laborables normales, así que vaya entre semana. La tienda abre también los sábados, pero entonces puede haber poco movimiento en el taller. Pregunte por Jouko, que trabaja aquí desde 1999. La fábrica de cuchillos original quedó destruida en la Guerra de Laponia, y la casa de troncos actual se trasladó al patio desde Alanampa en 1968. El taller está en Pohjolankatu, cerca del centro."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y joyas de asta de reno",
+"tekee": "Se hace en su propio taller",
+"matka": "Cerca del centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "En Inari, un platero y un orfebre en el mismo pueblo",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"El taller de Samekki abre al público por las tardes de lunes a viernes, y Sami Laiti suele estar allí ya por la mañana. Llame si va temprano. Además de plata, Laiti usa asta de reno. Conviene recordar que el taller es el lugar de trabajo de una sola persona. Salude, mire con calma y pregunte antes de hacer fotos."
+],
+"kortti": {
+"myy": "Riskus (broches de plata), anillos y otro duodji",
+"tekee": "Las hace a mano el propio platero",
+"matka": "En el pueblo de Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"A veces se puede seguir el trabajo del orfebre desde la tienda. La visita combina bien con la exposición de Siida, que está al otro lado de la carretera. Pregunte qué joyas llevan oro de Lemmenjoki."
+],
+"kortti": {
+"myy": "Joyas de plata y oro, algunas con oro de Lemmenjoki",
+"tekee": "Las hace el propio orfebre",
+"matka": "Enfrente de Siida, en Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "En Hetta, un taller de plata que también es museo",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"En los estantes y las paredes del taller hay unas 250 herramientas y objetos cotidianos antiguos, entre ellos cepillos de carpintero de fabricación casera y hierros forjados por el herrero del pueblo. La exposición es gratuita. El taller se presenta como el taller de plata más antiguo de Enontekiö. Si tiene un puukko (cuchillo finlandés) sin filo, tráigalo, porque aquí afilan puukkos y hachas. El taller está en el pueblo de Hetta, en Ruijantie 15. No indica su horario en internet, así que llame antes de un viaje largo en coche."
+],
+"kortti": {
+"myy": "Joyas de plata, colgantes de asta y prendas de punto locales",
+"tekee": "Hace sus propias joyas",
+"matka": "En el pueblo de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Haga su propio recuerdo",
+"kappaleet": [
+"Taveämmi es una artesana de Inari que enseña a usar los materiales naturales de la zona. En dos horas verá dónde se recogen los materiales y cómo se preparan, y hará una pieza propia de principio a fin. La plaza se reserva en Visit Inari, porque el taller se organiza solo ciertas tardes de la temporada de invierno. Se admite a partir de los 10 años, y los menores de 16 necesitan la compañía de una persona adulta. Lleve las gafas de leer, aconseja la organización."
+]
+},
+{
+"id": "tavat",
+"h2": "Buenos modales en el taller",
+"kappaleet": [
+"El taller no es una atracción, sino el lugar de trabajo de alguien. No toque las herramientas ni las piezas a medio hacer sin pedir permiso. Si no compra nada, dé las gracias igualmente por el tiempo. Hasta una compra pequeña ayuda más al artesano que una foto en las redes sociales."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Para otros planes culturales en los mismos días, visite [Lapland Activities](https://laplandactivities.fi/es/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/es/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué talleres se pueden visitar sin reserva?",
+"vastaus": "A Lauri, a Samekki y a Inarin Hopea puede ir en horario de apertura. A Hetta Silver conviene llamar antes, y el taller de Taveämmi hay que reservarlo siempre."
+},
+{
+"id": "k2",
+"kysymys": "¿Es seguro que veré al artesano trabajando?",
+"vastaus": "No, no es seguro. La mejor oportunidad es entre semana, y una llamada antes de salir le ahorra un viaje en balde."
+}
+]
+}

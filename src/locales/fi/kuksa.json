@@ -1,0 +1,130 @@
+{
+"title": "Kuksan käyttöönotto, hoito ja ostopaikat Lapissa",
+"kuvaus": "Näin uusi kuksa otetaan käyttöön kahvilla, miksi sitä ei pestä tiskiaineella ja mistä Lapista saa kuksan omalla nimellä.",
+"h1": "Kuksa, puinen kuppi, joka paranee käytössä",
+"johdanto": "Uusi kuksa maistuu ensin suolalta, ja moni halkeaa väärän neuvon takia. Tältä sivulta saat kuksantekijän ohjeen käyttöönottoon ja hoitoon sekä neljä liikettä, joista kupin voi ostaa Lapissa. Ohje on Lasse Laulaisen, joka oli Ylen haastattelun aikaan tehnyt kuksia lähes 30 vuotta.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "Käyttöönotto onnistuu kahvilla",
+"luettelo": [
+"Kaada kuppiin kahvia ja anna sen olla kaksi minuuttia. Älä juo sitä, sillä puusta liukenee nyt suolaa.",
+"Kaada kahvi pois ja anna kupin kuivua pari tuntia.",
+"Ota suodatinpussista ruokalusikallinen lämpimiä, märkiä kahvinpuruja. Hiero niitä peukalolla lujasti seinämiin, kunnes purut kuivuvat."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Kahvin rasva imeytyy puuhun ja jättää pinnalle kalvon, joka hylkii vettä. Sen jälkeen kuksa ei ime juoman makua eikä halkea yhtä herkästi. Jos kupin mukana tuli oma ohje, noudata sitä, sillä kaikkia kuksia ei ole käsitelty samalla tavalla."
+]
+},
+{
+"id": "virheet",
+"h2": "Kolme tapaa pilata kuksa",
+"kappaleet": [
+"Ensimmäinen on täyttää uusi kuppi viinalla. Neuvo kiertää yhä kaupoissakin, mutta Laulaisen mukaan viina menee puun läpi, ja seuraava kuuma tai kylmä juoma voi napsauttaa kupin halki. Toinen on tiskiaine, joka imeytyy puuhun ja maistuu seuraavassa kahvissa. Kolmas on lakattu kuppi, joka on hänestä koriste eikä kuksa lainkaan. Arkihoidoksi riittää, että juot ja jätät kupin kuivumaan. Hernekeiton jälkeen hänkin huuhtelee omansa."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Mistä näkee, mitä on ostamassa",
+"kappaleet": [
+"Lapissa kuksa tehdään koivun pahkasta tai visakoivusta. Keitetyn kupin ulkopinta maistuu suolalta, koska puu on keitetty suolavedessä. Vieressä samalla hyllyllä voi olla Kupilka, joka näyttää kuksalta mutta on puukuitua ja muovia. Se kestää konepesun ja sopii retkelle lapsen mukaan, mutta se tehdään Pohjois-Karjalassa eikä Lapissa."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Mistä kuksan voi ostaa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Laurilla näkee rinnakkain pahkasta ja visakoivusta tehdyt kupit, yhden ja kahden sormen kahvat ja pienen ryyppykuksan. Osassa on koristeena poronsarvea. Verkkokaupan hinnat ovat noin 30 eurosta 130 euroon, ja nimen kaiverrus sisältyy niihin."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvikoruja",
+"tekee": "Tekee itse omassa pajassa",
+"matka": "Rovaniemen keskustan tuntumassa",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Pajakylä",
+"kappaleet": [
+"Täällä nimi poltetaan puuhun samalla käynnillä eikä siitä veloiteta. Hyvä paikka silloin, kun koko perhe haluaa oman kupin ja Joulupukki odottaa vieressä."
+],
+"kortti": {
+"myy": "Poronsarvikoruja, avaimenperiä ja kuksia",
+"tekee": "Tekee sarvityöt itse",
+"matka": "Pajakylässä napapiirin viivan vieressä",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi ja Äkäslompolo",
+"kappaleet": [
+"Hiihtolomalaisen lähin kuksakauppa on Wood Jewel. Kupit ja muut puutyöt tulevat yrityksen verstaalta Kolarista. Kysy nimikaiverruksesta erikseen, sillä ilmaiseksi se luvataan puukon terään."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvitöitä",
+"tekee": "Tekee itse Kolarin verstaalla",
+"matka": "Levin keskustan kävelykadulla",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Pajakylä",
+"kappaleet": [
+"Tavallinen matkamuistokuksa löytyy Joulupukin Lahjatalosta. Kysy, onko kuppi öljytty tai lakattu, sillä kahvikäsittely on tarkoitettu käsittelemättömälle puulle."
+],
+"kortti": {
+"myy": "Matkamuistoja, puukkoja, kuksia ja nahkatuotteita",
+"tekee": "Osin omia, osin muiden tuotteita",
+"matka": "Joulupukin Lahjatalossa Pajakylän keskellä",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Jos Lapin matka on jo ohi, kuksia ja muita puutöitä voi katsella [laplandgiftsin käsitöissä](https://laplandgifts.com/fi/handicrafts/).",
+"ankkuri": "laplandgiftsin käsitöissä",
+"osoite": "https://laplandgifts.com/fi/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mitä kuksasta voi juoda?",
+"vastaus": "Aloita kahvilla. Kun kuppi on ollut käytössä kuukauden, siitä voi kuksantekijän mukaan juoda mitä vain."
+},
+{
+"id": "k2",
+"kysymys": "Pitääkö kuksa pestä?",
+"vastaus": "Ei tiskiaineella. Kuksantekijä jättäisi sen kokonaan pesemättä ja huuhtelee kupin vain keiton jälkeen."
+},
+{
+"id": "k3",
+"kysymys": "Miten kuksa käsitellään kahvilla?",
+"vastaus": "Ensin kahvi seisoo kupissa kaksi minuuttia ja kaadetaan pois. Parin tunnin kuivumisen jälkeen seinämiin hierotaan lämpimiä kahvinpuruja, kunnes ne ovat kuivia."
+},
+{
+"id": "k4",
+"kysymys": "Mistä puusta kuksa tehdään?",
+"vastaus": "Koivun pahkasta tai visakoivusta. Rovaniemellä Lauri Handicrafts tekee kuppeja molemmista, joten eron voi katsoa kaupassa."
+},
+{
+"id": "k5",
+"kysymys": "Mistä saa kuksan omalla nimellä?",
+"vastaus": "Rovaniemeltä. Lauri Handicrafts kaivertaa nimen ja Rovaniemi Souvenirs Shop polttaa sen puuhun, kumpikin ilmaiseksi."
+}
+]
+}

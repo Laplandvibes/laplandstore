@@ -1,0 +1,175 @@
+{
+"title": "Porontalja ja sarvityöt, hoito ja ostopaikat",
+"kuvaus": "Miksi porontaljasta irtoaa karvaa, miten se imuroidaan ja mistä Lapista saa taljan tai poronsarvisen korun suoraan tekijältä.",
+"h1": "Porontaljat ja poronsarvi Lapista",
+"johdanto": "Poron karva on ontto, ja siksi talja lämmittää mutta myös karvaa irtoaa. Kun tiedät, mihin talja sopii ja miten se imuroidaan, se kestää vuosia. Sivun loppupuolella ovat poronsarven työstäjät, joilta saa pienen ja kevyen tuliaisen.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Mistä talja tulee",
+"kappaleet": [
+"Porontalja on lihantuotannon sivutuote. Yle on kertonut, että kymmeniätuhansia taljoja on jonakin syksynä päätynyt jätteeksi, kun niille ei ole löytynyt ostajaa. Poroja ei siis kasvateta taljojen takia."
+]
+},
+{
+"id": "karva",
+"h2": "Karvaa lähtee, ja se on tavallista",
+"kappaleet": [
+"Rovaniemeläinen Pokka on valmistanut taljoja vuodesta 1969, ja se kertoo saman, minkä jokainen taljan omistaja huomaa. Ontto karva katkeaa helposti, joten uudesta taljasta irtoaa karvaa muutaman kuukauden ajan. Sen jälkeen tahti hidastuu, mutta loppua se ei aivan koskaan. Tummissa housuissa talja tuolilla on siis huono ajatus."
+]
+},
+{
+"id": "hoito",
+"h2": "Näin talja pysyy kunnossa",
+"luettelo": [
+"Imuroi harjasuulakkeella pienimmällä teholla ja karvan suuntaan.",
+"Pidä talja viileässä ja kuivassa, poissa suorasta auringosta.",
+"Älä jätä painavia huonekaluja sen päälle.",
+"Käännä talja välillä, jos se on lattialla.",
+"Katso, ettei koira tai kissa pääse nyppimään sitä."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Vaakasuora paikka on taljalle paras, koska silloin nahkaan ei kohdistu turhaa rasitusta. Moni ripustaa taljan silti seinälle, ja siihenkin se kelpaa."
+]
+},
+{
+"id": "taljat",
+"h2": "Mistä taljan voi ostaa",
+"kappaleet": [
+"Pokan tehtaalla Rovaniemellä ei ole myymälää, joten sinne ei kannata ajaa. Taljoja myyvät matkamuistoliikkeet."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"Keskustan helpoin osoite, sillä kauppa on keskusaukion laidalla Sampokeskuksessa. Osta talja päivän viimeisenä, niin rullaa ei tarvitse kantaa mukana."
+],
+"kortti": {
+"myy": "Lahjoja, kortteja, taljoja ja Muumi-tuotteita",
+"tekee": "Myy muiden tuotteita",
+"matka": "Sampokeskuksessa Rovaniemen keskusaukiolla",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Pajakylä",
+"kappaleet": [
+"Pajakylässä taljoja on Christmas Housen kaupassa pehmolelujen naapurissa. Bussipysäkki on ovella, mikä auttaa ison paketin kanssa."
+],
+"kortti": {
+"myy": "Pehmoleluja, taljoja ja napapiiritodistuksia",
+"tekee": "Myy muiden tuotteita",
+"matka": "Pajakylässä bussipysäkin vieressä",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"Levillä taljat ovat Wood Jewelissä, jossa myydään myös pieniä poronkarvaisia istuinalustoja. Niistä saa lämpimän paikan laavulle tai hiihtoladun tauolle, ja alusta mahtuu reppuun."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvitöitä",
+"tekee": "Tekee itse Kolarin verstaalla",
+"matka": "Levin keskustan kävelykadulla",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Poronsarvi on kevyt tuliainen",
+"kappaleet": [
+"Sarvesta tehdään nappeja, riipuksia, avaimenperiä ja veitsenkahvoja. Kun ostat sen tekijältä, saat kysyä kaiken."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Pajakylä",
+"kappaleet": [
+"Markku Valkaman avaimenperistä löytyy horoskooppimerkkejäkin. Kun haluat pienen lahjan kahdeksalle työkaverille, tästä se irtoaa, ja jokaiseen tulee oma nimi."
+],
+"kortti": {
+"myy": "Poronsarvikoruja, avaimenperiä ja kuksia",
+"tekee": "Tekee sarvityöt itse",
+"matka": "Pajakylässä napapiirin viivan vieressä",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Laurin korut tehdään vain lappilaisesta poronsarvesta. Mukana on myös nappeja, neuloja ja kaiverrettu plektra kitaransoittajalle."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvikoruja",
+"tekee": "Tekee itse omassa pajassa",
+"matka": "Rovaniemen keskustan tuntumassa",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Hetan hopeapajassa sarvi yhdistyy hopeaan. Paja tekee riipuksia ja pinssejä, ja niihin voi pyytää oman kuvion tai tekstin."
+],
+"kortti": {
+"myy": "Hopeakoruja, sarviriipuksia ja paikallisia neuleita",
+"tekee": "Tekee korut itse",
+"matka": "Hetan kylällä Enontekiöllä",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"Suurin sarvityö, jonka näillä sivuilla löydät, on kattokruunu. Se mahtuu huonosti laukkuun, joten kysy lähetyksestä ennen kuin ihastut."
+],
+"kortti": {
+"myy": "Valaisimia ja kynttilänjalkoja kelosta ja sarvesta",
+"tekee": "Tekee itse Äkäslompolossa",
+"matka": "Esillä kahvilassa Äkäslompolon kylällä",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Poron liha on se, minkä takia taljoja syntyy. Käristyksen ohje on [laplandfoodissa](https://laplandfood.com/fi/poronkaristys/).",
+"ankkuri": "laplandfoodissa",
+"osoite": "https://laplandfood.com/fi/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Onko porontaljan ostaminen eettistä?",
+"vastaus": "Talja on lihantuotannon sivutuote, ja osa taljoista on jäänyt kokonaan käyttämättä. Ostaminen antaa arvon materiaalille, joka muuten voi päätyä jätteeksi. Jos et käytä eläintuotteita lainkaan, sivutuotekin on eläintuote."
+},
+{
+"id": "k2",
+"kysymys": "Kuinka kauan porontalja kestää?",
+"vastaus": "Pokan mukaan hyvin hoidettu talja voi kestää sukupolvia. Käsittele sitä varoen, sillä ontto karva katkeaa helposti."
+},
+{
+"id": "k3",
+"kysymys": "Sopiiko porontalja ulkokäyttöön?",
+"vastaus": "Retkellä istuinalustana sopii. Ulos sitä ei kannata jättää, koska talja pitää säilyttää kuivassa ja auringolta suojassa."
+}
+]
+}

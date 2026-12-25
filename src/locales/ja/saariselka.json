@@ -1,0 +1,118 @@
+{
+"title": "サーリセルカのお土産とお店、村からフェルの頂上まで",
+"kuvaus": "ベリージャム、焼きたてのパン、カウニスパー山頂のお土産店、おばあちゃんが編み物をする家族農場。サーリセルカで買い物ができる4か所と、その行き方を紹介します。",
+"h1": "サーリセルカのお店、村からフェルまで",
+"johdanto": "サーリセルカの買い物先は、3つの方向に分かれています。村の中心にはショッピングセンター、フェル（なだらかな山）の頂上にはお土産店、E75号線沿いには家族農場とKakslauttanenのアートショップがあります。買えるものは場所ごとに違うので、もともと行く予定の方向に合わせて選びましょう。",
+"osiot": [
+{
+"id": "kyla",
+"h2": "村の中心で、食べられるお土産を",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Kuukkeliのお土産は、食べて楽しむものです。ベリーのジャム、ゼリー、シロップ、ジュースは自家製で、店のベーカリーは毎日オーブンに火を入れます。パンや焼き菓子は朝からなくなるまで販売するので、午後には棚が空になっていることもあります。雑貨のお土産とテキスタイルは他の作り手のものです。店はショッピングセンターKuukkeliの中、Saariseläntie 1にあります。"
+],
+"kortti": {
+"myy": "ベリージャム、パンや焼き菓子、お土産",
+"tekee": "ジャム、パン、焼き菓子は自家製",
+"matka": "サーリセルカ中心部",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "同じ建物で済むほかの用事",
+"kappaleet": [
+"ショッピングセンターKuukkeliには、国営の酒類販売店Alko、スポーツ用品店Kesportと用具レンタル、ビストロ、郵便の窓口、そしてイヴァロの薬局に注文した薬が届くロッカーもあります。荷物も預かってもらえるので、飛行機が夜に出る日に助かります。"
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "カウニスパーの頂上で",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Tuliaistupa（Huippu）",
+"kappaleet": [
+"景色を見に来た人が、ついでにミトンも買って帰る場所です。Tuliaistupaには、地元の手工芸品、ニット、革製品、ナイフ、シルバージュエリー、フィンランドの宝石が並びます。その場で作っているわけではないので、作り手の名前は店員に聞いてみましょう。レストランも同じ建物にあります。住所はKaunispääntie 260、フェルの頂上です。寒い日は、村にいるときより1枚多く着ていきましょう。"
+],
+"kortti": {
+"myy": "手工芸品、ジュエリー、ニット、ナイフ",
+"tekee": "他の作り手の作品を販売",
+"matka": "カウニスパーのフェルの頂上",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "E75号線の方面へ",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"セーター、靴下、ミトンを編んでいるのは、LilliさんとLiisaおばあちゃんです。この田舎の店はイヴァロとサーリセルカの間の家族農場にあり、おいしいものや自然の恵みを生かした品も扱っています。その多くは、農場か近隣で作られたものです。庭にはハスキー犬がいて、カフェもあるので、子どもたちも退屈しません。店が開くのは、カフェの営業時間と、予約制の体験があるときです。Rovaniementie 915 aに立ち寄る前に電話をしましょう。"
+],
+"kortti": {
+"myy": "ウールのセーター、靴下、ミトン、食のお土産",
+"tekee": "一部は自家製、ニットは専属の編み手が担当",
+"matka": "E75号線沿い、イヴァロとサーリセルカの間",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "KakslauttanenのDesign Shop",
+"kappaleet": [
+"リゾートのプラネタリウムに併設された店で、ジュエリー、テキスタイル、陶器、アートを販売しています。作り手の多くは、サーリセルカ、イヴァロ、イナリ、ソダンキュラ、ウツヨキといった近くの町や村に住んでいます。スタッフが海外発送を手配してくれるので、大きな作品でも買えます。店の営業時間と、宿泊客以外も利用できるかどうかは、リゾートのサイトに書かれていません。泊まっていない方は、フロントで聞いてください。"
+],
+"kortti": {
+"myy": "ジュエリー、テキスタイル、陶器、アート",
+"tekee": "近隣の作り手の作品を販売",
+"matka": "Kiilopääntie沿いのリゾート内",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "スキーバスで買い物へ",
+"kappaleet": [
+"冬のシーズン中は、スキーバスがイヴァロ、サーリセルカ、キーロパーを結びます。切符は運転手から買えます。冬の土曜日には、イナリまで走る日も何度かあります。サーミの手工芸品を作り手から直接買いたい方は、[イナリ](/ja/inari/)へ出かけましょう。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "ジャムの瓶がかばんに入らないときは、クラウドベリージャムなどのおいしいものを[自宅に取り寄せる](https://laplandgifts.com/ja/treats/)こともできます。",
+"ankkuri": "自宅に取り寄せる",
+"osoite": "https://laplandgifts.com/ja/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "サーリセルカのショッピングセンターにはどんな店がありますか？",
+"vastaus": "KuukkeliにはKuukkeli Shop、Alko、Kesportのほか、ビストロと郵便の窓口があります。"
+},
+{
+"id": "k2",
+"kysymys": "サーリセルカで手工芸品はどこで買えますか？",
+"vastaus": "カウニスパーのTuliaistupaに、ミトンからシルバージュエリーまでの手工芸品があります。編んだ人の名前まで知りたい方は、Ilonkan Putiikkiへどうぞ。"
+},
+{
+"id": "k3",
+"kysymys": "サーリセルカからイヴァロのお店へ、車なしで行く方法はありますか？",
+"vastaus": "冬のシーズン中は、イヴァロとサーリセルカの間をスキーバスが毎日走っています。時刻表は[ラップランド北部の観光サイト](https://laplandnorth.fi/en/ski-bus/)で見られます。"
+}
+]
+}

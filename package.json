@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "node scripts/generate-boutiques.mjs && vite",
     "build:nossg": "node scripts/generate-boutiques.mjs && tsc -b && vite build",
-    "build": "npm test && node scripts/generate-prerender-meta.mjs && node scripts/generate-boutiques.mjs && tsc -b && vite build && node scripts/assert-css-budget.mjs && node scripts/_prerender_routes.mjs --site=https://laplandstore.fi --siteName=LaplandStore --twitter=@laplandvibes --defaultOg=/og.jpg?v=29f15998 --routes=scripts/routes.json --meta=scripts/prerender-meta.json --addLocales=sv --crawlableBody --emit404 && node scripts/putiikit-html.mjs && node scripts/version-images.mjs && node scripts/sitemap-lastmod.mjs && node scripts/html-vastaa-sivua.mjs",
-    "test": "node --test scripts/html-vastaa-sivua.test.mjs",
+    "build": "npm test && node scripts/generate-prerender-meta.mjs && tsc -b && vite build && node scripts/assert-css-budget.mjs && node scripts/_prerender_routes.mjs --site=https://laplandstore.fi --siteName=LaplandStore --twitter=@laplandvibes --defaultOg=/og.jpg?v=29f15998 --routes=scripts/routes.json --meta=scripts/prerender-meta.json --addLocales=sv --crawlableBody --emit404 && node scripts/og-jako.mjs && node scripts/lisaa-jsonld.mjs && node scripts/version-images.mjs && node scripts/sitemap-lastmod.mjs && node scripts/tarkista-dist.mjs",
+    "test": "node --test scripts/sisalto.test.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

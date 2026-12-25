@@ -1,56 +1,22 @@
-import SharedNotFound from '../shared/NotFound';
-import { useLang, LANG_PREFIX, type Lang } from '../lang';
-import { useCopy } from '../i18n/useCopy';
-import { etusivunOsioon } from '../lib/osiot';
-import enCopy, { type CopyShape } from '../components/Nav.copy.en';
+import { Link } from 'react-router-dom';
+import { useLang } from '../i18n/useLang';
+import { UI } from '../data/uiCopy';
+import { href } from '../lib/polku';
 
-// Same lazy per-locale copy loader Nav.tsx uses for its own label set — reused
-// here (not imported from Nav.tsx, which doesn't export it) so the 404's link
-// labels stay in the 11 already-translated languages.
-const loaders = {
-  fi: () => import('../components/Nav.copy.fi'),
-  de: () => import('../components/Nav.copy.de'),
-  ja: () => import('../components/Nav.copy.ja'),
-  es: () => import('../components/Nav.copy.es'),
-  'pt-BR': () => import('../components/Nav.copy.ptBR'),
-  'zh-CN': () => import('../components/Nav.copy.zhCN'),
-  ko: () => import('../components/Nav.copy.ko'),
-  fr: () => import('../components/Nav.copy.fr'),
-  it: () => import('../components/Nav.copy.it'),
-  nl: () => import('../components/Nav.copy.nl'),
-  sv: () => import('../components/Nav.copy.sv'),
-} as const;
-
-const cache: Partial<Record<Lang, CopyShape>> = { en: enCopy };
-
-// Thin wrapper around the canonical shared 404 (Vesa 2026-07-12: catch-all no
-// longer renders the home page). LaplandStore is a light/cream boutique
-// directory (bg-cream, Playfair heading, amber accent — vibe-pink is unused
-// anywhere in this site's own UI), so this uses variant='light' with the
-// site's real amber CTA colour instead of the network-default pink. Links
-// point at the home page's sections (Boutiques/Story),
-// matching the single-page + legal-pages site structure.
 export default function NotFound() {
-  const { lang } = useLang();
-  const t = useCopy<CopyShape>(enCopy, lang, loaders, cache);
-  const prefix = LANG_PREFIX[lang];
-  const homeHref = prefix ? `/${prefix}` : '/';
-
-  // landmark={false} because this site's app layout already renders the
-  // page's <main>. Without it the 404 route shipped two nested landmarks --
-  // measured from the rendered DOM 2026-08-13, invisible to grep.
+  const lang = useLang();
+  const ui = UI[lang];
   return (
-    <SharedNotFound
-      landmark={false}
-      lang={lang}
-      siteName="LaplandStore"
-      homeHref={homeHref}
-      variant="light"
-      accentHex="#D97706"
-      links={[
-        { href: etusivunOsioon('putiikit', lang), label: t.boutiques },
-        { href: etusivunOsioon('tarina', lang), label: t.story },
-      ]}
-    />
+    <div className="sk-ehdot">
+      <div className="ev-sisus">
+        <div className="sk-ehdot-kortti">
+          <h1>{ui.notFoundTitle}</h1>
+          <p>{ui.notFoundBody}</p>
+          <p className="mt-6">
+            <Link to={href(lang, '/')} className="ev-nappi ev-nappi--teko">{ui.backHome}</Link>
+          </p>
+        </div>
+      </div>
+    </div>
   );
 }

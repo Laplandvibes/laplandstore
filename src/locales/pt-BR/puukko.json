@@ -1,0 +1,106 @@
+{
+"title": "Puukko da Lapônia, onde comprar e como escolher a faca",
+"kuvaus": "A diferença entre puukko e leuku, gravação de nome grátis, três fabricantes da Lapônia e em que mala a faca finlandesa deve ir quando você voa.",
+"h1": "O puukko da Lapônia, presente e ferramenta",
+"johdanto": "Um bom puukko, a faca finlandesa, é um presente que ainda estará em uso daqui a dez anos. Explicamos quando você precisa de um puukko e quando de um leuku, a faca grande e larga, onde gravam o nome na lâmina de graça e como a faca viaja para casa. Entre os vendedores, escolhemos três marcas de facas da Lapônia.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko ou leuku",
+"kappaleet": [
+"O puukko serve para entalhar. É pequeno, preciso e de lâmina fina, bom tanto para tirar lascas para o fogo quanto para fazer o espeto da salsicha. O leuku é a faca grande dos criadores de renas da Lapônia, usada mais como uma machadinha, para limpar galhos e cortar carne. O ângulo do fio é mais aberto, por isso ele não é bom para entalhes finos. É por essa razão que os criadores de renas tradicionalmente levam os dois no cinto. O leuku pequeno, vendido como lembrança, fica no meio do caminho, leve demais para cortar galhos e largo demais para entalhar. Se você vai comprar uma faca só e não mora no mato, fique com o puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Segure na mão antes de escolher",
+"kappaleet": [
+"Segure o cabo como se fosse começar a trabalhar. Todos os dedos precisam caber nele. Tire o puukko da bainha e coloque de volta, porque ele tem de ficar bem firme ali dentro. O ourives de prata da Samekki conta que o puukko sami é feito para entrar na bainha com um clique, porque perder a faca na natureza selvagem seria um grande prejuízo. Na Lapônia você vê cabos de bétula de veio ondulado e de chifre de rena, e cada pedaço tem uma aparência diferente."
+]
+},
+{
+"id": "tekijat",
+"h2": "Três fabricantes da Lapônia",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Venha aqui se quiser ver onde sua faca nasce. Os puukkos e os canivetes são feitos na própria oficina, que pode ser visitada em dias úteis. O canivete é o presente mais fácil, porque cabe no bolso. Os puukkos de mestre, com gravação, custam cerca de 700 euros na loja online e são mais para colecionadores do que para quem pesca."
+],
+"kortti": {
+"myy": "Facas, kuksas e joias de chifre de rena",
+"tekee": "Faz as peças na própria oficina",
+"matka": "Perto do centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo e Levi",
+"kappaleet": [
+"O forte da Wood Jewel é o puukko para usar no dia a dia, a um preço razoável. A empresa diz que projeta suas facas antes de tudo para o uso, e do produto principal saem cerca de 50.000 unidades por ano. O nome na lâmina não tem custo extra. Em Kolari você vai direto à fonte, mas as lojas de [Levi](/br/levi/) e de [Äkäslompolo](/br/yllas/) ficam mais perto para a maioria."
+],
+"kortti": {
+"myy": "Facas, kuksas e peças de chifre de rena",
+"tekee": "Faz as peças na própria oficina, em Kolari",
+"matka": "No calçadão do centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi e Círculo Polar Ártico",
+"kappaleet": [
+"Na Marttiini você encontra em um só lugar puukkos, leukus, facas de filetar e afiadores. As lojas também têm peças de segunda linha, então peça para vê-las e avalie o defeito por conta própria. A gravação está incluída no preço em todas as lojas da própria marca."
+],
+"kortti": {
+"myy": "Puukkos, leukus e facas de cozinha",
+"tekee": "Marca própria de facas, sem oficina na loja",
+"matka": "No centro de Rovaniemi e na Vila do Papai Noel",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "No avião, a faca vai na bagagem despachada",
+"kappaleet": [
+"A Finavia, que administra os aeroportos da Finlândia, orienta os passageiros a colocar todas as facas na bagagem despachada. Quem voa só com bagagem de mão, portanto, não pode levar o puukko. Nesse caso, peça à loja que envie a faca pelo correio. Os três fabricantes enviam pedidos para fora da Finlândia, mas os países e as taxas variam. Antes de sair com a faca no bolso, já de volta, confira também as regras do seu país sobre o porte de facas."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Antes da viagem, você também pode comparar com calma os modelos da Marttiini no [Lapland Gifts](https://laplandgifts.com/br/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/br/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Para que serve o puukko?",
+"vastaus": "Para entalhar madeira, preparar comida ao ar livre, limpar peixe e fazer todo trabalho pequeno que pede uma lâmina curta e afiada."
+},
+{
+"id": "k2",
+"kysymys": "Qual é a diferença entre puukko e leuku?",
+"vastaus": "O tamanho e o uso. O puukko é uma faca pequena para entalhar. O leuku é grande e largo, para cortar galhos e carne."
+},
+{
+"id": "k3",
+"kysymys": "Posso levar um puukko no avião?",
+"vastaus": "Na cabine, não. Coloque o puukko na bagagem despachada, dentro da bainha."
+},
+{
+"id": "k4",
+"kysymys": "Onde comprar um puukko com meu nome?",
+"vastaus": "A Wood Jewel e a Marttiini gravam o nome na lâmina de graça para quem compra. Reserve um tempinho, caso a loja esteja cheia."
+}
+]
+}

@@ -1,0 +1,126 @@
+{
+"title": "Boutiques à Ylläs, Äkäslompolo et Ylläsjärvi",
+"kuvaus": "Ylläs a deux villages, chacun avec ses boutiques. Où trouver de l’artisanat, une lampe en vieux pin et des courses sans faire le tour du mont.",
+"h1": "Boutiques à Ylläs, village par village",
+"johdanto": "Avant d’aller faire vos achats, vérifiez dans quel village vous logez. Äkäslompolo et Ylläsjärvi sont de part et d’autre du mont, et la plupart des boutiques d’artisanat sont à Äkäslompolo. Cette page montre ce que l’on trouve dans chaque village et quand il vaut la peine de passer de l’autre côté.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "À Äkäslompolo, la rue des boutiques est Tunturintie",
+"kappaleet": [
+"Trois adresses se suivent sur la même route, aux numéros 6, 16 et 22. Garez-vous une fois et faites le reste à pied."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"En 1970, Maila Alatalo s’est mise à vendre en mars et en avril des objets faits maison, des bois de renne et des peaux dans la cour de la maison familiale. Deux ans plus tard, un bâtiment y a été déplacé, et c’est aujourd’hui la deuxième génération qui tient la boutique. Elle se présente comme la plus grande du genre à Ylläs. Cherchez les pièces uniques en bois de kelo, en os, en bois de renne et en verre, ou prenez des moufles et des chaussons pour le soir même. Elle est au carrefour du village."
+],
+"kortti": {
+"myy": "Objets en bois, en bois de renne et en cuir, bijoux et tricots",
+"tekee": "Surtout l’artisanat d’autres fabricants",
+"matka": "Au carrefour d’Äkäslompolo",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"Un couteau acheté ici n’a pas beaucoup voyagé. Il est fabriqué à l’atelier Wood Jewel de Kolari, la commune dont fait partie Äkäslompolo. L’entreprise fabrique environ 50 000 couteaux par an et grave gratuitement un nom sur la lame. Si vous arrivez par Kolari, en train ou en voiture, il y a une autre boutique près de l’atelier, sur Jokijalantie."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et objets en bois de renne",
+"tekee": "Fabriqué dans son atelier de Kolari",
+"matka": "Au village d’Äkäslompolo",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"Parmi les objets artisanaux les plus insolites d’Ylläs, certains sont exposés dans un café. À Äkäslompolo, Vesa Kaulanen fabrique des lampes de table, des appliques et des bougeoirs en bois de renne et en kelo, du pin séché et devenu gris sur pied. De temps en temps, un castor a aidé à travailler le bois. Vous pouvez commander une lampe ou une plaque au nom de votre chalet, à vos mesures. L’exposition-vente est au Cafe & Kitchen Well. Appelez avant un long trajet, car seules des pièces terminées sont exposées."
+],
+"kortti": {
+"myy": "Lampes et bougeoirs en kelo et en bois de renne",
+"tekee": "Fait à la main à Äkäslompolo",
+"matka": "Exposé dans un café du village d’Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "Courses et Alko au même endroit",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa, sur Sannanrannantie, est le cœur du village. En plus des courses, on y trouve les produits de petits producteurs, un rayon fromage à la coupe, un rayon de produits de Laponie et le Kota Bistro, avec 25 places. Alko, le magasin d’État pour le vin et les spiritueux, est dans le même bâtiment, et il y a un point d’information touristique dans le hall. Les jours d’arrivée et de départ, quand il y a du monde, remplissez votre panier en ligne et passez simplement le prendre."
+],
+"kortti": {
+"myy": "Courses, produits de petits producteurs et souvenirs",
+"tekee": "Vend les produits d’autres fabricants",
+"matka": "Au centre d’Äkäslompolo",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "Du côté d’Ylläsjärvi",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"Si vous logez à Ylläsjärvi, vous pouvez acheter vos cadeaux sans faire le tour du mont. Au bord du lac, au 2 Tirroniementie, Ylläspuoti vend des souvenirs et de l’artisanat, ainsi que les lampes d’UniKelo. Les produits viennent d’autres fabricants. Pour les courses, le village a le K-Market Eelin kauppa, et il y a une épicerie plus petite à la station de ski."
+],
+"kortti": {
+"myy": "Souvenirs et artisanat",
+"tekee": "Vend le travail d’autres fabricants",
+"matka": "Au village d’Ylläsjärvi",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "D’un village à l’autre sans voiture",
+"kappaleet": [
+"Le ski-bus part d’Äkäslompolo et d’Ylläsjärvi vers les pistes et passe de l’autre côté du mont. Regardez les horaires avant de partir faire vos achats."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Le ski-bus, le bus de l’aéroport et celui de la gare de Kolari sont détaillés dans le [guide des transports d’Ylläs](https://laplandtransport.com/fr/city/yllas/).",
+"ankkuri": "guide des transports d’Ylläs",
+"osoite": "https://laplandtransport.com/fr/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Quels supermarchés y a-t-il à Ylläs ?",
+"vastaus": "Äkäslompolo a le K-Market Jounin Kauppa et le village d’Ylläsjärvi le K-Market Eelin kauppa. La station de ski d’Ylläsjärvi a aussi une épicerie plus petite."
+},
+{
+"id": "k2",
+"kysymys": "Que vend Jounin Kauppa ?",
+"vastaus": "Des courses, des fromages, des produits de petits producteurs, des spécialités de Laponie, des souvenirs, des vêtements et des articles pour la maison. On peut aussi manger au Kota Bistro."
+},
+{
+"id": "k3",
+"kysymys": "Y a-t-il un Alko à Ylläs ?",
+"vastaus": "Oui, à Äkäslompolo, dans le même bâtiment que le K-Market Jounin Kauppa."
+}
+]
+}

@@ -1,0 +1,175 @@
+{
+"title": "로바니에미 쇼핑, 쇼핑센터부터 수공예 공방까지",
+"kuvaus": "로바니에미 쇼핑 안내입니다. 공방에서 바로 사는 푸코 나이프, 만든 사람에게 사는 순록 가죽 가방, 장갑 뜨는 털실, 깜빡한 겨울옷까지 살 수 있는 아홉 곳을 소개합니다.",
+"h1": "로바니에미의 상점과 수공예품 가게",
+"johdanto": "로바니에미에서는 하루에 칼 공방과 미술관 상점, 쇼핑센터 세 곳을 모두 둘러볼 수 있습니다. 이 페이지에서는 어느 가게가 물건을 직접 만드는지, 신발이 젖었을 때 겨울 신발을 어디에서 사는지 알려 드립니다. 산타클로스 마을의 상점은 버스를 타고 가야 하므로 [별도 페이지](/kr/santa-claus-village/)에 정리했습니다.",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "만든 사람을 알 수 있는 가게 세 곳",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"금세공사 Johannes Lauri가 1924년 Pohjolankatu에 칼 공장을 세웠고, 같은 거리에서 지금도 칼을 만듭니다. 공방에서는 핀란드 칼 푸코(puukko)와 접이식 칼, 순록 뿔 장신구가 나오고, 평일에는 사기 전에 작업을 구경할 수 있습니다. 나무 컵 쿡사(kuksa)에는 이름을 무료로 새겨 줍니다. 벙어리장갑과 양말도 도매로 떼어 온 것이 아니라 이 지역 할머니가 뜬 것입니다. 가게는 시내에서 가까운 Pohjolankatu 25번지, 오래된 통나무집 마당에 있습니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 쿡사 컵, 순록 뿔 장신구",
+"tekee": "자체 공방에서 직접 제작",
+"matka": "로바니에미 시내 근처",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Wigel 공장 직영점",
+"kappaleet": [
+"오래 써도 튼튼한 순록 가죽 제품을 사는 곳입니다. Wigel의 가방과 지갑, 소품은 어머니와 딸인 Jaana와 Taija Aikio가 디자인하고 만듭니다. Jaana의 어머니 Anna Wigelius가 1984년 우츠요키에서 시작한 일로, 일부 패턴은 지금도 Anna의 것입니다. 제품에는 Sámi Made 마크가 있는데, 만든 이가 사미인이거나 사미인이 소유한 기업이라는 뜻입니다. 선반에는 핀란드의 다른 소규모 제작자들의 작품도 있습니다. 가게는 시내 Valtakatu 24번지에 있습니다."
+],
+"kortti": {
+"myy": "순록 가죽 가방과 지갑",
+"tekee": "Wigel 가죽 제품은 직접 제작",
+"matka": "로바니에미 시내",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini Rinteenkulma점",
+"kappaleet": [
+"Marttiini는 1928년 로바니에미에서 시작된 브랜드입니다. 시내 매장은 공방이 아니지만 종류가 많고, 칼을 사면 칼날에 이름을 무료로 새겨 줍니다. 선물이 아니라 직접 쓸 푸코라면 B급 제품도 있는지 물어보세요. 매장은 쇼핑센터 Rinteenkulma 안에 있습니다. 푸코를 고르고 가져가는 방법은 [푸코 나이프 페이지](/kr/puukko/)에 자세히 나와 있습니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 레우쿠 칼, 주방 칼",
+"tekee": "자체 칼 브랜드, 매장에 공방은 없음",
+"matka": "로바니에미 시내와 산타클로스 마을",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "기념품 티가 나지 않는 선물",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"Korundi 문화센터에는 미술관이 있고, 그 상점에서 북쪽 지방 디자이너들의 작품을 팝니다. Kaima Design, Lila Design, Sointu Design 등이 있어서 선물과 함께 만든 사람의 이름도 전할 수 있습니다. 전시를 먼저 보고 계산대에는 나중에 들르세요. 주소는 Lapinkävijäntie 4번지이고, 콘서트가 있는 저녁에도 문을 엽니다."
+],
+"kortti": {
+"myy": "북쪽 지방의 디자인과 예술 작품",
+"tekee": "디자이너의 이름을 건 작품 판매",
+"matka": "로바니에미 Korundi 문화센터 안",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuska는 1987년부터 로바니에미 사람들에게 선물을 팔아 왔습니다. 카드와 아기 선물, 순록 털가죽, 라플란드 인형이 있고, Tiinuska의 또 다른 매장에서는 무민 제품만 팝니다. 물건은 다른 제작자들이 만든 것이며, 일부는 핀란드 수공예품입니다. 가게는 중앙 광장의 Sampokeskus 1층에 있습니다."
+],
+"kortti": {
+"myy": "선물, 카드, 순록 털가죽, 무민 제품",
+"tekee": "다른 제작자의 제품 판매",
+"matka": "로바니에미 중앙 광장의 Sampokeskus 안",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Taito Lappi 매장",
+"kappaleet": [
+"뜨개질하는 사람에게는 완성된 장갑보다 실이 더 반가운 선물입니다. 공예 협회 Taito Lappi는 실과 재료 키트, 이 지역의 도안을 팔고, 로바니에미와 펠로에서 직조 공방을 직접 운영합니다. 매장이 Salmenperä 2번지로 옮겼으니 예전 지도 표시는 믿지 마세요. 일주일 중 며칠만 열고 7월에는 여름 휴무가 있으니, 가기 전에 영업시간을 확인하세요."
+],
+"kortti": {
+"myy": "뜨개실, 공예 키트, 이 지역의 도안",
+"tekee": "일부 직접 제작, 협회가 직조 공방 운영",
+"matka": "로바니에미",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "거의 나란히 서 있는 쇼핑센터들",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"휴가 중에 생기는 볼일은 여기서 해결하세요. K-Supermarket, 국영 주류 판매점 Alko, 우체국, Partioaitta, Intersport가 한 지붕 아래 있고, 선물은 Marttiini에서 살 수 있습니다. 매장은 30곳이 넘습니다. 주차 건물은 쇼핑센터가 문을 연 시간에 처음 한 시간이 무료입니다. 주소는 Koskikatu 25번지입니다."
+],
+"kortti": {
+"myy": "Marttiini, Partioaitta 등 30곳이 넘는 매장",
+"tekee": "쇼핑센터",
+"matka": "로바니에미 시내",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"여행 가방이 함께 도착하지 않았다면 이곳으로 오세요. 옷은 H&M, Lindex, KappAhl, Luhta Brand Store에서 살 수 있고, Made In Suomi Shop은 핀란드에서 디자인하고 만든 제품을 팝니다. 난방이 되는 실내 주차장은 두 시간 동안 무료입니다. Revontuli는 Rinteenkulma 바로 옆 Koskikatu 27 B에 있습니다."
+],
+"kortti": {
+"myy": "의류 체인점과 Made In Suomi Shop",
+"tekee": "쇼핑센터",
+"matka": "로바니에미 시내, Rinteenkulma 바로 옆",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Sampokeskus는 입점 매장의 최대 40퍼센트가 지역 업체라고 밝힙니다. Marimekko와 Pentik이 이곳에 있고, Tiinuska도 여기 있습니다. 건물은 중앙 광장 가장자리에 있으며 여러 거리에서 들어갈 수 있습니다."
+],
+"kortti": {
+"myy": "Marimekko, Pentik 등 30곳이 넘는 매장과 식당",
+"tekee": "쇼핑센터",
+"matka": "로바니에미 중앙 광장",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "시내에서 산타클로스 마을로 가는 8번 버스와 공항 교통편은 [로바니에미 교통 안내](https://laplandtransport.com/kr/city/rovaniemi/)에 나와 있습니다.",
+"ankkuri": "로바니에미 교통 안내",
+"osoite": "https://laplandtransport.com/kr/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "로바니에미에 쇼핑센터가 있나요?",
+"vastaus": "세 곳이 있고 모두 시내에 있습니다. Rinteenkulma와 Revontuli는 Koskikatu에 나란히 있고, Sampokeskus는 중앙 광장에 있습니다."
+},
+{
+"id": "k2",
+"kysymys": "로바니에미에서는 무엇을 사면 좋을까요?",
+"vastaus": "이 도시에서 만드는 물건을 사세요. Lauri의 푸코 나이프와 순록 뿔 장신구는 자체 공방에서 나오고, Wigel의 순록 가죽 가방은 로바니에미에서 손으로 만듭니다."
+},
+{
+"id": "k3",
+"kysymys": "수하물을 잃어버리면 겨울옷을 어디에서 살 수 있나요?",
+"vastaus": "Revontuli에 여러 의류 체인점이 있고, 아웃도어 용품은 Rinteenkulma의 Partioaitta와 Intersport에서 살 수 있습니다."
+}
+]
+}

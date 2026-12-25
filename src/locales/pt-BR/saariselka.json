@@ -1,0 +1,118 @@
+{
+"title": "Lojas em Saariselkä, na vila e no topo do fell",
+"kuvaus": "Em Saariselkä há geleia de frutas silvestres, pão fresco, lembranças no topo do fell Kaunispää e uma fazenda onde a vovó tricota. Quatro lojas e como chegar.",
+"h1": "Lojas em Saariselkä, da vila ao fell",
+"johdanto": "Em Saariselkä, as compras se dividem em três direções. O centro da vila tem um shopping, o topo do fell (montanha baixa e arredondada) tem uma loja de lembranças, e na estrada E75 ficam uma fazenda familiar e a loja de arte de Kakslauttanen. Escolha a que estiver no seu caminho, porque cada uma vende coisas diferentes.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Lembranças de comer no centro da vila",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"A lembrança da Kuukkeli é para comer. A casa faz as próprias compotas e geleias de frutas silvestres, xaropes e sucos, e a padaria própria assa todos os dias. Os pães e doces são vendidos desde a manhã até acabar, então à tarde a prateleira já pode estar vazia. As lembranças e os têxteis vêm de outros fabricantes. A loja fica no shopping Kuukkeli, na Saariseläntie 1."
+],
+"kortti": {
+"myy": "Geleias de frutas silvestres, pães, doces e lembranças",
+"tekee": "Faz as próprias geleias, pães e doces",
+"matka": "No centro de Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "O que mais há no mesmo prédio",
+"kappaleet": [
+"No shopping Kuukkeli ficam também a Alko, loja estatal de bebidas alcoólicas, a loja de esportes Kesport, com aluguel de equipamentos, um bistrô, um posto dos correios e um armário para retirar os remédios encomendados na farmácia de Ivalo. Dá para deixar as malas guardadas, o que ajuda no dia em que o voo só sai à noite."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "No topo do Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Tuliaistupa (Huippu)",
+"kappaleet": [
+"Quem sobe até aqui vem pela vista e acaba levando luvas para casa. A Tuliaistupa tem artesanato local, malhas, couro, facas, joias de prata e pedras preciosas finlandesas. Nada é feito no local, então pergunte a quem atende o nome de quem fez a peça. O restaurante fica no mesmo prédio. O endereço é Kaunispääntie 260, no topo do fell. Em dia frio, leve uma camada de roupa a mais do que usaria na vila."
+],
+"kortti": {
+"myy": "Artesanato, joias, malhas e facas",
+"tekee": "Vende peças de outros artesãos",
+"matka": "No topo do fell Kaunispää",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "Pela estrada E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Os suéteres de lã, as meias e as luvas são tricotados por Lilli e pela vovó Liisa. A lojinha rural fica em uma fazenda familiar entre Ivalo e Saariselkä e também vende quitutes e produtos da natureza, muitos deles feitos ali mesmo ou nos arredores. No pátio há huskies e um café, então as crianças têm bastante coisa para ver. A loja abre junto com o café e durante as atividades reservadas. Por isso, ligue antes de entrar na Rovaniementie 915 a."
+],
+"kortti": {
+"myy": "Suéteres de lã, meias, luvas e quitutes",
+"tekee": "Em parte, as peças de lã são feitas por tricoteiras da casa",
+"matka": "Na estrada E75, entre Ivalo e Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"Junto ao planetário do resort há uma loja que vende joias, têxteis, cerâmica e arte. Muitos dos autores moram perto, em Saariselkä, Ivalo, Inari, Sodankylä ou Utsjoki. Dá para comprar até uma peça grande, porque a equipe organiza o envio para o exterior. O resort não informa em seu site o horário da loja nem se ela atende quem não é hóspede. Se for o seu caso, pergunte na recepção."
+],
+"kortti": {
+"myy": "Joias, têxteis, cerâmica e arte",
+"tekee": "Vende peças de artesãos da região",
+"matka": "No resort, na estrada Kiilopääntie",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Compras com o ônibus de esqui",
+"kappaleet": [
+"Na temporada de inverno, o ônibus de esqui liga Ivalo, Saariselkä e Kiilopää, e a passagem é comprada com o motorista. Em alguns sábados de inverno, ele vai até Inari. Se você quer artesanato sami direto de quem faz, siga para [Inari](/br/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Se o pote de geleia não couber na mala, você pode [encomendar geleia de amora-ártica e outros quitutes](https://laplandgifts.com/br/treats/) e receber em casa.",
+"ankkuri": "encomendar geleia de amora-ártica e outros quitutes",
+"osoite": "https://laplandgifts.com/br/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Que lojas há no shopping de Saariselkä?",
+"vastaus": "No Kuukkeli ficam a Kuukkeli Shop, a Alko e a Kesport, além de um bistrô e um posto dos correios."
+},
+{
+"id": "k2",
+"kysymys": "Onde comprar artesanato em Saariselkä?",
+"vastaus": "A Tuliaistupa, no Kaunispää, tem artesanato, de luvas a joias de prata. Se quiser saber o nome de quem tricotou, vá à Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "Como ir de Saariselkä às lojas de Ivalo sem carro?",
+"vastaus": "Na temporada de inverno, o ônibus de esqui circula todos os dias entre Ivalo e Saariselkä. Os horários estão no [site de turismo do norte da Lapônia](https://laplandnorth.fi/en/ski-bus/)."
+}
+]
+}

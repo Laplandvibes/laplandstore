@@ -1,0 +1,126 @@
+{
+"title": "Ylläksen kaupat Äkäslompolossa ja Ylläsjärvellä",
+"kuvaus": "Ylläksellä on kaksi kylää ja kummallakin omat kauppansa. Mistä saat käsityöt, kelolampun, mökin ruoat ja tuliaiset ilman turhaa ajoa tunturin ympäri.",
+"h1": "Ylläksen kaupat kylä kerrallaan",
+"johdanto": "Ennen kuin lähdet ostoksille, katso kummassa kylässä asut. Äkäslompolo ja Ylläsjärvi ovat tunturin eri puolilla, ja useimmat käsityöliikkeet ovat Äkäslompolossa. Tästä näet, mitä kummassakin kylässä myydään ja milloin tunturin toiselle puolelle kannattaa lähteä.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Äkäslompolon Tunturintie on Ylläksen ostoskatu",
+"kappaleet": [
+"Kolme osoitetta on saman tien varrella, numeroissa 6, 16 ja 22. Voit siis jättää auton yhteen paikkaan ja kävellä loput."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"Maila Alatalo alkoi vuonna 1970 myydä käsitöitään, poronsarvia ja taljoja synnyinkotinsa pihalla maalis- ja huhtikuussa. Kaksi vuotta myöhemmin paikalle siirrettiin rakennus, ja nyt kauppaa pitää jo toinen sukupolvi. Se kutsuu itseään lajissaan Ylläksen suurimmaksi. Hae täältä kelosta, luusta, sarvesta ja lasista tehtyjä esineitä, jotka ovat tekijöidensä yksittäiskappaleita, tai lapaset ja tossut vielä samalle illalle. Kauppa on kylän risteyksessä."
+],
+"kortti": {
+"myy": "Puu-, sarvi- ja nahkatöitä, koruja ja neuleita",
+"tekee": "Pääosin muiden käsityötä",
+"matka": "Äkäslompolon risteyksessä",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"Täältä ostettu puukko on kulkenut lyhyen matkan. Se tehdään Kolarin verstaalla, eli samassa kunnassa kuin Äkäslompolo. Yritys valmistaa vuodessa noin 50 000 puukkoa, ja niiden terään saa nimen ilmaiseksi. Jos tulet junalla tai autolla Kolarin kautta, verstaan lähellä Jokijalantiellä on toinen myymälä."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvitöitä",
+"tekee": "Tekee itse Kolarin verstaalla",
+"matka": "Äkäslompolon kylällä",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"Osa Ylläksen omaperäisimmistä käsitöistä on esillä kahvilassa. Äkäslompololainen Vesa Kaulanen tekee pöytälamppuja, seinävaloja ja kynttilänjalkoja kelosta ja poronsarvesta, ja joissakin puissa on ollut apulaisena majava. Mökin nimikyltin tai lampun voi tilata omilla mitoilla. Myyntinäyttely on Cafe & Kitchen Wellissä. Soita ennen kuin ajat kaukaa, sillä esillä on vain se, mitä juuri nyt on valmiina."
+],
+"kortti": {
+"myy": "Valaisimia ja kynttilänjalkoja kelosta ja sarvesta",
+"tekee": "Tekee itse Äkäslompolossa",
+"matka": "Esillä kahvilassa Äkäslompolon kylällä",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "Ruokaostokset ja Alko samalla käynnillä",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa on kylän keskipiste Sannanrannantiellä. Ruokahyllyjen lisäksi siellä on paikallisten pientuottajien tuotteita, juustotiski, Lappi-tuotteiden osasto ja 25-paikkainen Kota Bistro. Alko on samassa talossa, ja aulassa on matkailijan infopiste. Kiireisenä vaihtopäivänä voit koota ostoskorin etukäteen verkossa ja vain noutaa sen."
+],
+"kortti": {
+"myy": "Ruokaa, pientuottajien herkkuja ja matkamuistoja",
+"tekee": "Myy muiden tuotteita",
+"matka": "Äkäslompolon keskustassa",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "Ylläsjärven puolella",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"Ylläsjärvellä asuvan ei tarvitse kiertää tunturia tuliaisten takia. Ylläspuoti myy matkamuistoja ja käsitöitä järven rannalla osoitteessa Tirroniementie 2, ja siellä on myös UniKelon lamppuja. Tavara on muiden tekemää. Kylän ruokakauppa on K-Market Eelin kauppa, ja pienempi kauppa on hiihtokeskuksessa."
+],
+"kortti": {
+"myy": "Matkamuistoja ja käsitöitä",
+"tekee": "Myy muiden töitä",
+"matka": "Ylläsjärven kylällä",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "Kylien väli ilman autoa",
+"kappaleet": [
+"Skibussi ajaa Äkäslompolosta ja Ylläsjärveltä tunturiin ja sen toiselle puolelle. Katso aikataulu ennen ostosreissua."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Skibussin, kenttäbussin ja Kolarin junabussin tiedot löydät [Ylläksen liikenneoppaasta](https://laplandtransport.com/fi/city/yllas/).",
+"ankkuri": "Ylläksen liikenneoppaasta",
+"osoite": "https://laplandtransport.com/fi/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mitkä ruokakaupat Ylläksellä on?",
+"vastaus": "Äkäslompolossa on K-Market Jounin Kauppa ja Ylläsjärven kylällä K-Market Eelin kauppa. Lisäksi Ylläsjärven hiihtokeskuksessa on pienempi ruokakauppa."
+},
+{
+"id": "k2",
+"kysymys": "Mitä Jounin Kaupassa myydään?",
+"vastaus": "Ruokaa, erikoisjuustoja, pientuottajien herkkuja, Lappi-tuotteita, matkamuistoja, vaatteita ja kodin käyttötavaraa. Kota Bistrossa voi syödä."
+},
+{
+"id": "k3",
+"kysymys": "Onko Ylläksellä Alko?",
+"vastaus": "On, Äkäslompolossa K-Market Jounin Kaupan yhteydessä."
+}
+]
+}

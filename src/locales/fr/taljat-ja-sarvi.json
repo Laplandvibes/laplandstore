@@ -1,0 +1,175 @@
+{
+"title": "Peau et bois de renne, entretien et où acheter",
+"kuvaus": "Pourquoi une peau de renne perd ses poils, comment l’aspirer et où acheter en Laponie une peau ou un bijou en bois de renne à l’atelier.",
+"h1": "Peaux et bois de renne de Laponie",
+"johdanto": "Le poil du renne est creux, c’est pourquoi une peau tient chaud, et c’est aussi pourquoi elle perd ses poils. Si vous savez où la mettre dans la maison et comment l’aspirer, elle dure des années. Plus bas, vous trouverez des ateliers qui travaillent le bois de renne, pour un cadeau petit et léger.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "D’où vient la peau",
+"kappaleet": [
+"La peau de renne est un sous-produit de la viande. La radiotélévision finlandaise Yle a rapporté qu’un automne, des dizaines de milliers de peaux avaient fini aux déchets faute d’acheteurs. On n’élève pas les rennes pour leur peau."
+]
+},
+{
+"id": "karva",
+"h2": "Elle perd ses poils, et c’est normal",
+"kappaleet": [
+"Pokka, à Rovaniemi, prépare des peaux depuis 1969 et confirme ce que tout le monde constate chez soi. Le poil creux casse facilement, une peau neuve en perd donc pendant quelques mois. Ensuite cela diminue, sans jamais s’arrêter tout à fait. Un pantalon foncé et une peau sur la chaise ne font pas bon ménage."
+]
+},
+{
+"id": "hoito",
+"h2": "Comment l’entretenir",
+"luettelo": [
+"Aspirez-la avec la brosse, à la puissance minimale, dans le sens du poil.",
+"Gardez la peau au frais et au sec, à l’abri du soleil direct.",
+"Ne laissez pas de meuble lourd posé dessus.",
+"Retournez-la de temps en temps si elle est au sol.",
+"Surveillez les chiens et les chats, qui aiment en arracher les poils."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Une peau est mieux à plat, car le cuir n’est alors pas tendu inutilement. Beaucoup l’accrochent pourtant au mur, et cela va aussi."
+]
+},
+{
+"id": "taljat",
+"h2": "Où acheter une peau",
+"kappaleet": [
+"L’usine Pokka de Rovaniemi n’a pas de boutique, n’y allez donc pas. Les peaux se vendent dans les boutiques de cadeaux."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"C’est l’adresse la plus simple du centre, au Sampokeskus, sur la place centrale. Achetez la peau en dernier, vous n’aurez pas à porter le rouleau toute la journée."
+],
+"kortti": {
+"myy": "Cadeaux, cartes, peaux et produits Moomin",
+"tekee": "Vend les produits d’autres fabricants",
+"matka": "Au Sampokeskus, sur la place centrale de Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Village du Père Noël",
+"kappaleet": [
+"Au village, on trouve des peaux à la boutique Christmas House, à côté des peluches. Le bus s’arrête devant la porte, ce qui aide avec un gros paquet."
+],
+"kortti": {
+"myy": "Peluches, peaux et certificats du cercle polaire",
+"tekee": "Vend les produits d’autres fabricants",
+"matka": "Au Village du Père Noël, à côté de l’arrêt de bus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"À Levi, Wood Jewel vend des peaux et aussi de petites assises en peau de renne. On s’y assoit au chaud près du feu ou pendant une pause à ski, et elles tiennent dans un sac à dos."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et objets en bois de renne",
+"tekee": "Fabriqué dans son atelier de Kolari",
+"matka": "Dans la rue piétonne, au centre de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Le bois de renne, un cadeau léger",
+"kappaleet": [
+"On en fait des boutons, des pendentifs, des porte-clés et des manches de couteau. Achetez-le à l’atelier et vous pourrez poser toutes vos questions."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Village du Père Noël",
+"kappaleet": [
+"Les porte-clés de Markku Valkama existent même avec les signes du zodiaque. S’il vous faut de petits cadeaux pour huit collègues, c’est ici, avec un nom différent sur chacun."
+],
+"kortti": {
+"myy": "Bijoux en bois de renne, porte-clés et kuksas",
+"tekee": "Fabrique ses objets en bois de renne",
+"matka": "Au Village du Père Noël, à côté de la ligne du cercle polaire",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauri fabrique ses bijoux uniquement avec du bois de renne de Laponie. Il y a aussi des boutons, des aiguilles et un médiator gravé pour les guitaristes."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et bijoux en bois de renne",
+"tekee": "Fabriqué dans son propre atelier",
+"matka": "Près du centre de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Dans cet atelier d’argenterie de Hetta, le bois de renne rencontre l’argent. On y fait des pendentifs et des épingles, et vous pouvez demander votre propre motif ou votre propre texte."
+],
+"kortti": {
+"myy": "Bijoux en argent, pendentifs en bois de renne et tricots locaux",
+"tekee": "Fabrique ses bijoux",
+"matka": "Au village de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"La plus grande pièce en bois de renne de ces pages est un lustre. Il n’entrera pas dans une valise, renseignez-vous donc sur l’envoi avant d’en tomber amoureux."
+],
+"kortti": {
+"myy": "Lampes et bougeoirs en kelo et en bois de renne",
+"tekee": "Fait à la main à Äkäslompolo",
+"matka": "Exposé dans un café du village d’Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Sans viande de renne, il n’y aurait pas de peaux. La recette du renne sauté, le grand classique, est sur [Lapland Food](https://laplandfood.com/fr/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/fr/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Acheter une peau de renne, est-ce éthique ?",
+"vastaus": "La peau est un sous-produit de la viande, et certaines ne servent à rien. En acheter une donne de la valeur à une matière qui finit parfois aux déchets. Si vous évitez tout produit animal, un sous-produit en reste un."
+},
+{
+"id": "k2",
+"kysymys": "Combien de temps dure une peau de renne ?",
+"vastaus": "Selon Pokka, une peau bien entretenue peut durer des générations. Manipulez-la avec douceur, car le poil creux casse facilement."
+},
+{
+"id": "k3",
+"kysymys": "Peut-on utiliser une peau de renne dehors ?",
+"vastaus": "Pour s’asseoir en sortie, oui. Ne la laissez pas dehors, car une peau doit rester au sec et à l’abri du soleil."
+}
+]
+}

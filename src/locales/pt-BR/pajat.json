@@ -1,0 +1,113 @@
+{
+"title": "Oficinas de artesanato da Lapônia abertas a visitas",
+"kuvaus": "Quatro oficinas em Rovaniemi, Inari e Hetta onde dá para ver de onde saem facas e joias de prata, e uma em que a lembrança é você quem faz.",
+"h1": "Oficinas de artesanato na Lapônia, de portas abertas",
+"johdanto": "Muita loja fala em artesanato, mas poucas deixam ver como se faz. Nesta página estão só as oficinas que dizem, elas mesmas, receber visitantes. Nenhuma promete demonstração, então leia antes quando é mais provável encontrar o artesão.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Facas e chifre de rena em Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"A oficina da Lauri trabalha com madeira, chifre, prata e couro. Os visitantes são bem-vindos nos dias normais de trabalho, então venha em dia útil. A loja abre também aos sábados, mas nesse dia a oficina pode estar parada. Pergunte por Jouko, que trabalha aqui desde 1999. A fábrica de facas original foi destruída na Guerra da Lapônia, e a casa de troncos atual foi trazida de Alanampa para o pátio em 1968. A oficina fica perto do centro, na Pohjolankatu."
+],
+"kortti": {
+"myy": "Facas, kuksas e joias de chifre de rena",
+"tekee": "Faz as peças na própria oficina",
+"matka": "Perto do centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Em Inari, dois ourives na mesma vila",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"A oficina da Samekki abre ao público nas tardes de dias úteis, e muitas vezes Sami Laiti já está lá pela manhã. Ligue antes se for chegar cedo. Além da prata, Laiti usa chifre de rena. Na visita, lembre que ali é o local de trabalho de uma pessoa só. Cumprimente, olhe com calma e pergunte antes de fotografar."
+],
+"kortti": {
+"myy": "Riskus (broches de prata), anéis e outras peças duodji",
+"tekee": "Ourives de prata que faz as próprias peças",
+"matka": "Na vila de Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"De vez em quando dá para acompanhar, de dentro da loja, o trabalho de ourivesaria. A visita combina com a exposição do Siida, que fica do outro lado da rua. Pergunte quais joias têm ouro de Lemmenjoki."
+],
+"kortti": {
+"myy": "Joias de prata e ouro, algumas com ouro de Lemmenjoki",
+"tekee": "Ourives que faz as próprias peças",
+"matka": "Em frente ao Siida, em Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "Em Hetta, uma oficina de prata que também é museu",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"Nas prateleiras e paredes da oficina há cerca de 250 ferramentas e utensílios antigos, entre eles plainas feitas em casa e ferros forjados pelo ferreiro da vila. A entrada na exposição é gratuita. A casa se apresenta como a oficina de prata mais antiga de Enontekiö. Se você tem um puukko (faca finlandesa) cego, leve junto, porque aqui afiam puukkos e machados. A oficina fica na vila de Hetta, na Ruijantie 15. O horário não está na internet, então ligue antes de encarar uma viagem longa."
+],
+"kortti": {
+"myy": "Joias de prata, pingentes de chifre e malhas locais",
+"tekee": "Faz as próprias joias",
+"matka": "Na vila de Hetta, em Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Faça sua própria lembrança",
+"kappaleet": [
+"Taveämmi é uma artesã de Inari que ensina a usar materiais naturais da região. Em duas horas, você vê onde os materiais são colhidos e como são preparados, e faz uma peça do começo ao fim. A reserva é feita com a Visit Inari, porque a oficina só acontece em certas noites da temporada de inverno. Podem participar pessoas a partir de 10 anos, e menores de 16 precisam da companhia de um adulto. Leve seus óculos de leitura, aconselha a organização."
+]
+},
+{
+"id": "tavat",
+"h2": "Boas maneiras na oficina",
+"kappaleet": [
+"A oficina não é ponto turístico, e sim o local de trabalho de alguém. Não toque em ferramentas nem em peças inacabadas sem pedir licença. Se não comprar nada, agradeça pelo tempo mesmo assim. Até uma compra pequena ajuda o artesão mais do que uma foto nas redes sociais."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Para outros programas culturais nos mesmos dias, veja o [Lapland Activities](https://laplandactivities.fi/br/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/br/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Quais oficinas dá para visitar sem reserva?",
+"vastaus": "Na Lauri, na Samekki e na Inarin Hopea, você pode entrar no horário de funcionamento. Para a Hetta Silver, é bom ligar antes, e a oficina de Taveämmi sempre precisa de reserva."
+},
+{
+"id": "k2",
+"kysymys": "É garantido ver um artesão trabalhando?",
+"vastaus": "Não. A melhor chance é em dia útil, e um telefonema antes de sair evita uma viagem perdida."
+}
+]
+}

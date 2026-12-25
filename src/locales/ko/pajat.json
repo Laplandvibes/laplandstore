@@ -1,0 +1,113 @@
+{
+"title": "방문할 수 있는 라플란드의 수공예 공방",
+"kuvaus": "로바니에미와 이나리, 헤타에서 푸코 나이프나 은 장신구가 만들어지는 곳을 볼 수 있는 공방 네 곳, 그리고 기념품을 직접 만들어 보는 공방 한 곳을 소개합니다.",
+"h1": "문이 열려 있는 라플란드의 수공예 공방",
+"johdanto": "수공예를 내세우는 가게는 많지만 안을 보여 주는 곳은 드뭅니다. 이 페이지에는 방문객을 받는다고 스스로 밝힌 공방만 실었습니다. 작업 시연을 약속하는 곳은 하나도 없으니, 언제 가야 만드는 사람을 만날 가능성이 가장 높은지 먼저 읽어 보세요.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "로바니에미의 칼과 순록 뿔",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Lauri의 공방에서는 나무와 순록 뿔, 은, 가죽을 다룹니다. 보통 근무일이면 방문객을 반기니 평일에 오세요. 가게는 토요일에도 열지만 그때 공방 쪽은 조용할 수 있습니다. 1999년부터 이곳에서 일해 온 Jouko를 찾아보세요. 원래 있던 칼 공장은 라플란드 전쟁 때 파괴되었고, 지금의 통나무집은 1968년에 알라남파(Alanampa)에서 마당으로 옮겨 온 것입니다. 공방은 시내에서 가까운 Pohjolankatu에 있습니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 쿡사 컵, 순록 뿔 장신구",
+"tekee": "자체 공방에서 직접 제작",
+"matka": "로바니에미 시내 근처",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "이나리, 한 마을에 세공사 두 명",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Samekki의 공방은 평일 오후에 누구에게나 열려 있고, Sami Laiti는 아침부터 나와 있는 날도 많습니다. 일찍 온다면 먼저 전화하세요. 은뿐 아니라 순록 뿔도 씁니다. 공방은 한 사람의 일터라는 점을 기억하세요. 인사하고, 천천히 둘러보고, 사진을 찍기 전에 물어보세요."
+],
+"kortti": {
+"myy": "은 브로치 리스쿠, 반지, 그 밖의 두오지",
+"tekee": "은세공사가 직접 제작",
+"matka": "이나리 마을",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"가끔 매장 쪽에서 금세공사가 일하는 모습을 볼 수 있습니다. 길 건너편에 있는 Siida의 전시와 함께 들르기 좋습니다. 어느 장신구에 렘멘요키의 금이 들어 있는지 물어보세요."
+],
+"kortti": {
+"myy": "은과 금 장신구, 일부는 렘멘요키의 금 사용",
+"tekee": "금세공사가 직접 제작",
+"matka": "이나리, Siida 맞은편",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "헤타의 은세공 공방 겸 박물관",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"공방의 선반과 벽에는 오래된 연장과 생활용품이 약 250점 있고, 그중에는 손수 만든 대패와 마을 대장장이가 벼린 쇠붙이도 있습니다. 전시는 입장료가 없습니다. 공방은 스스로를 에논테키외에서 가장 오래된 은세공 공방이라고 부릅니다. 이곳에서는 핀란드 칼 푸코(puukko)와 도끼를 갈아 주니, 무뎌진 푸코가 있다면 가져오세요. 공방은 헤타 마을의 Ruijantie 15번지에 있습니다. 영업시간은 온라인에 나와 있지 않으니 먼 길을 운전하기 전에 전화하세요."
+],
+"kortti": {
+"myy": "은 장신구, 순록 뿔 펜던트, 현지 니트",
+"tekee": "장신구를 직접 제작",
+"matka": "에논테키외의 헤타 마을",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "기념품 직접 만들기",
+"kappaleet": [
+"Taveämmi는 이나리의 공예가로, 지역의 자연 재료를 쓰는 법을 가르칩니다. 두 시간 동안 재료를 어디에서 모으고 어떻게 손질하는지 보고, 자기 작품을 처음부터 끝까지 만듭니다. 공방은 겨울철 정해진 저녁에만 열리므로 Visit Inari에서 자리를 예약하세요. 만 10세부터 참여할 수 있고, 만 16세 미만은 어른과 함께 와야 합니다. 주최 측은 돋보기안경을 가져오라고 권합니다."
+]
+},
+{
+"id": "tavat",
+"h2": "공방에서 지킬 예의",
+"kappaleet": [
+"공방은 관광 명소가 아니라 누군가의 작업실입니다. 허락 없이 연장이나 작업 중인 물건을 만지지 마세요. 아무것도 사지 않더라도 시간을 내준 데 대해 고맙다고 인사하세요. 작은 것이라도 하나 사는 편이 SNS에 올린 사진보다 만드는 사람에게 더 도움이 됩니다."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "같은 날 즐길 만한 다른 문화 프로그램은 [Lapland Activities](https://laplandactivities.fi/kr/categories/culture/)에서 찾아보세요.",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/kr/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "예약 없이 갈 수 있는 공방은 어디인가요?",
+"vastaus": "Lauri와 Samekki, Inarin Hopea는 영업시간에 그냥 들르면 됩니다. Hetta Silver는 먼저 전화하는 것이 좋고, Taveämmi의 공방은 반드시 예약해야 합니다."
+},
+{
+"id": "k2",
+"kysymys": "공방에 가면 공예가가 일하는 모습을 꼭 볼 수 있나요?",
+"vastaus": "꼭 그렇지는 않습니다. 평일이 가장 가능성이 높고, 출발하기 전에 전화해 보면 헛걸음을 막을 수 있습니다."
+}
+]
+}

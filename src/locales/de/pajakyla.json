@@ -1,0 +1,146 @@
+{
+"title": "Weihnachtsmanndorf, die Shops und was sich lohnt",
+"kuvaus": "Welche Shops im Weihnachtsmanndorf Namen kostenlos gravieren, wer selbst herstellt und wo es die Polarkreis-Urkunde gibt. Sechs Läden, ein Spaziergang.",
+"h1": "Die Shops im Weihnachtsmanndorf",
+"johdanto": "Rentiere, Messer und Kuscheltiere stehen im Weihnachtsmanndorf in einem Regal nach dem anderen. Gut, wenn man vorher weiß, welche zwei Läden Namen gravieren und wer Geweih selbst verarbeitet. Hier sind sechs Shops mit je einem guten Grund für den Besuch, alle auf demselben kurzen Rundgang.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Ein Geschenk mit Namen mitnehmen",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Beginnen Sie hier, wenn Sie etwas Kleines suchen, das nicht aus der Fabrik kommt. Markku Valkama fertigt in einer Werkstatt in Rovaniemi Schlüsselanhänger, Schmuck und Flaschenöffner aus Rentiergeweih und graviert Namen ohne Aufpreis von Hand. Auf der Kuksa wird der Name ins Holz gebrannt, ebenfalls kostenlos. Die meisten kleinen Stücke kosten im Onlineshop etwa 20 Euro oder weniger. Der Laden ist in der Roosevelt-Hütte neben der Polarkreislinie. Sie wurde 1950 gebaut und ist das älteste Gebäude im Dorf."
+],
+"kortti": {
+"myy": "Geweihschmuck, Schlüsselanhänger und Kuksas",
+"tekee": "Fertigt die Geweihprodukte selbst",
+"matka": "Im Weihnachtsmanndorf, neben der Polarkreislinie",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini am Polarkreis",
+"kappaleet": [
+"Steht jemand auf Ihrer Liste, der angelt, jagt oder kocht, gehen Sie zu Marttiini. Beim Kauf wird ein Name kostenlos in die Klinge graviert, und eingepackt wird das Geschenk auch. Der Laden liegt nahe am Hauptpostamt des Weihnachtsmanns. Die Marke hat ein weiteres Geschäft im Zentrum von Rovaniemi, Sie müssen das Messer also nicht mit kalten Fingern aussuchen."
+],
+"kortti": {
+"myy": "Puukkos, Leukus und Küchenmesser",
+"tekee": "Eigene Messermarke, keine Werkstatt im Laden",
+"matka": "Zentrum von Rovaniemi und Weihnachtsmanndorf",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Zwei Läden teilen sich das Geschenkehaus",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Hier geht es um Polarlichter. Sie ziehen sich durch das ganze Sortiment, daneben gibt es Schmuck, Geweihprodukte und Lapplandpuppen. Das meiste stammt von anderen, ein Teil aus eigener Herstellung. Den Laden gibt es am Polarkreis seit 2009, er liegt im Geschenkehaus mitten im Dorf."
+],
+"kortti": {
+"myy": "Polarlicht-Geschenke, Schmuck und Geweihprodukte",
+"tekee": "Meist Arbeiten anderer Hersteller",
+"matka": "Im Geschenkehaus mitten im Dorf",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"Im selben Gebäude finden Sie auch das ganze klassische Sortiment mit Messern, Kuksas, Lederwaren und Essbarem. Das Unternehmen gibt an, seit 40 Jahren Souvenirs herzustellen, doch nicht alles im Regal ist aus eigener Produktion. Fragen Sie nach, wenn Ihnen das wichtig ist. Weil die beiden Läden so nah beieinander sind, dauert ein Preisvergleich nur eine Minute."
+],
+"kortti": {
+"myy": "Souvenirs, Messer, Kuksas und Lederwaren",
+"tekee": "Teils eigene, teils fremde Produkte",
+"matka": "Im Geschenkehaus mitten im Dorf",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Vom Weihnachtsmann direkt in den Laden",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Familien landen oft hier. Der Besuch beim Weihnachtsmann ist kostenlos, und im Laden warten das Rentier Viti und der Husky Sisu als Kuscheltiere. Es gibt auch die Polarkreis-Urkunde, Rentierfelle und Fanartikel des örtlichen Fußballvereins FC Santa Claus. Verwechseln Sie ihn nicht mit dem größeren Christmas House Shop auf demselben Hof."
+],
+"kortti": {
+"myy": "Kuscheltiere, Felle und Polarkreis-Urkunden",
+"tekee": "Verkauft Produkte anderer Hersteller",
+"matka": "Im Weihnachtsmanndorf, neben der Bushaltestelle",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Keramik aus Posio unter einer Decke aus Samen",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Schauen Sie gleich beim Eintreten nach oben. An der Decke hängt das Werk Riding the Wind von Anu Pentik aus Hunderten von Keramiksamen. Das Geschirr entsteht in der Fabrik in Posio, die Tasse kommt also wirklich aus Lappland. Textilien und Wohnaccessoires wechseln mit der Jahreszeit. Die Adresse ist Joulumaantie 1."
+],
+"kortti": {
+"myy": "In Posio gefertigte Keramik und Textilien",
+"tekee": "Eigene Marke, Keramik aus Posio",
+"matka": "Im Weihnachtsmanndorf",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Anreise mit dem Bus",
+"kappaleet": [
+"Der Stadtbus 8 und der Flughafenbus halten beide neben dem Christmas House. Der Flughafenbus verbindet den Bahnhof, das Zentrum, das Dorf und den Flughafen, Bargeld wird nicht angenommen. Mit dem Auto parken Sie vor dem Christmas House kostenlos. Geschäfte in der Stadt finden Sie auf unserer [Rovaniemi-Seite](/de/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Das Büro des Weihnachtsmanns, das Hauptpostamt und alles Weitere beschreibt dieser [Ratgeber zum Weihnachtsmanndorf](https://laplandchristmas.com/de/santa-village/).",
+"ankkuri": "Ratgeber zum Weihnachtsmanndorf",
+"osoite": "https://laplandchristmas.com/de/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Was ist im Weihnachtsmanndorf kostenlos?",
+"vastaus": "Der Besuch beim Weihnachtsmann im Christmas House ist kostenlos, das Foto kostet etwas. Auch das Überqueren des Polarkreises ist gratis, die Urkunde nicht."
+},
+{
+"id": "k2",
+"kysymys": "Wo bekomme ich ein Souvenir mit Namensgravur?",
+"vastaus": "Der Rovaniemi Souvenirs Shop graviert Geweih und brennt Namen in Kuksas ein. Marttiini graviert Messerklingen. Beide verlangen dafür nichts."
+},
+{
+"id": "k3",
+"kysymys": "Wie komme ich von Rovaniemi zum Weihnachtsmanndorf?",
+"vastaus": "Nehmen Sie den Bus 8 oder den Flughafenbus. Beide halten neben dem Christmas House."
+}
+]
+}

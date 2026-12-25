@@ -1,0 +1,120 @@
+{
+"title": "Negozi a Inari, gioielli d’argento e artigianato sami",
+"kuvaus": "A Inari può comprare un gioiello in laboratorio e artigianato sami di cui si conosce l’origine. Quattro indirizzi, nell’ordine in cui andremmo noi.",
+"h1": "Negozi a Inari, a due passi dal laboratorio",
+"johdanto": "Il paese di Inari ha quattro negozi in cui vale la pena chiedere chi ha fatto quello che ha in mano. In due di questi si lavora nello stesso edificio. Il nostro giro parte dal museo, perché dopo la mostra si guarda una cintura o una spilla con occhi diversi.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Venga in un giorno feriale",
+"kappaleet": [
+"Nella stagione invernale tre dei quattro aprono solo dal lunedì al venerdì. Il sabato si entra al Siida Shop, la domenica nemmeno lì. In estate è più semplice, perché Siida e Inarin Hopea aprono tutti i giorni. Gli orari precisi sono sui siti di [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) e [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Prima Siida, poi dall’altra parte della strada",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"Nella mostra del museo sami gli artigiani e gli artisti sami di oggi stanno accanto alla storia. Nel negozio dell’atrio può toccare gli stessi materiali, filo di peltro, corno e sisna, cioè pelle di renna conciata. I lavori arrivano da tutto il Sápmi, e molti esistono solo in piccole serie. Per un bambino o per chi ama le lingue ci sono libri in sami di Inari, sami skolt e sami del Nord. Qui la vendita è esente da IVA, quindi non c’è nulla da farsi rimborsare. L’indirizzo è Inarintie 46."
+],
+"kortti": {
+"myy": "Artigianato sami, tessili, golosità e libri",
+"tekee": "Lavori di artigiani e prodotti propri",
+"matka": "A Siida, nel paese di Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Di fronte a Siida, Matti Qvick realizza i gioielli in un laboratorio orafo interno. Alcuni pezzi contengono oro del Lemmenjoki, un fiume dello stesso comune. Ci sono orecchini, ciondoli, anelli e gioielli da uomo, e a volte si può guardare il lavoro. L’azienda chiama i suoi pezzi gioielli della Lapponia e non artigianato sami, ed è onesto da parte sua. L’indirizzo è Inarintie 61."
+],
+"kortti": {
+"myy": "Gioielli d’argento e d’oro, alcuni con oro del Lemmenjoki",
+"tekee": "Fatti nel laboratorio orafo interno",
+"matka": "Di fronte a Siida, a Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Un laboratorio d’argento in una vecchia casa di tronchi",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Sami Laiti porta avanti la lavorazione dell’argento di Petteri Laiti, la generazione precedente, in una casa tutelata finita nel 1945. Qui si viene per le spille d’argento chiamate risku e per anelli, fermagli e bottoni. Chieda da dove viene il disegno di una spilla, perché i motivi portati con l’abito sami dicono qualcosa di chi li indossa. Al momento non si accettano lavori su ordinazione, quindi scelga tra i pezzi pronti. Laiti insegna anche, perciò telefoni prima se vuole passare al mattino. L’indirizzo è Lehtolantie 5."
+],
+"kortti": {
+"myy": "Spille d’argento, anelli e altro duodji",
+"tekee": "Fatto a mano nel laboratorio",
+"matka": "Nel paese di Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Stoffe, libri e musica sami",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Questo negozio nel centro culturale sami Sajos vende il lavoro di artigiani sami, che decidono da soli i prezzi. Lo ha fondato Sámi Duodji ry, l’associazione degli artigiani. Oltre a gioielli e scialli ci sono panno di lana, nastri e altri materiali per i Suoi lavori, libri in tre lingue sami e musica. L’indirizzo è Menesjärventie 2."
+],
+"kortti": {
+"myy": "Artigianato sami, gioielli, libri e musica",
+"tekee": "Vende lavori di artigiani sami",
+"matka": "Nell’edificio Sajos, nel paese di Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Se vuole fare qualcosa con le Sue mani",
+"kappaleet": [
+"Nel laboratorio di Taveämmi si fa da soli il proprio souvenir, con materiali naturali della zona. Visit Inari vende i posti per l’incontro di due ore, e l’età minima è dieci anni. Altri laboratori da visitare sono nella nostra [pagina dei laboratori](/it/workshops/), e i marchi sono spiegati nella [pagina sull’artigianato sami](/it/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Per il pranzo e una breve passeggiata tra un negozio e l’altro c’è la [pagina su Inari di LaplandVibes](https://laplandvibes.com/it/destination/inari/).",
+"ankkuri": "pagina su Inari di LaplandVibes",
+"osoite": "https://laplandvibes.com/it/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Dove comprare a Inari artigianato fatto da sami?",
+"vastaus": "Duodji Shop vende il lavoro di artigiani sami, e Samekki è un laboratorio d’argento sami. Siida Shop ha artigianato sami accanto al resto dell’assortimento del museo."
+},
+{
+"id": "k2",
+"kysymys": "Si può vedere lavorare l’argento a Inari?",
+"vastaus": "A volte, ma nessuno lo promette. Il laboratorio Samekki si visita durante l’orario di apertura, e da Inarin Hopea ogni tanto si può guardare il lavoro."
+},
+{
+"id": "k3",
+"kysymys": "Quali negozi di Inari sono aperti nel fine settimana?",
+"vastaus": "In inverno il sabato apre Siida Shop. La domenica sono chiusi tutti e quattro. In estate Siida e Inarin Hopea aprono ogni giorno."
+}
+]
+}

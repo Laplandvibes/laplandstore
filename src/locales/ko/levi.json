@@ -1,0 +1,126 @@
+{
+"title": "레비 쇼핑, 기념품부터 장보기까지",
+"kuvaus": "레비에서 따뜻한 재킷, 이름을 새긴 선물, 숙소에서 먹을 식료품, 떠나는 날 짐 맡길 곳을 찾고 계신가요? 중심가의 상점 다섯 곳을 안내합니다.",
+"h1": "레비의 상점, 도착부터 떠나는 날까지",
+"johdanto": "레비의 상점들은 서로 걸어갈 수 있는 거리에 있어서 쇼핑하는 날을 따로 잡지 않아도 됩니다. 여기서는 휴가 중에 필요해지는 순서대로 소개합니다. 먼저 미처 챙기지 못한 재킷과 먹을거리, 다음은 저녁에 입을 옷, 마지막이 기념품입니다. 레비에는 수공예품 가게가 많지 않으니, 만든 사람을 알 수 있는 곳이 어디인지 분명히 적어 두었습니다.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "도착한 날, 추위에 놀랐다면",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"가져온 재킷이 얇다는 사실은 대개 첫날 저녁에 드러납니다. Lumi Shop은 핀란드 브랜드 Joutsen의 다운 재킷과 침구를 팔고, 선물과 기념품도 함께 갖추고 있습니다. 가게는 Levintie에 있는 Design Hotel Levi 프런트와 Classic Pizza 사이에 있습니다."
+],
+"kortti": {
+"myy": "Joutsen 다운 재킷과 기념품",
+"tekee": "다른 브랜드 제품 판매",
+"matka": "Design Hotel Levi 옆",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "식료품점과 Alko",
+"kappaleet": [
+"숙소 냉장고는 중심가에 있는 K-Supermarket LeviMarket이나 S-market에서 채우면 됩니다. 국영 주류 판매점 Alko는 Leviraitti에 있고 S-market과 같은 건물입니다. 신분증을 챙기세요. 레비의 Alko에서는 30세가 안 되어 보이는 사람은 모두 나이를 확인하며, 일행도 전원 확인합니다."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "스키 바지 말고 다른 옷",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"저녁 식사 자리에 내의보다 단정한 옷이 필요할 때 Fabe가 구해 줍니다. 여성복과 남성복을 파는 평범한 옷 가게로, 특별한 날의 옷부터 평상복까지 있고 기념품점인 척하지 않습니다. 주소는 Hiihtäjänkuja 10번지입니다."
+],
+"kortti": {
+"myy": "특별한 날의 옷과 평상복",
+"tekee": "다른 브랜드 제품 판매",
+"matka": "레비 중심가",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik, Shepherd를 한 매장에서 만날 수 있고, 홈 패브릭과 옷도 있습니다. Lisbet은 윌리토르니오에서 온 가게로, 그곳에도 매장이 하나 더 있습니다. 레비에서 핀란드 디자인 제품을 선물로 사기에 가장 편한 곳입니다. 주소는 Keskuskuja 2 B입니다."
+],
+"kortti": {
+"myy": "Marimekko, Aarikka, Pentik, 홈 패브릭",
+"tekee": "다른 브랜드 제품 판매",
+"matka": "레비 중심가",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "마지막 날, 기념품과 짐",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"레비에서 기념품을 하나만 산다면 여기서 사세요. Wood Jewel의 푸코(puukko) 나이프와 나무 컵 쿡사(kuksa), 순록 뿔 제품은 콜라리에 있는 자체 공방에서 만들고, 푸코 칼날에는 이름을 무료로 새겨 줍니다. 재료는 핀란드산 컬리버치(물결무늬 자작나무)와 물들인 적층 자작나무, 순록 뿔입니다. 가장 싼 제품은 5유로가 안 됩니다. 다른 제작자가 만든 은 장신구와 털가죽, 사우나용 패브릭도 팔고 있으니, 이 회사가 만든 것을 원한다면 물어보세요. 가게는 보행자 거리의 Torikuja 4 B에 있습니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 쿡사 컵, 순록 뿔 공예품",
+"tekee": "콜라리의 자체 공방에서 직접 제작",
+"matka": "레비 중심가의 보행자 거리",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "산타클로스 우체국과 상점",
+"kappaleet": [
+"여기서 엽서를 쓰면 산타클로스의 특별 소인이 찍혀 빨간 마법 우체통에서 출발합니다. 상점에는 크리스마스 용품과 기념품, 지역 수공예품이 일 년 내내 있습니다. 이곳에 들를 가장 실용적인 이유는 짐 보관 서비스로, 아침에 방을 비우고 저녁 비행기를 타는 날에 요긴합니다. 주소는 Leviraitti 26번지입니다."
+],
+"kortti": {
+"myy": "엽서, 크리스마스 용품, 기념품",
+"tekee": "다른 제작자의 작품 판매",
+"matka": "레비 중심가",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "짐을 다 쌌다면 키틸래 공항과 콜라리 기차역으로 가는 버스를 [레비 교통 안내](https://laplandtransport.com/kr/city/levi/)에서 찾아보세요.",
+"ankkuri": "레비 교통 안내",
+"osoite": "https://laplandtransport.com/kr/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "레비에 슈퍼마켓이 있나요?",
+"vastaus": "네, 중심가에 K-Supermarket LeviMarket과 S-market이 있습니다. 두 곳의 영업시간은 [레비 관광 홈페이지](https://www.levi.fi/en/info/openinghours/shops/)에서 볼 수 있습니다."
+},
+{
+"id": "k2",
+"kysymys": "레비에서 손으로 만든 기념품을 살 수 있나요?",
+"vastaus": "네. Wood Jewel은 푸코와 쿡사, 순록 뿔 공예품을 콜라리에서 직접 만들어 레비 중심가에서 팝니다. 산타클로스 우체국에는 지역 제작자들의 작품도 있습니다."
+},
+{
+"id": "k3",
+"kysymys": "떠나는 날 짐은 어디에 맡길 수 있나요?",
+"vastaus": "Leviraitti에 있는 산타클로스 우체국에 짐 보관 서비스가 있습니다. 요금과 영업시간은 가게에 확인하세요."
+}
+]
+}

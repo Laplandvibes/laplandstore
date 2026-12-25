@@ -1,0 +1,120 @@
+{
+"title": "Boutiques à Inari, bijoux en argent, artisanat sâme",
+"kuvaus": "À Inari, on achète un bijou à l’atelier et de l’artisanat sâme dont l’origine est connue. Quatre adresses, dans l’ordre où nous irions.",
+"h1": "Boutiques à Inari, au plus près de l’atelier",
+"johdanto": "Le village d’Inari a quatre boutiques où il vaut la peine de demander qui a fait ce que vous tenez en main. Dans deux d’entre elles, on travaille sur place. Notre parcours commence au musée, car après l’exposition, on regarde une ceinture ou une broche d’un autre œil.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Venez en semaine",
+"kappaleet": [
+"En saison d’hiver, trois des quatre boutiques n’ouvrent que du lundi au vendredi. Le samedi, vous pourrez entrer au Siida Shop, et le dimanche, même pas. L’été est plus simple, car Siida et Inarin Hopea ouvrent alors tous les jours. Les horaires exacts sont sur les sites de [Siida](https://siida.fi/en/visitors/), d’[Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), de [Samekki](https://samekki.fi/en/pages/workshop) et du [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "D’abord Siida, puis en face",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"Dans l’exposition du musée sâme, les artisans et artistes sâmes d’aujourd’hui côtoient l’histoire. À la boutique du hall, vous touchez les mêmes matières, le fil d’étain, le bois de renne et le sisna, un cuir de renne tanné. Les objets viennent de tout le Sápmi, et beaucoup n’existent qu’en petites séries. Pour un enfant ou une personne qui aime les langues, il y a des livres en sâme d’Inari, en sâme skolt et en sâme du Nord. La vente est ici exonérée de TVA, il n’y a donc rien à se faire rembourser. L’adresse est Inarintie 46."
+],
+"kortti": {
+"myy": "Artisanat sâme, textiles, gourmandises et livres",
+"tekee": "Travail d’artisans et produits propres",
+"matka": "À Siida, au village d’Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"En face de Siida, Matti Qvick fabrique les bijoux dans un atelier d’orfèvrerie sur place. Certaines pièces contiennent de l’or de la Lemmenjoki, une rivière de la commune. Il y a des boucles d’oreilles, des pendentifs, des bagues et des bijoux pour homme, et l’on peut parfois regarder le travail. L’entreprise parle de bijoux de Laponie et non d’artisanat sâme, ce qui est honnête. L’adresse est Inarintie 61."
+],
+"kortti": {
+"myy": "Bijoux en argent et en or, certains avec de l’or de la Lemmenjoki",
+"tekee": "Fabriqué dans son atelier d’orfèvrerie",
+"matka": "En face de Siida, à Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Un atelier d’argenterie dans une vieille maison en rondins",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Sami Laiti poursuit le travail de l’argent de Petteri Laiti, la génération précédente, dans une maison classée achevée en 1945. On vient ici pour les broches en argent appelées risku, et pour les bagues, les fermoirs et les boutons. Demandez d’où vient le dessin d’une broche, car les motifs portés avec le costume sâme disent quelque chose de la personne. Les commandes sur mesure ne sont pas prises en ce moment, choisissez donc parmi les pièces prêtes. Laiti enseigne aussi, appelez avant si vous voulez passer le matin. L’adresse est Lehtolantie 5."
+],
+"kortti": {
+"myy": "Broches en argent, bagues et autre duodji",
+"tekee": "Fait à la main dans l’atelier",
+"matka": "Au village d’Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Tissus, livres et musique sâme",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Cette boutique du centre culturel sâme Sajos vend le travail d’artisans sâmes, qui fixent eux-mêmes leurs prix. Elle a été fondée par Sámi Duodji ry, l’association des artisans. À côté des bijoux et des châles, on trouve du drap de laine, des rubans et d’autres fournitures pour vos ouvrages, des livres en trois langues sâmes et de la musique. L’adresse est Menesjärventie 2."
+],
+"kortti": {
+"myy": "Artisanat sâme, bijoux, livres et musique",
+"tekee": "Vend le travail d’artisans sâmes",
+"matka": "Dans le bâtiment Sajos, au village d’Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Si vous voulez fabriquer quelque chose vous-même",
+"kappaleet": [
+"À l’atelier de Taveämmi, vous fabriquez votre propre souvenir avec des matières naturelles de la région. Visit Inari vend les places pour cette séance de deux heures, à partir de dix ans. D’autres ateliers à visiter sont sur notre [page des ateliers](/fr/workshops/), et les labels sont expliqués sur la [page de l’artisanat sâme](/fr/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Pour un déjeuner et une petite promenade entre deux boutiques, voyez la [page Inari de LaplandVibes](https://laplandvibes.com/fr/destination/inari/).",
+"ankkuri": "page Inari de LaplandVibes",
+"osoite": "https://laplandvibes.com/fr/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Où acheter à Inari de l’artisanat fait par des Sâmes ?",
+"vastaus": "Duodji Shop vend le travail d’artisans sâmes, et Samekki est un atelier d’argenterie sâme. Siida Shop propose de l’artisanat sâme à côté du reste de la boutique du musée."
+},
+{
+"id": "k2",
+"kysymys": "Peut-on voir travailler l’argent à Inari ?",
+"vastaus": "Parfois, mais personne ne le promet. L’atelier Samekki se visite pendant les heures d’ouverture, et chez Inarin Hopea, on peut de temps en temps regarder le travail."
+},
+{
+"id": "k3",
+"kysymys": "Quelles boutiques d’Inari ouvrent le week-end ?",
+"vastaus": "L’hiver, Siida Shop ouvre le samedi. Le dimanche, les quatre sont fermées. L’été, Siida et Inarin Hopea ouvrent tous les jours."
+}
+]
+}

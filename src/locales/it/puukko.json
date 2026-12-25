@@ -1,0 +1,106 @@
+{
+"title": "Puukko, il coltello della Lapponia e dove comprarlo",
+"kuvaus": "In che cosa un puukko è diverso da un leuku, dove il nome sulla lama è gratis, tre produttori lapponi e come portare un coltello in aereo.",
+"h1": "Comprare un puukko in Lapponia",
+"johdanto": "Un buon puukko è un regalo che si userà ancora tra dieci anni. Spieghiamo quando serve un puukko e quando un leuku, dove l’incisione è gratuita e come il coltello torna a casa con Lei. Per l’acquisto abbiamo scelto tre produttori della Lapponia.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko o leuku",
+"kappaleet": [
+"Il puukko serve per intagliare. È piccolo, sottile e preciso, adatto sia ai legnetti per accendere il fuoco sia al bastone su cui si griglia la salsiccia. Il leuku è il grande coltello degli allevatori di renne della Lapponia e lavora più come un’accetta, per togliere i rami e sezionare la carne. Il suo filo ha un angolo più aperto, quindi non va bene per l’intaglio fine. Per questo gli allevatori portavano per tradizione entrambi. Il piccolo leuku da souvenir sta nel mezzo, troppo leggero per spaccare e troppo largo per intagliare. Se compra un solo coltello e non vive nei boschi, prenda un puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Lo prenda in mano prima di scegliere",
+"kappaleet": [
+"Impugni il manico come se dovesse lavorare. Tutte le dita devono starci. Sfili il coltello dal fodero e lo rimetta, perché deve restare ben fermo. Al laboratorio Samekki dicono che un coltello sami è fatto per scattare nel fodero, perché perderlo nella natura sarebbe un vero guaio. In Lapponia vedrà manici di betulla marezzata e di corno di renna, e non ce ne sono due uguali."
+]
+},
+{
+"id": "tekijat",
+"h2": "Tre produttori della Lapponia",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Venga qui se vuole vedere dove nasce il Suo coltello. Puukko e coltellini tascabili si fanno nel laboratorio del negozio, che si può visitare nei giorni lavorativi. Un coltellino è il regalo più semplice, perché sta in tasca. I coltelli d’autore incisi costano circa 700 euro nel negozio online e sono pensati più per i collezionisti che per i pescatori."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e gioielli in corno di renna",
+"tekee": "Produce nel proprio laboratorio",
+"matka": "Vicino al centro di Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo e Levi",
+"kappaleet": [
+"Il punto forte di Wood Jewel è un coltello da lavoro a un prezzo ragionevole. L’azienda dice di progettare i coltelli prima di tutto per l’uso, e ne fa circa 50.000 l’anno. Il nome sulla lama non costa nulla in più. Il laboratorio è a Kolari, ma per quasi tutti i visitatori sono più vicini i negozi di [Levi](/it/levi/) e [Äkäslompolo](/it/yllas/)."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e oggetti in corno",
+"tekee": "Produce nel proprio laboratorio di Kolari",
+"matka": "Nella via pedonale, nel centro di Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi e Circolo Polare",
+"kappaleet": [
+"Marttiini ha puukko, leuku, coltelli per sfilettare e affilatoi sotto lo stesso tetto. I negozi vendono anche seconde scelte, quindi chieda di vederle e giudichi Lei il difetto. L’incisione è compresa nel prezzo in tutti i negozi del marchio."
+],
+"kortti": {
+"myy": "Puukko, leuku e coltelli da cucina",
+"tekee": "Marchio proprio di coltelli, nessun laboratorio in negozio",
+"matka": "Centro di Rovaniemi e Villaggio di Babbo Natale",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "In aereo il coltello va in stiva",
+"kappaleet": [
+"Finavia, che gestisce gli aeroporti finlandesi, chiede di mettere tutti i coltelli nel bagaglio da stiva. Se viaggia solo con il bagaglio a mano, non può portare con sé un puukko. Chieda invece al negozio di spedirlo per posta. Tutti e tre i produttori spediscono fuori dalla Finlandia, ma i Paesi e i costi cambiano. Prima di metterlo in tasca a casa Sua, controlli le regole del Suo Paese sul porto di coltelli."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Prima del viaggio può confrontare i modelli Marttiini su [Lapland Gifts](https://laplandgifts.com/it/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/it/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "A che cosa serve un puukko?",
+"vastaus": "A intagliare il legno, cucinare all’aperto, pulire il pesce e fare tutti i piccoli lavori che richiedono una lama corta e affilata."
+},
+{
+"id": "k2",
+"kysymys": "Che differenza c’è tra un puukko e un leuku?",
+"vastaus": "La misura e l’uso. Il puukko è un piccolo coltello da intaglio. Il leuku è grande e largo, si usa per tagliare i rami e sezionare la carne."
+},
+{
+"id": "k3",
+"kysymys": "Si può portare un puukko in aereo?",
+"vastaus": "Non in cabina. Lo metta nel fodero, nel bagaglio da stiva."
+},
+{
+"id": "k4",
+"kysymys": "Dove trovo un puukko con il mio nome?",
+"vastaus": "Wood Jewel e Marttiini incidono entrambi la lama gratis all’acquisto. Metta in conto un po’ più di tempo se in negozio c’è gente."
+}
+]
+}

@@ -1,0 +1,118 @@
+{
+"title": "Butiker i Saariselkä, i byn och uppe på fjället",
+"kuvaus": "Bärsylt, färskt bröd, en presentbutik på toppen av Kaunispää och en familjegård där mormor stickar. Fyra ställen att handla på i Saariselkä och vägen dit.",
+"h1": "Butiker i Saariselkä, från byn till fjälltoppen",
+"johdanto": "I Saariselkä delar shoppingen upp sig åt tre håll. I byns centrum finns ett köpcentrum, på fjälltoppen en presentbutik och längs E75 en familjegård och konstbutiken i Kakslauttanen. Välj efter vart du ändå är på väg, för du hittar olika saker på varje ställe.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Ätbara presenter i byns centrum",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Presenten från Kuukkeli går att äta upp. Huset gör sin egen bärsylt, gelé, sirap och saft, och det egna bageriet bakar varje dag. Bakverken säljs från morgonen så länge de räcker, så på eftermiddagen kan hyllan redan vara tom. Souvenirerna och textilierna kommer från andra tillverkare. Butiken ligger i köpcentret Kuukkeli på Saariseläntie 1."
+],
+"kortti": {
+"myy": "Bärsylt, bakverk och souvenirer",
+"tekee": "Gör sylten och bakverken själv",
+"matka": "I centrala Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "Mer under samma tak",
+"kappaleet": [
+"I köpcentret Kuukkeli finns också den statliga alkoholbutiken Alko, sportbutiken Kesport, uthyrning av utrustning, en bistro, ett postombud och ett skåp dit läkemedel som beställts från apoteket i Ivalo levereras. Du kan lämna väskorna i förvaring, vilket är bra den dag då flyget inte går förrän på kvällen."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "På toppen av Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Tuliaistupa (Huippu)",
+"kappaleet": [
+"Hit kommer man för utsikten och får med sig vantar på köpet. Tuliaistupa har lokalt hantverk, stickat, läder, knivar, silversmycken och finska ädelstenar. Inget tillverkas på plats, så fråga personalen vad hantverkaren heter. Restaurangen ligger i samma byggnad. Adressen är Kaunispääntie 260, på toppen av fjället. När det är kallt är det klokt att ta på sig ett lager mer än nere i byn."
+],
+"kortti": {
+"myy": "Hantverk, smycken, stickat och knivar",
+"tekee": "Säljer andras arbeten",
+"matka": "Uppe på fjället Kaunispää",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "Längs E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Ylletröjorna, sockorna och vantarna stickas av Lilli och mormor Liisa. Lantbutiken ligger på en familjegård mellan Ivalo och Saariselkä och säljer också godsaker och naturprodukter, många av dem gjorda på gården eller i närheten. På gården finns huskyhundar och ett kafé, så barnen har mycket att titta på. Butiken har öppet samtidigt som kaféet och i samband med bokade aktiviteter. Ring alltså innan du svänger in på Rovaniementie 915 a."
+],
+"kortti": {
+"myy": "Ylletröjor, sockor, vantar och godsaker",
+"tekee": "Delvis, ylleplaggen görs av egna stickare",
+"matka": "Längs E75 mellan Ivalo och Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"I anslutning till semesterbyns planetarium finns en butik med smycken, textilier, keramik och konst. Många av dem som har gjort sakerna bor i närheten, i Saariselkä, Ivalo, Enare, Sodankylä eller Utsjoki. Även ett stort föremål går att köpa, eftersom personalen ordnar frakt utomlands. Semesterbyn uppger inte butikens öppettider på sin webbplats, och inte heller om den är öppen för andra än de egna gästerna. Fråga i receptionen om du inte bor där."
+],
+"kortti": {
+"myy": "Smycken, textilier, keramik och konst",
+"tekee": "Säljer arbeten av hantverkare från trakten",
+"matka": "I semesterbyn vid Kiilopääntie",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Med skidbuss till butikerna",
+"kappaleet": [
+"Under vintersäsongen går skidbussen mellan Ivalo, Saariselkä och Kiilopää, och biljetten köper du av föraren. Några lördagar på vintern går den ända till Enare. Vill du köpa samiskt hantverk direkt av hantverkaren åker du till [Enare](/sv/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Får syltburken inte plats i väskan kan du [beställa hem hjortronsylt och andra godsaker](https://laplandgifts.com/sv/treats/).",
+"ankkuri": "beställa hem hjortronsylt och andra godsaker",
+"osoite": "https://laplandgifts.com/sv/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vilka butiker finns i köpcentret i Saariselkä?",
+"vastaus": "I Kuukkeli finns Kuukkeli Shop, Alko och Kesport, och dessutom en bistro och ett postombud."
+},
+{
+"id": "k2",
+"kysymys": "Var i Saariselkä kan jag köpa hantverk?",
+"vastaus": "Tuliaistupa på Kaunispää har hantverk, från vantar till silversmycken. Vill du veta vem som har stickat går du till Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "Hur tar jag mig från Saariselkä till butikerna i Ivalo utan bil?",
+"vastaus": "Under vintersäsongen går skidbussen dagligen mellan Ivalo och Saariselkä. Tidtabellen finns på [Norra Lapplands turistsida](https://laplandnorth.fi/en/ski-bus/)."
+}
+]
+}

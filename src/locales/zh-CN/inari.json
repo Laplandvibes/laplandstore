@@ -1,0 +1,120 @@
+{
+"title": "伊纳里的商店、首饰工坊和萨米手工艺品",
+"kuvaus": "在伊纳里，首饰可以直接向匠人买，萨米手工艺品可以在熟悉制作者的店里买。本页介绍四个地方，以及适合的游览顺序。",
+"h1": "逛伊纳里的商店，认识制作者",
+"johdanto": "伊纳里村有四家店，值得您问一句东西是谁做的。其中两家，制作者就在店里工作。路线从博物馆开始，因为看完展览，您再看腰带和银胸针 risku，眼光会不一样。",
+"osiot": [
+{
+"id": "arki",
+"h2": "请选工作日前往",
+"kappaleet": [
+"冬季里，四家店有三家只在工作日营业。周六能进 Siida Shop，周日连它也不开。夏天情况好一些，Siida 和 Inarin Hopea 每天都开。准确时间请看各店自己的网站，分别是 [Siida](https://siida.fi/en/visitors/)、[Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti)、[Samekki](https://samekki.fi/en/pages/workshop) 和 [Duodji Shop](https://duodjishop.fi/yhteystiedot/)。"
+]
+},
+{
+"id": "siida",
+"h2": "先去 Siida，再过马路",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"在萨米博物馆的展览里，当今的萨米手工艺人和艺术家与历史并肩而立。到了大厅的商店，同样的材料就能拿在手里，有锡线、驯鹿角，还有 sisna，也就是鞣制过的驯鹿皮革。作品来自萨米地区 Sápmi 各地，很多只有一小批。送给孩子或喜欢语言的人，可以挑一本伊纳里萨米语、斯科尔特萨米语或北萨米语的书。这里的商品免增值税，所以不用再办退税。地址是 Inarintie 46。"
+],
+"kortti": {
+"myy": "萨米手工艺品、纺织品、美食和书籍",
+"tekee": "手工艺人的作品，加上自家产品",
+"matka": "伊纳里村的 Siida 内",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Siida 对面，金匠 Matti Qvick 在自己的工坊里制作首饰。部分首饰用了莱门约基的黄金，就是在同一个市镇里淘出来的。店里有耳环、吊坠、戒指和男士首饰，有时还能在店里看到金匠干活。公司把自己的产品叫作拉普兰首饰，而不是萨米手工艺品，这一点说得很清楚。地址是 Inarintie 61。"
+],
+"kortti": {
+"myy": "金银首饰，部分使用莱门约基的黄金",
+"tekee": "金匠亲手制作",
+"matka": "伊纳里，Siida 对面",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "老原木房里的银匠工坊",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"银匠 Sami Laiti 继承父亲 Petteri Laiti 的手艺，工坊设在一栋 1945 年建成的受保护老房子里。人们来这里买银胸针 risku、戒指、搭扣和纽扣。不妨问问胸针的图样源自哪个地方，因为萨米传统服饰上的首饰，花纹能透露佩戴者的信息。目前不接定制，请从现成的作品里挑选。Laiti 也教课，所以想上午来，先打电话约好。地址是 Lehtolantie 5。"
+],
+"kortti": {
+"myy": "银胸针 risku、戒指和其他 duodji",
+"tekee": "银匠亲手制作",
+"matka": "伊纳里村内",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "布料、书籍和萨米音乐",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"这家店在萨米文化中心 Sajos 里，出售萨米手工艺人的作品，价格由制作者自己定。店铺由萨米手工艺人自己的协会 Sámi Duodji ry 创办。除了首饰和披肩，还有自己动手用的呢料、织带等材料，三种萨米语的书籍，以及音乐。地址是 Menesjärventie 2。"
+],
+"kortti": {
+"myy": "萨米手工艺品、首饰、书籍和音乐",
+"tekee": "销售萨米制作者的作品",
+"matka": "伊纳里村的 Sajos 内",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "想自己动手做",
+"kappaleet": [
+"在 Taveämmi 的工坊，您可以用当地的天然材料，做一件自己的纪念品。活动两小时，由 Visit Inari 售票，年满十岁才能参加。其他可以参观的工坊见[工坊页面](/cn/workshops/)，各种标志的含义在[萨米手工艺页面](/cn/sami-handicraft/)有说明。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "购物途中想找地方吃午饭、散散步，请看[伊纳里目的地页面](https://laplandvibes.com/cn/destination/inari/)。",
+"ankkuri": "伊纳里目的地页面",
+"osoite": "https://laplandvibes.com/cn/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "在伊纳里，哪里能买到萨米人做的手工艺品？",
+"vastaus": "Duodji Shop 出售萨米手工艺人的作品，Samekki 的银匠本人就是萨米人。在 Siida Shop，萨米手工艺品和博物馆商店的其他商品摆在一起。"
+},
+{
+"id": "k2",
+"kysymys": "在伊纳里能看到银匠工作吗？",
+"vastaus": "有时可以，但没有人能保证。Samekki 的工坊在营业时间可以参观，Inarin Hopea 有时也能看到制作过程。"
+},
+{
+"id": "k3",
+"kysymys": "周末伊纳里有哪些店开门？",
+"vastaus": "冬天，Siida Shop 周六营业。周日这四家店都不开门。夏季，Siida 和 Inarin Hopea 每天都营业。"
+}
+]
+}

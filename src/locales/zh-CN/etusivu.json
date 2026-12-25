@@ -1,0 +1,175 @@
+{
+"title": "拉普兰精品店与手工艺品，按地点查找",
+"kuvaus": "去拉普兰，芬兰小刀、kuksa 木杯、萨米手工艺品和毛衣该在哪里买？我们告诉您哪家店自己动手做，哪家代卖别人的作品，以及怎么过去。",
+"h1": "拉普兰的精品店与手工艺品",
+"johdanto": "同样的纪念品，在拉普兰到处都有卖，制作者自己开的店却很容易错过。我们整理了从罗瓦涅米到伊纳里的店铺，并逐一说明店里的东西是不是自家做的。请在下面选择您所在的地方，或者您想找的物件。",
+"osiot": [
+{
+"id": "paikat",
+"h2": "选择地点",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "罗瓦涅米",
+"kappaleet": [
+"三家购物中心、一间制刀工坊，还有做驯鹿皮革包的人，都在同一座城市里。买礼物方便，忘带的冬靴也能在这里补买。"
+],
+"linkki": "/cn/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "圣诞老人村",
+"kappaleet": [
+"北极圈标线附近有六家商店，其中两家可以在礼物上加名字，不另收费。"
+],
+"linkki": "/cn/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "莱维",
+"kappaleet": [
+"去哪里走路都能到。小刀、羽绒服、度假木屋要备的食材和寄存行李的地方，在中心都能找到。"
+],
+"linkki": "/cn/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "于拉斯",
+"kappaleet": [
+"这里有两个村子，购物要去阿卡斯隆波洛。同一条路上，有三个地方出售手工艺品。"
+],
+"linkki": "/cn/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "萨利色尔卡",
+"kappaleet": [
+"莓果酱在村里买，连指手套在山丘顶上买，毛衣则来自一家家庭农场。"
+],
+"linkki": "/cn/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "伊纳里",
+"kappaleet": [
+"说到萨米手工艺品和首饰，北部就数这里最强。其中两家店的首饰，就在店铺所在的房子里制作。"
+],
+"linkki": "/cn/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "拉普兰其他值得停留的地方",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik 山丘，波西奥",
+"kappaleet": [
+"波西奥的陶瓷工厂旁边有一家门店，出售停产款式、试制品和二等品。收藏 Pentik 老餐具的人，能在这里找到 1970 和 1980 年代的杯子。咖啡杯博物馆免费参观，几栋房子之间有玻璃走廊相连。就算家里的碗柜已经满了，光凭这些也值得开车去一趟波西奥。"
+],
+"kortti": {
+"myy": "陶瓷、试制品和 Pentik 老餐具",
+"tekee": "在隔壁的自家工厂制作",
+"matka": "波西奥，陶瓷工厂旁边",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver，埃农泰基厄",
+"kappaleet": [
+"赫塔的这间银饰工坊出售传统拉普兰首饰和自家设计的款式。来一趟，可以顺便修理或抛光首饰，再看看那间小博物馆，详情见[工坊页面](/cn/workshops/)。"
+],
+"kortti": {
+"myy": "银饰、驯鹿角吊坠和本地针织品",
+"tekee": "自家制作首饰",
+"matka": "埃农泰基厄的赫塔村",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone，埃农泰基厄",
+"kappaleet": [
+"这家服装店和 Hetta Silver 在同一个地址，全家人的衣服都有。它不是纪念品店，但如果您的毛线帽丢在了半路，可以在这里买一顶新的。品牌有 Luhta、Nanso 和 Rukka 等。"
+],
+"kortti": {
+"myy": "全家人的服装和配饰",
+"tekee": "销售其他品牌",
+"matka": "埃农泰基厄的赫塔村",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki，佩洛",
+"kappaleet": [
+"从罗瓦涅米开车去莱维或于拉斯，可以选择沿托尔尼奥河走的路线。佩洛的这栋房子里有四家店，出售 Pentik、Marimekko、渔具和本地手工艺品，其中 Kauppahalli 还有在佩洛锻造的主厨刀。您购物的时候，车子可以在这里充电。"
+],
+"kortti": {
+"myy": "Pentik、Marimekko、户外装备和手工艺品",
+"tekee": "四家店，以其他制作者的作品为主",
+"matka": "佩洛，托尔尼奥河畔",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki，萨拉",
+"kappaleet": [
+"萨拉艺术协会的志愿者经营着这家艺术咖啡馆，里面展示并出售当地人的作品。您可以点一杯咖啡坐下来，自己也动手做点手工。不买东西也没关系。"
+],
+"kortti": {
+"myy": "萨拉本地人的艺术品和手工艺品",
+"tekee": "当地艺术协会会员的作品",
+"matka": "萨拉村内",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "按物件查找",
+"kappaleet": [
+"买[芬兰小刀 puukko](/cn/puukko/) 之前，先拿在手里试一试，那一页也写了怎么带它坐飞机。新的 [kuksa 木杯](/cn/kuksa/)要先用咖啡处理。[萨米手工艺品](/cn/sami-handicraft/)的标志有专门一页说明，[驯鹿毛皮和鹿角制品](/cn/reindeer-hides-and-antler/)那一页有保养方法。想看手艺人工作，就从[工坊](/cn/workshops/)开始。"
+]
+},
+{
+"id": "valinta",
+"h2": "我们如何挑选店铺",
+"kappaleet": [
+"我们收录的店铺，在店家自己的网站或当地官方网站上都有可以核实的信息。如果店家没有说明东西是谁做的，我们也会注明。我们并没有亲自去过每一家店。拉普兰的营业时间随季节变化，所以每家店都附有链接，可以查看店家公布的时间。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "如果旅行已经结束，或者行李箱已经塞满，可以看看[礼物指南](https://laplandgifts.com/cn/gift-guides/)，里面介绍了拉普兰和芬兰其他地方可以订购到家的东西。",
+"ankkuri": "礼物指南",
+"osoite": "https://laplandgifts.com/cn/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "从拉普兰带什么礼物回家比较好？",
+"vastaus": "选一件用得上、又知道是谁做的东西。芬兰小刀、kuksa 木杯、羊毛连指手套和银饰能用很多年，莓果酱则马上就能让人开心。买之前都问一句，这是在哪里做的。"
+},
+{
+"id": "k2",
+"kysymys": "怎么知道纪念品是不是在拉普兰做的？",
+"vastaus": "问制作者的名字和所在的地方。在本网站上，每家店的介绍都写明东西是自家做的，还是代卖别人的作品。"
+},
+{
+"id": "k3",
+"kysymys": "在拉普兰，去哪里购物最合适？",
+"vastaus": "罗瓦涅米的商店最多。想直接向制作者购买，伊纳里最方便。"
+}
+]
+}

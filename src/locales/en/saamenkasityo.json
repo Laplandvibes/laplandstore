@@ -1,0 +1,115 @@
+{
+"title": "Sámi handicrafts, the Duodji mark and where to buy",
+"kuvaus": "What the Sámi Duodji and Sámi Made marks tell you, what to ask the seller, and where in Lapland to buy handicrafts and jewellery made by Sámi people.",
+"h1": "Sámi handicrafts and jewellery in Lapland",
+"johdanto": "Duodji is an object made by hand by a Sámi maker, in a form that generations of use have refined. This page explains what the two marks promise, what a missing mark means and which shops can name the maker. We cover jewellery too, because that is where it is easiest to go wrong.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Two marks, two different promises",
+"kappaleet": [
+"Sámi Duodji tells you that an item is the work of a Sámi craftsperson and follows traditional materials, techniques and forms. Sámi Made tells you that the maker is Sámi or a Sámi-owned company. It can appear on things other than handicrafts, even digital products. The Sámi people own both marks and the Saami Council manages them. In Finland, matters concerning the Sámi Duodji mark are handled by Sámi Duodji ry in Inari."
+]
+},
+{
+"id": "ilman",
+"h2": "If there is no mark",
+"kappaleet": [
+"A missing mark proves nothing by itself. Duodji Shop says that items made purely as souvenirs are not marked, and not every Sámi maker mentions the mark on their website. Three questions help. Who made this, where was it made and what is it made of? If the answer comes with a name, you are most of the way there. If it stays vague, buy the piece because you like it, not as Sámi handicraft."
+]
+},
+{
+"id": "korut",
+"h2": "Jewellery and the risku",
+"kappaleet": [
+"A risku is a silver brooch and part of Sámi dress. Sami Laiti, a silversmith in Inari, writes that many Sámi wear a risku on its own as a sign of identity, so others may take the wearer to be Sámi. Earrings do not carry the same weight. There is no agreed guidance on what other people may wear, Laiti adds. Buying from a Sámi maker does support that person’s livelihood. Lapland also sells beautiful jewellery that is not Sámi handicraft. Inarin Hopea, for example, says it makes Lapland jewellery, and that is a different thing."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Where to buy",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"This is the safest place to start, since the shop says it sells only products made by Sámi people. Behind it is the same association that handles the Sámi Duodji mark in Finland. You will find it in the Sajos building in Inari village, and it ships to many countries."
+],
+"kortti": {
+"myy": "Sámi handicrafts, jewellery, books and music",
+"tekee": "Sells work by Sámi makers",
+"matka": "In the Sajos building in Inari village",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Buy your jewellery here if you want to meet the person who made it. Sami Laiti makes the jewellery one piece at a time or in small series and checks every item in person. The work is described as duodji, but the website does not mention the mark. The stamp on the silver shows that it came from this workshop."
+],
+"kortti": {
+"myy": "Silver brooches, rings and other duodji",
+"tekee": "Handmade by the silversmith",
+"matka": "In Inari village",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"In the museum shop, duodji is one section among several. It suits you if you want to see the exhibition first and choose afterwards. Ask who made the piece you like, because the shop also carries gifts by small businesses."
+],
+"kortti": {
+"myy": "Sámi handicrafts, textiles, treats and books",
+"tekee": "Work by craftspeople, plus its own products",
+"matka": "In Siida, Inari village",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"If your trip does not reach Inari, Wigel’s reindeer leather bags are a good option in Rovaniemi. They carry the Sámi Made mark, and the makers are Jaana and Taija Aikio."
+],
+"kortti": {
+"myy": "Reindeer leather bags and wallets",
+"tekee": "Wigel makes its own leather goods",
+"matka": "Rovaniemi city centre",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Sámi National Day is on 6 February, and there is [a separate article about it](https://laplandvibes.com/blog/sami-national-day-6-february/).",
+"ankkuri": "a separate article about it",
+"osoite": "https://laplandvibes.com/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "How can I tell if a handicraft is made by a Sámi person?",
+"vastaus": "Look for the Sámi Duodji mark, or ask for the maker’s name and where they work. A colourful ribbon or a piece of antler does not make something Sámi handicraft."
+},
+{
+"id": "k2",
+"kysymys": "Can I wear Sámi jewellery if I am not Sámi?",
+"vastaus": "There is no agreed guidance on it, says silversmith Sami Laiti. A risku is a strong symbol, though, and it is good to know that when you wear one. Earrings do not carry the same meaning."
+},
+{
+"id": "k3",
+"kysymys": "Where can you buy Sámi jewellery?",
+"vastaus": "From the silversmith at Samekki and from Duodji Shop, both in Inari. Siida Shop has jewellery by several makers."
+}
+]
+}

@@ -1,0 +1,146 @@
+{
+"title": "Joulupukin Pajakylän kaupat ja mitä niistä kannattaa ostaa",
+"kuvaus": "Missä Pajakylän kaupassa nimi kaiverretaan ilmaiseksi, kuka tekee tuotteensa itse ja mistä saa napapiiritodistuksen. Kuusi kauppaa ja ohje perille.",
+"h1": "Joulupukin Pajakylän kaupat",
+"johdanto": "Pajakylän kauppojen hyllyillä toistuvat samat porot, puukot ja pehmolelut. Siksi on hyvä tietää etukäteen, mitkä kaksi liikettä kaivertavat nimen ja kenen sarvityöt ovat tekijän omia. Kuudella kaupalla on kullakin yksi syy poiketa, ja ne kaikki mahtuvat samalle kävelylle.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Hae lahja, johon tulee nimi",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Aloita tästä, jos etsit pientä tuliaista, joka ei ole tehdastavaraa. Markku Valkama tekee poronsarvesta avaimenperiä, koruja ja pullonavaajia omalla verstaallaan Rovaniemellä ja kaivertaa niihin nimen käsin ilman lisähintaa. Kuksaan nimi poltetaan, sekin ilmaiseksi. Useimmat pikkuesineet maksavat verkkokaupassa enintään noin 20 euroa. Liike on Rooseveltin majassa napapiirin viivan vieressä. Maja on vuodelta 1950 ja kylän vanhin rakennus."
+],
+"kortti": {
+"myy": "Poronsarvikoruja, avaimenperiä ja kuksia",
+"tekee": "Tekee sarvityöt itse",
+"matka": "Pajakylässä napapiirin viivan vieressä",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini Napapiirillä",
+"kappaleet": [
+"Kun lahjan saaja kalastaa, metsästää tai laittaa ruokaa, kävele Marttiinille. Nimi kaiverretaan terään oston yhteydessä ilmaiseksi, ja liikkeessä paketoidaan lahjat. Myymälä on Joulupukin pääpostin lähellä. Saman merkin toinen kauppa on Rovaniemen keskustassa, joten puukkoa ei tarvitse päättää kylmissään."
+],
+"kortti": {
+"myy": "Puukkoja, leukuja ja keittiöveitsiä",
+"tekee": "Oma veitsimerkki, ei pajaa myymälässä",
+"matka": "Rovaniemen keskustassa ja Joulupukin Pajakylässä",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Lahjatalossa on kaksi kauppaa samassa osoitteessa",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Revontulet ovat tämän kaupan aihe. Niitä löytyy tuotteesta toiseen, ja rinnalla on koruja, poronsarvitöitä ja Lapin nukkeja. Pääosa on muiden valmistamaa, osa yrityksen omia tuotteita. Kauppa on ollut napapiirillä vuodesta 2009, ja se on Joulupukin Lahjatalossa keskellä kylää."
+],
+"kortti": {
+"myy": "Revontuliaiheisia lahjoja, koruja ja poronsarvitöitä",
+"tekee": "Pääosin muiden töitä",
+"matka": "Joulupukin Lahjatalossa Pajakylän keskellä",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"Samasta talosta saa myös koko perinteisen valikoiman, puukot, kuksat, nahkatuotteet ja herkut. Yritys kertoo valmistaneensa matkamuistoja 40 vuotta, mutta kaikki hyllyllä oleva ei ole sen omaa. Kysy siis valmistajaa, jos sillä on sinulle väliä. Koska kaupat ovat naapureita, hinnat on helppo verrata ennen ostoa."
+],
+"kortti": {
+"myy": "Matkamuistoja, puukkoja, kuksia ja nahkatuotteita",
+"tekee": "Osin omia, osin muiden tuotteita",
+"matka": "Joulupukin Lahjatalossa Pajakylän keskellä",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Joulupukin luota suoraan kauppaan",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Lapsiperheen reitti kulkee usein tästä. Joulupukin tapaaminen on ilmainen, ja kaupassa odottavat Viti-poro ja Sisu-husky pehmoleluina. Täältä saa napapiirin ylitystodistuksen, taljoja ja jalkapalloseura FC Santa Clausin fanituotteita. Älä sekoita tätä isompaan Christmas House Shopiin, joka on samassa pihassa."
+],
+"kortti": {
+"myy": "Pehmoleluja, taljoja ja napapiiritodistuksia",
+"tekee": "Myy muiden tuotteita",
+"matka": "Pajakylässä bussipysäkin vieressä",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Keramiikkaa Posiolta, ja katto täynnä siemeniä",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Napapiiri",
+"kappaleet": [
+"Nosta katse heti ovella. Myymälän kattoa peittää Anu Pentikin teos Riding the Wind, jossa on satoja keraamisia siemeniä. Astiat tehdään Posion tehtaalla, joten muki on oikeasti kotoisin Lapista. Tekstiilit ja sisustustavarat vaihtuvat vuodenajan mukaan. Osoite on Joulumaantie 1."
+],
+"kortti": {
+"myy": "Posiolla tehtyä keramiikkaa ja tekstiilejä",
+"tekee": "Oma merkki, keramiikka tehdään Posiolla",
+"matka": "Joulupukin Pajakylässä",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Bussilla perille",
+"kappaleet": [
+"Paikallisbussin linja 8 ja lentokenttäbussi pysähtyvät Christmas Housen vieressä. Lentokenttäbussi yhdistää rautatieaseman, keskustan, Pajakylän ja lentoaseman, eikä siinä käy käteinen. Omalla autolla pääsee Christmas Housen eteen ilmaiselle pysäköintipaikalle. Keskustan liikkeet löydät [Rovaniemen ostossivulta](/fi/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Joulupukin toimisto, pääposti ja muut käyntikohteet on koottu [Pajakylän oppaaseen](https://laplandchristmas.com/fi/santa-village/).",
+"ankkuri": "Pajakylän oppaaseen",
+"osoite": "https://laplandchristmas.com/fi/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mikä Joulupukin Pajakylässä on ilmaista?",
+"vastaus": "Joulupukin tapaaminen Christmas Housessa on ilmainen, valokuva maksaa. Napapiirin viivan saa ylittää maksutta, mutta todistus on maksullinen."
+},
+{
+"id": "k2",
+"kysymys": "Mistä Pajakylästä saa tuliaisen, johon kaiverretaan nimi?",
+"vastaus": "Rovaniemi Souvenirs Shop kaivertaa poronsarveen ja polttaa nimen kuksaan. Marttiini kaivertaa puukon terään. Kumpikaan ei veloita siitä."
+},
+{
+"id": "k3",
+"kysymys": "Miten Pajakylään pääsee Rovaniemen keskustasta?",
+"vastaus": "Bussilla 8 tai lentokenttäbussilla. Molempien pysäkki on Christmas Housen vieressä."
+}
+]
+}

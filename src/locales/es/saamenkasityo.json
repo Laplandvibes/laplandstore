@@ -1,0 +1,115 @@
+{
+"title": "Artesanía sami o duodji, sellos y dónde comprar",
+"kuvaus": "Qué indican los sellos Sámi Duodji y Sámi Made, qué conviene preguntar al vendedor y dónde comprar en Laponia artesanía y joyas hechas por los sami.",
+"h1": "Artesanía y joyas sami en Laponia",
+"johdanto": "El duodji es un objeto hecho a mano por una persona sami, con una forma que se ha ido puliendo con el uso durante generaciones. En esta página verá qué prometen los dos sellos, qué significa que falte el sello y en qué tiendas se conoce al artesano. Incluimos las joyas porque ahí es donde más fácil resulta equivocarse.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Dos sellos, dos promesas distintas",
+"kappaleet": [
+"Sámi Duodji indica que el objeto es obra de un artesano sami y respeta los materiales, las técnicas y las formas tradicionales. Sámi Made indica que el fabricante es sami o una empresa de propiedad sami. Este sello puede llevarlo también un producto que no sea artesanía, incluso uno digital. Los dos sellos pertenecen al pueblo sami y los gestiona el Consejo Sami (Saami Council). En Finlandia, de los asuntos del sello Sámi Duodji se ocupa Sámi Duodji ry, en Inari."
+]
+},
+{
+"id": "ilman",
+"h2": "Qué pasa si no hay sello",
+"kappaleet": [
+"Que falte el sello no demuestra nada por sí solo. Duodji Shop explica que los objetos hechos solo como recuerdo no se marcan, y no todos los artesanos sami mencionan el sello en su web. En ese caso ayudan tres preguntas. Quién lo ha hecho, dónde se ha hecho y con qué material. Si el vendedor le responde con un nombre, ya tiene mucho ganado. Si la respuesta es vaga, compre la pieza porque le gusta, no como artesanía sami."
+]
+},
+{
+"id": "korut",
+"h2": "Las joyas y el risku",
+"kappaleet": [
+"El risku es un broche de plata y forma parte del traje sami. Sami Laiti, platero de Inari, escribe que muchos sami llevan el risku por sí solo como señal de su identidad, de modo que otras personas pueden tomar también por sami a quien lo lleva. Los pendientes no tienen el mismo peso. Según Laiti, no hay ninguna pauta acordada en común sobre lo que pueden llevar los demás. Comprar el trabajo de un artesano sami, eso sí, contribuye a su sustento. En Laponia se venden también joyas bonitas que no son artesanía sami. Inarin Hopea, por ejemplo, dice que hace joyas de Laponia, y eso es otra cosa."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Dónde comprar",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"Es el punto de partida más seguro, porque la tienda dice que vende solo productos hechos por los sami. Detrás está la misma asociación que se ocupa del sello Sámi Duodji en Finlandia. La tienda está en el edificio Sajos, en el pueblo de Inari, y envía pedidos a muchos países."
+],
+"kortti": {
+"myy": "Artesanía sami, joyas, libros y música",
+"tekee": "Vende trabajos de artesanos sami",
+"matka": "En el edificio Sajos, en el pueblo de Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Compre aquí su joya si quiere conocer a quien la ha hecho. Sami Laiti hace las joyas de una en una o en series pequeñas y revisa cada pieza en persona. Llama duodji a su trabajo, pero en la web no se habla del sello. El punzón de la plata le indica que la joya ha salido de su taller."
+],
+"kortti": {
+"myy": "Riskus (broches de plata), anillos y otro duodji",
+"tekee": "Las hace a mano el propio platero",
+"matka": "En el pueblo de Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"En la tienda del museo, el duodji es una sección entre otras. Le conviene si quiere ver primero la exposición y elegir después. Pregunte quién ha hecho la pieza que le interesa, porque también hay artículos de regalo de pequeñas empresas."
+],
+"kortti": {
+"myy": "Artesanía sami, textiles, delicias y libros",
+"tekee": "Trabajos de artesanos y productos propios",
+"matka": "En Siida, en el pueblo de Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Si su viaje no llega hasta Inari, los bolsos de cuero de reno de Wigel son una buena opción en Rovaniemi. Llevan el sello Sámi Made, y sus autoras son Jaana y Taija Aikio."
+],
+"kortti": {
+"myy": "Bolsos y carteras de cuero de reno",
+"tekee": "Wigel hace sus propios artículos de cuero",
+"matka": "En el centro de Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "El Día Nacional Sami se celebra el 6 de febrero, y hay [un artículo aparte sobre su programa](https://laplandvibes.com/es/blog/sami-national-day-6-february/).",
+"ankkuri": "un artículo aparte sobre su programa",
+"osoite": "https://laplandvibes.com/es/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Cómo reconocer la artesanía sami?",
+"vastaus": "Busque el sello Sámi Duodji o pregunte el nombre del artesano y de dónde es. Una cinta de colores o un trozo de asta de reno no bastan para que un objeto sea artesanía sami."
+},
+{
+"id": "k2",
+"kysymys": "¿Puede llevar una joya sami alguien que no es sami?",
+"vastaus": "No hay ninguna pauta acordada en común, según el platero Sami Laiti. El risku es, sin embargo, un símbolo fuerte, y es bueno que quien lo lleva lo sepa. Los pendientes no tienen ese mismo significado."
+},
+{
+"id": "k3",
+"kysymys": "¿Dónde comprar joyas sami?",
+"vastaus": "En Samekki, directamente al platero, y en Duodji Shop. Ambas tiendas están en Inari. En Siida Shop hay joyas de varios artesanos."
+}
+]
+}

@@ -1,0 +1,130 @@
+{
+"title": "kuksa 木杯怎么用、怎么养，在拉普兰哪里买",
+"kuvaus": "新的 kuksa 木杯第一次使用前怎样用咖啡处理，为什么不能用洗洁精，在拉普兰哪里能买到带自己名字的 kuksa，本页都有说明。",
+"h1": "kuksa，越用越好的木杯",
+"johdanto": "新的 kuksa 木杯，一开始会有咸味，而不少杯子因为错误的建议开裂。本页有 kuksa 制作者讲的首次使用和保养方法，还有四家在拉普兰买得到杯子的店。方法来自 Lasse Laulainen，在接受芬兰广播公司 Yle 采访时，Laulainen 已经做了将近 30 年 kuksa。",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "首次使用，用咖啡处理",
+"luettelo": [
+"往杯里倒入咖啡，静置两分钟。这杯咖啡不要喝，因为木头里的盐正在溶出来。",
+"把咖啡倒掉，让杯子晾两个小时左右。",
+"从咖啡滤纸里取一汤匙温热的湿咖啡渣。用拇指把它用力抹擦在杯壁上，直到咖啡渣变干。"
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"咖啡里的油脂渗进木头，在表面留下一层防水的膜。之后 kuksa 不再吸收饮料的味道，也没那么容易开裂。如果杯子附有说明，请按说明做，因为并不是每个 kuksa 的处理方式都一样。"
+]
+},
+{
+"id": "virheet",
+"h2": "毁掉 kuksa 的三种做法",
+"kappaleet": [
+"第一种是往新杯子里倒满烈酒。就连店里也还有人这样建议，但 Laulainen 说，烈酒会穿透木头，接下来倒进热饮或冷饮，杯子就可能裂开。第二种是洗洁精，它会渗进木头，下次喝咖啡就能尝出来。第三种是上了清漆的杯子，在 Laulainen 看来，那是摆设，根本不算 kuksa。日常保养很简单，喝完晾干就行。喝过豌豆汤之后，Laulainen 也会把自己的杯子冲一冲。"
+]
+},
+{
+"id": "tunnistus",
+"h2": "怎么看出自己买的是什么",
+"kappaleet": [
+"在拉普兰，kuksa 用桦树瘤或卷纹桦木制作。煮过的杯子，外壁有咸味，因为木头在盐水里煮过。同一个货架上可能还摆着 Kupilka，它看上去像 kuksa，其实是木纤维加塑料。它可以放进洗碗机，带孩子徒步时很合适，但产地是北卡累利阿，不是拉普兰。"
+]
+},
+{
+"id": "ostopaikat",
+"h2": "在哪里买 kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts，罗瓦涅米",
+"kappaleet": [
+"在 Lauri，可以把桦树瘤和卷纹桦木做的杯子放在一起比较，有单指和双指的杯柄，还有喝烈酒用的小 kuksa。有些用驯鹿角装饰。网店价格约 30 到 130 欧元，已包含刻名字。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角首饰",
+"tekee": "在自家工坊制作",
+"matka": "罗瓦涅米市中心附近",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop，圣诞老人村",
+"kappaleet": [
+"在这里，名字当场就能烙在木头上，不收费。如果全家每人都想要一个杯子，而圣诞老人就在旁边等着，来这里正合适。"
+],
+"kortti": {
+"myy": "驯鹿角首饰、钥匙扣和 kuksa 木杯",
+"tekee": "自家制作驯鹿角制品",
+"matka": "圣诞老人村，北极圈标线旁边",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel，莱维和阿卡斯隆波洛",
+"kappaleet": [
+"来滑雪度假的话，离您最近的 kuksa 店就是 Wood Jewel。杯子和其他木制品来自公司在科拉里的工坊。杯子刻名字请另外询问，因为店家承诺免费的是芬兰小刀 puukko 的刀身。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角制品",
+"tekee": "在科拉里的自家工坊制作",
+"matka": "莱维中心的步行街上",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop，圣诞老人村",
+"kappaleet": [
+"普通的纪念品 kuksa，可以在圣诞老人礼品屋买到。请问清杯子有没有上过油或清漆，因为咖啡处理只适合未经处理的木头。"
+],
+"kortti": {
+"myy": "纪念品、小刀、kuksa 木杯和皮具",
+"tekee": "一部分自产，一部分来自其他制作者",
+"matka": "圣诞老人村中央的圣诞老人礼品屋内",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "如果拉普兰之行已经结束，可以在 [Lapland Gifts 的手工艺品专区](https://laplandgifts.com/cn/handicrafts/)看看 kuksa 和其他木制品。",
+"ankkuri": "Lapland Gifts 的手工艺品专区",
+"osoite": "https://laplandgifts.com/cn/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "kuksa 可以用来喝什么？",
+"vastaus": "先从咖啡开始。kuksa 制作者说，杯子用上一个月之后，喝什么都可以。"
+},
+{
+"id": "k2",
+"kysymys": "kuksa 要洗吗？",
+"vastaus": "不要用洗洁精。kuksa 制作者主张完全不洗，自己也只在喝过汤之后冲一下。"
+},
+{
+"id": "k3",
+"kysymys": "怎样用咖啡处理 kuksa？",
+"vastaus": "先让咖啡在杯里静置两分钟，然后倒掉。晾两个小时左右后，用温热的咖啡渣抹擦杯壁，直到咖啡渣变干。"
+},
+{
+"id": "k4",
+"kysymys": "kuksa 是用什么木头做的？",
+"vastaus": "桦树瘤或卷纹桦木。罗瓦涅米的 Lauri Handicrafts 两种都做，可以在店里看出区别。"
+},
+{
+"id": "k5",
+"kysymys": "哪里能买到带自己名字的 kuksa？",
+"vastaus": "在罗瓦涅米。Lauri Handicrafts 会刻名字，Rovaniemi Souvenirs Shop 会把名字烙在木头上，两家都免费。"
+}
+]
+}

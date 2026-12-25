@@ -1,0 +1,106 @@
+{
+"title": "拉普兰的 puukko 芬兰小刀，怎么选、在哪买",
+"kuvaus": "芬兰小刀 puukko 和 leuku 有什么区别，哪里可以免费刻名字，拉普兰有哪三家制刀者，坐飞机时刀又该放进哪件行李，本页都有说明。",
+"h1": "拉普兰的 puukko 小刀，是礼物也是工具",
+"johdanto": "一把好的 puukko（芬兰小刀）是十年后还用得着的礼物。我们会告诉您什么时候需要 puukko，什么时候需要大刀 leuku，哪里可以免费在刀身上刻名字，以及怎么把刀带回家。卖家方面，我们选了三个拉普兰刀具品牌。",
+"osiot": [
+{
+"id": "ero",
+"h2": "选 puukko 还是 leuku",
+"kappaleet": [
+"puukko 是用来削木头的。它小巧、刀身薄、下刀准，削引火的木花或烤香肠的木签都行。leuku 是拉普兰牧鹿人的大刀，用法更接近砍刀，用来清理枝条、分切肉块。它的刃角更大，所以不适合精细的削刻。正因如此，牧鹿人按传统会把两把刀都挂在腰间。小号的纪念品 leuku 两头不靠，砍东西太轻，削木头又太宽。如果只买一把，又不住在森林里，就选 puukko。"
+]
+},
+{
+"id": "valinta",
+"h2": "先拿在手里试，再挑选",
+"kappaleet": [
+"握紧刀柄，就像马上要干活一样。手指应该全都放得下。把刀从刀鞘里拔出来，再推回去，它应该稳稳地卡在鞘里。Samekki 的银匠说，萨米小刀会做成入鞘时咔嗒一声扣住，因为在荒野里丢了刀，损失很大。在拉普兰，刀柄常见卷纹桦木和驯鹿角，每一块的样子都不同。"
+]
+},
+{
+"id": "tekijat",
+"h2": "拉普兰的三家制刀者",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts，罗瓦涅米",
+"kappaleet": [
+"想看看自己的刀是在哪里做出来的，就来这里。puukko 和折叠刀都在自家工坊制作，工作日可以参观。折叠刀送人最省心，因为能放进口袋。刻花的大师级 puukko 在网店约 700 欧元，更适合收藏的人，而不是钓鱼的人。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角首饰",
+"tekee": "在自家工坊制作",
+"matka": "罗瓦涅米市中心附近",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel，科拉里、阿卡斯隆波洛和莱维",
+"kappaleet": [
+"价格合理的实用小刀，是 Wood Jewel 的强项。公司说自家的 puukko 首先是为使用而设计的，主打产品每年制作约 5 万把。刀身刻名字不另收费。想到手艺的源头看看，可以去科拉里，不过对大多数人来说，[莱维](/cn/levi/)和[阿卡斯隆波洛](/cn/yllas/)的门店更近。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角制品",
+"tekee": "在科拉里的自家工坊制作",
+"matka": "莱维中心的步行街上",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini，罗瓦涅米和北极圈",
+"kappaleet": [
+"在 Marttiini，puukko、leuku、片鱼刀和磨刀器都能一次看全。门店也有二等品，可以请店员拿出来，自己判断瑕疵。在品牌的所有自营店里，刻字都包含在价格中。"
+],
+"kortti": {
+"myy": "puukko、leuku 和厨刀",
+"tekee": "自有刀具品牌，店内没有工坊",
+"matka": "罗瓦涅米市中心和圣诞老人村",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "坐飞机时，刀要放进托运行李",
+"kappaleet": [
+"芬兰机场运营方 Finavia 提醒旅客，所有刀具都要放进托运行李。所以，只带手提行李乘机的人不能带 puukko。这种情况下，请让店家寄送。三家制刀者都能把订单寄到芬兰以外，但可寄的国家和费用各不相同。回到家后，把刀放进口袋之前，请先查清本国关于携带刀具的规定。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "出发前，也可以在 [Lapland Gifts](https://laplandgifts.com/cn/brand/marttiini/) 上慢慢比较 Marttiini 的各种型号。",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/cn/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "puukko 小刀是做什么用的？",
+"vastaus": "削木头、在野外做饭、收拾鱼，以及一切要用到短而锋利刀刃的小活。"
+},
+{
+"id": "k2",
+"kysymys": "puukko 和 leuku 有什么区别？",
+"vastaus": "大小和用途不同。puukko 是削木头用的小刀。leuku 又大又宽，用来砍枝条和分切肉块。"
+},
+{
+"id": "k3",
+"kysymys": "puukko 可以带上飞机吗？",
+"vastaus": "不能带进客舱。请套好刀鞘，放进托运行李。"
+},
+{
+"id": "k4",
+"kysymys": "哪里能买到刻有自己名字的 puukko？",
+"vastaus": "Wood Jewel 和 Marttiini 都为买刀的客人免费在刀身上刻名字。店里人多时，请留出一点时间。"
+}
+]
+}

@@ -1,0 +1,126 @@
+{
+"title": "Negozi a Levi, souvenir, abbigliamento e spesa",
+"kuvaus": "Dove trovare a Levi una giacca calda, un regalo inciso, la spesa per lo chalet e un posto in cui lasciare i bagagli l’ultimo giorno.",
+"h1": "Negozi a Levi, dall’arrivo all’ultimo giorno",
+"johdanto": "A Levi i negozi si raggiungono a piedi l’uno dall’altro, quindi non serve dedicarci una giornata. Li elenchiamo nell’ordine in cui di solito servono. Prima la giacca e la spesa, poi qualcosa da mettere la sera e alla fine i regali. A Levi i negozi di artigianato sono pochi, e diciamo chiaramente dove si sa chi ha fatto l’oggetto.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "Il giorno dell’arrivo, quando vince il freddo",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"Che la giacca è troppo leggera lo si scopre di solito la prima sera. Lumi Shop vende piumini e biancheria da letto del marchio finlandese Joutsen, insieme a regali e souvenir. È in Levintie, tra la reception del Design Hotel Levi e Classic Pizza."
+],
+"kortti": {
+"myy": "Piumini Joutsen e souvenir",
+"tekee": "Vende altri marchi",
+"matka": "Accanto al Design Hotel Levi",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "Spesa e Alko",
+"kappaleet": [
+"Per lo chalet faccia la spesa al K-Supermarket LeviMarket o all’S-market, entrambi in centro. Alko, il negozio statale di vino e superalcolici, è nello stesso edificio dell’S-market, in Leviraitti. Porti un documento. L’Alko di Levi controlla chiunque dimostri meno di 30 anni, e nei gruppi controlla tutti."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "Qualcosa di diverso dai pantaloni da sci",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"Fabe La salva quando la cena richiede qualcosa di meglio della maglia termica. È un normale negozio di abbigliamento da donna e da uomo, per la sera e per tutti i giorni, e non finge di vendere souvenir. Lo trova in Hiihtäjänkuja 10."
+],
+"kortti": {
+"myy": "Abbigliamento per la sera e per tutti i giorni",
+"tekee": "Vende altri marchi",
+"matka": "Nel centro di Levi",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik e Shepherd in un solo negozio, con tessili per la casa e abbigliamento. Lisbet viene da Ylitornio, dove c’è un secondo negozio. Per un regalo di design finlandese è la sosta più semplice di Levi. L’indirizzo è Keskuskuja 2 B."
+],
+"kortti": {
+"myy": "Marimekko, Aarikka, Pentik e tessili per la casa",
+"tekee": "Vende altri marchi",
+"matka": "Nel centro di Levi",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "L’ultimo giorno, regali e bagagli",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"Se a Levi compra un solo souvenir, lo compri qui. Wood Jewel fa coltelli, kuksa e oggetti in corno nel proprio laboratorio di Kolari, e incide gratis un nome sulla lama. I materiali sono betulla marezzata finlandese, betulla lamellare colorata e corno di renna. Gli articoli più economici costano meno di cinque euro. Il negozio vende anche gioielli d’argento, pelli e tessili da sauna di altri produttori, quindi chieda se vuole un pezzo della casa. È nella via pedonale, in Torikuja 4 B."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e oggetti in corno",
+"tekee": "Produce nel proprio laboratorio di Kolari",
+"matka": "Nella via pedonale, nel centro di Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "Ufficio postale e negozio di Babbo Natale",
+"kappaleet": [
+"Scriva qui una cartolina, riceverà il timbro speciale di Babbo Natale e finirà in una cassetta magica rossa. Il negozio ha tutto l’anno articoli natalizi, souvenir e artigianato locale. Il motivo più pratico per fermarsi è il deposito bagagli, per il giorno in cui si lascia la camera al mattino e si vola la sera. L’indirizzo è Leviraitti 26."
+],
+"kortti": {
+"myy": "Cartoline, articoli natalizi e souvenir",
+"tekee": "Vende lavori di altri",
+"matka": "Nel centro di Levi",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "A valigie chiuse, la [guida ai trasporti di Levi](https://laplandtransport.com/it/city/levi/) indica gli autobus per l’aeroporto di Kittilä e per il treno a Kolari.",
+"ankkuri": "guida ai trasporti di Levi",
+"osoite": "https://laplandtransport.com/it/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "C’è un supermercato a Levi?",
+"vastaus": "Sì, K-Supermarket LeviMarket e S-market sono entrambi in centro. Gli orari sono sul [sito turistico di Levi](https://www.levi.fi/en/info/openinghours/shops/), in inglese."
+},
+{
+"id": "k2",
+"kysymys": "Ci sono negozi di souvenir a Levi?",
+"vastaus": "Sì. Wood Jewel vende coltelli, kuksa e oggetti in corno del proprio laboratorio di Kolari. L’ufficio postale di Babbo Natale ha lavori di artigiani locali."
+},
+{
+"id": "k3",
+"kysymys": "Dove lasciare i bagagli l’ultimo giorno?",
+"vastaus": "L’ufficio postale di Babbo Natale, in Leviraitti, ha un deposito bagagli. Chieda lì prezzo e orari."
+}
+]
+}

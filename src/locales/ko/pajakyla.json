@@ -1,0 +1,146 @@
+{
+"title": "산타클로스 마을 상점과 사 올 만한 선물",
+"kuvaus": "산타클로스 마을에서 이름을 무료로 새겨 주는 상점, 제품을 직접 만드는 상점, 북극권 통과 증명서를 받는 곳을 알려 드립니다. 상점 여섯 곳과 찾아가는 길 안내입니다.",
+"h1": "산타클로스 마을의 상점",
+"johdanto": "산타클로스 마을에서는 똑같은 순록과 푸코(puukko) 나이프, 봉제 인형이 선반마다 되풀이됩니다. 그래서 어느 두 가게가 이름을 새겨 주는지, 어느 가게가 순록 뿔 공예품을 직접 만드는지 미리 알아 두면 좋습니다. 상점 여섯 곳마다 들를 이유가 하나씩 있고, 모두 한 번의 산책으로 돌아볼 수 있습니다.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "이름을 새긴 선물 사기",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"공장에서 찍어 낸 것이 아닌 작은 기념품을 찾는다면 여기서 시작하세요. Markku Valkama는 로바니에미에 있는 자기 공방에서 순록 뿔로 열쇠고리와 장신구, 병따개를 만들고, 추가 요금 없이 손으로 이름을 새겨 줍니다. 나무 컵 쿡사(kuksa)에는 나무를 태워 이름을 넣는데, 이것도 무료입니다. 작은 물건은 대부분 온라인 상점에서 약 20유로 이하입니다. 가게는 북극권 경계선 옆 루스벨트 오두막에 있습니다. 1950년에 지은 이 오두막은 마을에서 가장 오래된 건물입니다."
+],
+"kortti": {
+"myy": "순록 뿔 장신구, 열쇠고리, 쿡사 컵",
+"tekee": "순록 뿔 제품을 직접 제작",
+"matka": "산타클로스 마을, 북극권 경계선 옆",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini 북극권 매장",
+"kappaleet": [
+"선물받을 사람이 낚시나 사냥, 요리를 즐긴다면 Marttiini로 가 보세요. 칼을 사면 칼날에 이름을 무료로 새겨 주고, 선물 포장도 해 줍니다. 매장은 산타클로스 중앙우체국 근처에 있습니다. 같은 브랜드의 다른 매장이 로바니에미 시내에도 있으니, 추위에 떨며 푸코를 고르지 않아도 됩니다."
+],
+"kortti": {
+"myy": "푸코 나이프, 레우쿠 칼, 주방 칼",
+"tekee": "자체 칼 브랜드, 매장에 공방은 없음",
+"matka": "로바니에미 시내와 산타클로스 마을",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "산타클로스 선물의 집에 있는 두 상점",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"이 가게의 주제는 오로라입니다. 여러 제품에 오로라가 담겨 있고, 그 옆에 장신구와 순록 뿔 공예품, 라플란드 인형이 있습니다. 대부분은 다른 제작자의 제품이고 일부는 회사의 자체 제품입니다. 2009년부터 북극권에서 영업해 왔으며, 마을 한가운데 산타클로스 선물의 집(Santa’s Gift House)에 있습니다."
+],
+"kortti": {
+"myy": "오로라 테마 선물, 장신구, 순록 뿔 공예품",
+"tekee": "대부분 다른 제작자의 제품",
+"matka": "마을 한가운데 산타클로스 선물의 집 안",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"같은 건물에 푸코 나이프와 쿡사, 가죽 제품, 먹거리 같은 전통적인 기념품도 두루 있습니다. 회사는 40년 동안 기념품을 만들어 왔다고 하지만, 선반에 있는 것이 모두 자체 제품은 아닙니다. 그 점이 중요하다면 누가 만들었는지 물어보세요. 두 가게가 이웃해 있어서 사기 전에 가격을 비교하기 쉽습니다."
+],
+"kortti": {
+"myy": "기념품, 푸코 나이프, 쿡사 컵, 가죽 제품",
+"tekee": "일부는 자체 제품, 일부는 다른 제작자의 제품",
+"matka": "마을 한가운데 산타클로스 선물의 집 안",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "산타클로스를 만나고 바로 상점으로",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"아이와 함께 온 가족은 이곳을 자주 지나게 됩니다. 산타클로스를 만나는 것은 무료이고, 상점에서는 순록 Viti와 허스키 Sisu가 봉제 인형이 되어 기다립니다. 북극권 통과 증명서와 순록 털가죽, 축구팀 FC Santa Claus의 응원 용품도 살 수 있습니다. 같은 마당에 있는 더 큰 Christmas House Shop과 헷갈리지 마세요."
+],
+"kortti": {
+"myy": "봉제 인형, 순록 털가죽, 북극권 통과 증명서",
+"tekee": "다른 제작자의 제품 판매",
+"matka": "산타클로스 마을, 버스 정류장 옆",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "포시오 도자기와 씨앗으로 가득한 천장",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"문에 들어서면 바로 고개를 들어 보세요. 매장 천장을 덮은 것은 도자기 씨앗 수백 개로 이루어진 Anu Pentik의 작품 Riding the Wind입니다. 식기는 포시오 공장에서 만드니, 머그잔은 라플란드에서 온 것입니다. 패브릭 제품과 인테리어 소품은 계절마다 바뀝니다. 주소는 Joulumaantie 1번지입니다."
+],
+"kortti": {
+"myy": "포시오에서 만든 도자기, 그리고 패브릭 제품",
+"tekee": "자체 브랜드, 도자기는 포시오에서 제작",
+"matka": "산타클로스 마을",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "버스로 가는 길",
+"kappaleet": [
+"시내버스 8번과 공항버스는 Christmas House 옆에 섭니다. 공항버스는 기차역과 시내, 산타클로스 마을, 공항을 이으며 현금은 받지 않습니다. 차로 온다면 Christmas House 앞 무료 주차장을 이용할 수 있습니다. 시내 상점은 [로바니에미 쇼핑 페이지](/kr/rovaniemi/)에서 찾아보세요."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "산타클로스 집무실과 중앙우체국, 그 밖의 볼거리는 [산타클로스 마을 안내](https://laplandchristmas.com/kr/santa-village/)에 모아 두었습니다.",
+"ankkuri": "산타클로스 마을 안내",
+"osoite": "https://laplandchristmas.com/kr/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "산타클로스 마을에서 무료인 것은 무엇인가요?",
+"vastaus": "Christmas House에서 산타클로스를 만나는 것은 무료이고, 사진은 유료입니다. 북극권 경계선도 무료로 넘을 수 있지만 증명서는 돈을 내야 합니다."
+},
+{
+"id": "k2",
+"kysymys": "산타클로스 마을 어디에서 이름을 새긴 기념품을 살 수 있나요?",
+"vastaus": "Rovaniemi Souvenirs Shop은 순록 뿔에 이름을 새기고, 쿡사에는 나무를 태워 이름을 넣습니다. Marttiini는 푸코 칼날에 새겨 줍니다. 두 곳 모두 따로 돈을 받지 않습니다."
+},
+{
+"id": "k3",
+"kysymys": "로바니에미 시내에서 산타클로스 마을까지 어떻게 가나요?",
+"vastaus": "8번 버스나 공항버스를 타세요. 두 버스 모두 Christmas House 옆에 섭니다."
+}
+]
+}

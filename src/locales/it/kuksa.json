@@ -1,0 +1,130 @@
+{
+"title": "Kuksa, come curarla e dove comprarla in Lapponia",
+"kuvaus": "Come preparare una kuksa nuova con il caffè, perché non usare mai il detersivo e dove comprare in Lapponia una kuksa con il Suo nome.",
+"h1": "La kuksa, una tazza di legno che migliora con l’uso",
+"johdanto": "Una kuksa nuova all’inizio sa di sale, e molte si spaccano per colpa di cattivi consigli. Qui trova le istruzioni di chi le fa di mestiere, per prepararla e averne cura, e quattro negozi della Lapponia che le vendono. I consigli sono di Lasse Laulainen, che al momento di un’intervista con l’emittente Yle faceva kuksa da quasi 30 anni.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "La prepari con il caffè",
+"luettelo": [
+"Versi del caffè nella tazza e aspetti due minuti. Non lo beva, perché sta tirando fuori il sale dal legno.",
+"Butti via il caffè e lasci asciugare la tazza per un paio d’ore.",
+"Prenda dal filtro un cucchiaio di fondi di caffè caldi e umidi. Li strofini forte sulle pareti con il pollice finché i fondi sono asciutti."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Gli oli del caffè entrano nel legno e lasciano una pellicola che respinge l’acqua. Da quel momento la tazza non prende più il sapore delle bevande e si spacca meno facilmente. Se la Sua tazza ha delle istruzioni proprie, segua quelle, perché non tutte le kuksa sono trattate allo stesso modo."
+]
+},
+{
+"id": "virheet",
+"h2": "Tre modi per rovinare una kuksa",
+"kappaleet": [
+"Il primo è riempire una tazza nuova di superalcolici. Lo si sente dire anche nei negozi, ma secondo Laulainen l’alcol attraversa il legno, e la bevanda successiva, calda o fredda, può spaccare la tazza. Il secondo è il detersivo, che si impregna e torna fuori nel caffè seguente. Il terzo è la vernice. Per Laulainen una tazza verniciata è un soprammobile e non una kuksa. Per l’uso di ogni giorno basta bere e lasciare asciugare. Dopo la zuppa di piselli, la tazza la sciacqua anche Laulainen."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Come capire che cosa si compra",
+"kappaleet": [
+"In Lapponia la kuksa si fa con la radica di betulla o con la betulla marezzata. L’esterno di una tazza bollita sa di sale, perché il legno è stato bollito in acqua salata. Sullo stesso scaffale può esserci una Kupilka, che somiglia a una kuksa ma è di fibra di legno e plastica. Va in lavastoviglie ed è comoda per un bambino in escursione, ma si fa in Carelia settentrionale, non in Lapponia."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Dove comprare una kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Da Lauri può confrontare fianco a fianco radica e betulla marezzata, con il manico per un dito o per due, e ce n’è anche una piccola per la grappa. Alcune sono decorate con corno di renna. Nel negozio online i prezzi vanno da circa 30 a 130 euro, incisione del nome compresa."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e gioielli in corno di renna",
+"tekee": "Produce nel proprio laboratorio",
+"matka": "Vicino al centro di Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Villaggio di Babbo Natale",
+"kappaleet": [
+"Qui il Suo nome viene inciso a fuoco nel legno mentre è in visita, gratis. È una buona sosta quando tutta la famiglia vuole la sua tazza e Babbo Natale aspetta lì accanto."
+],
+"kortti": {
+"myy": "Gioielli in corno, portachiavi e kuksa",
+"tekee": "Fa da sé gli oggetti in corno",
+"matka": "Al Villaggio di Babbo Natale, accanto alla linea del Circolo Polare",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi e Äkäslompolo",
+"kappaleet": [
+"Se è in vacanza sugli sci, Wood Jewel è probabilmente il negozio di kuksa più vicino. Le tazze e gli altri oggetti in legno arrivano dal laboratorio dell’azienda a Kolari. Chieda dell’incisione, perché l’offerta gratuita vale per le lame dei coltelli."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e oggetti in corno",
+"tekee": "Produce nel proprio laboratorio di Kolari",
+"matka": "Nella via pedonale, nel centro di Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Villaggio di Babbo Natale",
+"kappaleet": [
+"Una normale kuksa da souvenir si trova nella casa dei regali. Chieda se la tazza è stata oliata o verniciata, perché il trattamento con il caffè è pensato per il legno non trattato."
+],
+"kortti": {
+"myy": "Souvenir, coltelli, kuksa e articoli in pelle",
+"tekee": "In parte prodotti propri, in parte di altri",
+"matka": "Nella casa dei regali, in mezzo al villaggio",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Se il viaggio è già finito, può vedere kuksa e altri oggetti in legno nella [sezione artigianato di Lapland Gifts](https://laplandgifts.com/it/handicrafts/).",
+"ankkuri": "sezione artigianato di Lapland Gifts",
+"osoite": "https://laplandgifts.com/it/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Si può bere il caffè da una kuksa?",
+"vastaus": "Sì, ed è la bevanda migliore per cominciare, perché il caffè sigilla il legno. Dopo un mese d’uso si può bere di tutto, dice Lasse Laulainen."
+},
+{
+"id": "k2",
+"kysymys": "Come si pulisce una kuksa?",
+"vastaus": "Non con il detersivo. Lasse Laulainen consiglia di non lavarla affatto e di sciacquare la tazza solo dopo la zuppa."
+},
+{
+"id": "k3",
+"kysymys": "Come si tratta una kuksa nuova con il caffè?",
+"vastaus": "Lasci il caffè nella tazza per due minuti e lo butti via. Dopo un paio d’ore di asciugatura strofini fondi di caffè caldi sulle pareti finché sono asciutti."
+},
+{
+"id": "k4",
+"kysymys": "Di che legno è fatta una kuksa?",
+"vastaus": "Di radica di betulla o di betulla marezzata. A Rovaniemi Lauri Handicrafts fa tazze con entrambe, quindi in negozio può confrontarle."
+},
+{
+"id": "k5",
+"kysymys": "Dove comprare una kuksa con il mio nome?",
+"vastaus": "A Rovaniemi. Lauri Handicrafts incide il nome e Rovaniemi Souvenirs Shop lo marchia a fuoco nel legno, gratis in entrambi i casi."
+}
+]
+}

@@ -1,0 +1,175 @@
+{
+"title": "Reindeer hide and antler, care and where to buy",
+"kuvaus": "Why a reindeer hide sheds, how to vacuum it, and where in Lapland to buy a hide or a piece of antler jewellery straight from the maker.",
+"h1": "Reindeer hides and antler from Lapland",
+"johdanto": "Reindeer hair is hollow, which makes a hide warm and also makes it shed. Once you know where a hide works in the home and how to vacuum it, it will last for years. Further down are the people who work with antler, for a gift that is small and light.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Where the hide comes from",
+"kappaleet": [
+"A reindeer hide is a by-product of meat. The Finnish broadcaster Yle has reported that tens of thousands of hides ended up as waste one autumn because nobody bought them. Reindeer are not raised for their hides."
+]
+},
+{
+"id": "karva",
+"h2": "It sheds, and that is normal",
+"kappaleet": [
+"Pokka in Rovaniemi has prepared hides since 1969, and it confirms what every owner notices. Hollow hair breaks easily, so a new hide sheds for a few months. After that it slows down but never quite stops. Dark trousers and a hide on the chair are not a good match."
+]
+},
+{
+"id": "hoito",
+"h2": "How to look after it",
+"luettelo": [
+"Vacuum with a brush head on the lowest power, in the direction of the hair.",
+"Keep the hide cool and dry, out of direct sunlight.",
+"Do not leave heavy furniture standing on it.",
+"Turn it now and then if it lies on the floor.",
+"Keep an eye on dogs and cats, which like to pull the hair out."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Lying flat suits a hide best, because it puts no extra strain on the skin. Many people still hang one on the wall, and that works too."
+]
+},
+{
+"id": "taljat",
+"h2": "Where to buy a hide",
+"kappaleet": [
+"The Pokka factory in Rovaniemi has no shop, so do not drive there. Hides are sold in gift shops."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"This is the easiest address in the centre, in Sampokeskus on the main square. Buy the hide last, so you do not have to carry the roll around all day."
+],
+"kortti": {
+"myy": "Gifts, cards, hides and Moomin products",
+"tekee": "Sells other makers’ products",
+"matka": "In Sampokeskus, on Rovaniemi’s central square",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa Claus Village",
+"kappaleet": [
+"In the village, hides are sold in the Christmas House shop, next to the soft toys. The bus stops at the door, which helps with a big parcel."
+],
+"kortti": {
+"myy": "Soft toys, hides and Arctic Circle certificates",
+"tekee": "Sells other makers’ products",
+"matka": "In Santa Claus Village, beside the bus stop",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"In Levi, Wood Jewel sells hides and also small seat pads made of reindeer hide. A pad gives you a warm place to sit by a campfire or on a skiing break, and it fits in a backpack."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and antler items",
+"tekee": "Made in its own workshop in Kolari",
+"matka": "On the pedestrian street in central Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Antler makes a light gift",
+"kappaleet": [
+"Antler is turned into buttons, pendants, key rings and knife handles. Buy it from the maker and you can ask anything you like."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Santa Claus Village",
+"kappaleet": [
+"Markku Valkama’s key rings even come with zodiac signs. If you need small gifts for eight colleagues, this will do it, with a different name on each."
+],
+"kortti": {
+"myy": "Antler jewellery, key rings and kuksa cups",
+"tekee": "Makes its own antler products",
+"matka": "In Santa Claus Village, next to the Arctic Circle line",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauri makes its jewellery only from Lapland reindeer antler. There are also buttons, needles and an engraved plectrum for the guitarist."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and reindeer antler jewellery",
+"tekee": "Made in its own workshop",
+"matka": "Close to Rovaniemi city centre",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"At this silver workshop in Hetta, antler meets silver. It makes pendants and pins, and you can ask for a pattern or text of your own."
+],
+"kortti": {
+"myy": "Silver jewellery, antler pendants and local knitwear",
+"tekee": "Makes its own jewellery",
+"matka": "In Hetta village, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"The largest antler piece you will find on these pages is a chandelier. It will not go in a suitcase, so ask about shipping before you fall for it."
+],
+"kortti": {
+"myy": "Lamps and candle holders in weathered pine and antler",
+"tekee": "Handmade in Äkäslompolo",
+"matka": "On display in a café in Äkäslompolo village",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Reindeer meat is the reason hides exist at all. The recipe for the classic sautéed reindeer is on [Lapland Food](https://laplandfood.com/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Are reindeer hides ethical?",
+"vastaus": "A hide is a by-product of meat, and some hides have gone entirely unused. Buying one gives value to a material that may otherwise end up as waste. If you avoid animal products altogether, a by-product is still one."
+},
+{
+"id": "k2",
+"kysymys": "How long does a reindeer hide last?",
+"vastaus": "Pokka says a hide that is well cared for can last for generations. Handle it gently, because the hollow hair breaks easily."
+},
+{
+"id": "k3",
+"kysymys": "Can you use a reindeer hide outdoors?",
+"vastaus": "As a seat on a trip, yes. Do not leave it outside, because a hide should be kept dry and out of the sun."
+}
+]
+}

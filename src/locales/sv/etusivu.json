@@ -1,0 +1,175 @@
+{
+"title": "Butiker och hantverk i Lappland, ort för ort",
+"kuvaus": "Köp finsk kniv, kuksa, samiskt hantverk eller ylletröja i Lappland. Vi berättar vem som tillverkar själv, vem som säljer andras varor och hur du hittar dit.",
+"h1": "Butiker och hantverk i Lappland",
+"johdanto": "Samma souvenirer säljs överallt i Lappland, men hantverkarens egen butik är lätt att missa. Vi har samlat butiker från Rovaniemi till Enare och anger för varje butik om den tillverkar sina varor själv. Välj orten där du befinner dig eller föremålet du letar efter.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Välj ort",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"Tre köpcentrum, en knivverkstad och hantverkarna bakom väskor av renläder ryms i samma stad. Här ordnar du både presenter och vinterskorna som blev kvar hemma."
+],
+"linkki": "/sv/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Santa Claus Village",
+"kappaleet": [
+"Sex butiker alldeles vid polcirkeln. Två av dem sätter ett namn på presenten utan extra kostnad."
+],
+"linkki": "/sv/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"Allt ligger på gångavstånd. Knivar, dunjackor, mat till stugan och ett ställe att lämna väskorna på hittar du i centrum."
+],
+"linkki": "/sv/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Två byar, och det är i Äkäslompolo du handlar. Längs en och samma väg ligger tre adresser som säljer hantverk."
+],
+"linkki": "/sv/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"Bärsylt från byn, vantar från fjälltoppen och en ylletröja från en familjegård."
+],
+"linkki": "/sv/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Enare",
+"kappaleet": [
+"Här är utbudet av samiskt hantverk och smycken starkast i norr. I två av butikerna tillverkas smyckena i samma hus."
+],
+"linkki": "/sv/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "Värt ett stopp på andra håll i Lappland",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik-kullen, Posio",
+"kappaleet": [
+"Intill keramikfabriken i Posio finns en butik med utgående modeller, provexemplar och andrasortering. Samlar du på äldre Pentik hittar du koppar från 1970- och 1980-talet. Kaffekoppsmuseet är gratis, och mellan husen går du genom glasgångar. Det är skäl nog att köra till Posio, även om köksskåpen är fulla."
+],
+"kortti": {
+"myy": "Keramik, provexemplar och äldre Pentik-serviser",
+"tekee": "Tillverkar själv i fabriken intill",
+"matka": "I Posio, intill keramikfabriken",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Silververkstaden i Hetta säljer traditionella smycken från Lappland och sin egen kollektion. Under samma besök kan du få ett smycke lagat eller polerat och se museet, som vi berättar om på [sidan om verkstäder](/sv/workshops/)."
+],
+"kortti": {
+"myy": "Silversmycken, hängen av renhorn och lokalt stickat",
+"tekee": "Tillverkar sina egna smycken",
+"matka": "I byn Hetta i Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"På samma adress som Hetta Silver ligger en klädbutik för hela familjen. Det är ingen souvenirbutik, men har du tappat mössan på vägen hittar du en ny här. Bland märkena finns Luhta, Nanso och Rukka."
+],
+"kortti": {
+"myy": "Kläder och accessoarer för hela familjen",
+"tekee": "Säljer andra märken",
+"matka": "I byn Hetta i Enontekiö",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"Kör du från Rovaniemi till Levi eller Ylläs kan du välja vägen längs Torne älv. I Pello ligger ett hus med fyra butiker som säljer Pentik, Marimekko, fiskeutrustning och lokalt hantverk, och i Kauppahalli finns kockknivar som är smidda i Pello. Bilen kan du ladda medan du handlar."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, friluftsutrustning och hantverk",
+"tekee": "Fyra butiker, mest av andra tillverkare",
+"matka": "I Pello, vid Torne älv",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Volontärer från Sallas konstförening driver ett konstkafé där verk av konstnärer från Salla visas och säljs. Slå dig gärna ner med en kopp kaffe och ett eget handarbete. Här råder inget köptvång."
+],
+"kortti": {
+"myy": "Konst och hantverk av konstnärer från Salla",
+"tekee": "Egna verk av konstföreningens medlemmar",
+"matka": "I byn Salla",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Välj efter föremål",
+"kappaleet": [
+"Känn på en [puukko](/sv/puukko/), en finsk kniv, innan du köper den, och läs hur du packar den när du flyger. En ny [kuksa](/sv/kuksa/), en kåsa i trä, invigs med kaffe. Vad märkena på [samiskt hantverk](/sv/sami-handicraft/) betyder förklaras på en egen sida, och på sidan om [renskinn och hornslöjd](/sv/reindeer-hides-and-antler/) finns skötselråd. Vill du se hantverkare i arbete börjar du med [verkstäderna](/sv/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "Så valde vi butikerna",
+"kappaleet": [
+"Vi har tagit med butiker där uppgifterna gick att kontrollera på företagets egen eller ortens officiella webbplats. När en butik inte uppger vem som tillverkar varorna säger vi det också. Vi har inte besökt alla butiker själva. Öppettiderna i Lappland växlar med säsongen, så vid varje butik finns en länk till dess egna tider."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Är resan redan över eller väskan full ser du i [presentguiderna](https://laplandgifts.com/sv/gift-guides/) vad du kan beställa hem från Lappland och resten av Finland.",
+"ankkuri": "presentguiderna",
+"osoite": "https://laplandgifts.com/sv/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vad ska jag köpa med mig hem från Lappland?",
+"vastaus": "Något användbart som det finns en hantverkare bakom. En puukko, en kuksa, yllevantar eller ett silversmycke håller i många år, och bärsylt gör folk glada direkt. Fråga alltid var saken är gjord."
+},
+{
+"id": "k2",
+"kysymys": "Hur vet jag om en souvenir är gjord i Lappland?",
+"vastaus": "Fråga efter tillverkarens namn och ort. På den här webbplatsen står det vid varje butik om den tillverkar själv eller säljer andras arbeten."
+},
+{
+"id": "k3",
+"kysymys": "Var i Lappland är det bäst att shoppa?",
+"vastaus": "Flest butiker finns i Rovaniemi. Vill du köpa direkt av hantverkaren är det lättast i Enare."
+}
+]
+}

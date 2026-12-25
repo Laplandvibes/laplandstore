@@ -1,0 +1,126 @@
+{
+"title": "Butiker i Levi för presenter, kläder och matinköp",
+"kuvaus": "Var i Levi du hittar en varm jacka, en present med namngravyr, mat till stugan och bagageförvaring på avresedagen. Fem butiker i centrum.",
+"h1": "Butiker i Levi, från ankomst till avresa",
+"johdanto": "Butikerna i Levi ligger på gångavstånd från varandra, så du behöver inte avsätta en hel dag för shopping. Här kommer de i den ordning du behöver dem på semestern, först jackan som saknas och maten, sedan kläder för kvällen och till sist presenterna. Hantverksbutikerna är få i Levi, och vi säger rakt ut var det är känt vem som tillverkar.",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "Ankomstdagen, när kylan överraskar",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"Att jackan är för tunn märker man oftast redan första kvällen. Lumi Shop säljer dunjackor och sängkläder från finska Joutsen, och på hyllorna finns även presenter och souvenirer. Butiken ligger på Levintie, mellan receptionen till Design Hotel Levi och Classic Pizza."
+],
+"kortti": {
+"myy": "Dunjackor från Joutsen och souvenirer",
+"tekee": "Säljer andra märken",
+"matka": "Intill Design Hotel Levi",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "Mataffärer och Alko",
+"kappaleet": [
+"Stugans kylskåp fyller du på K-Supermarket LeviMarket eller S-market, som båda ligger i centrum. Alko, den statliga alkoholbutiken, finns i samma hus som S-market på Leviraitti. Ta med legitimation, för på Alko i Levi kontrolleras åldern på alla som ser ut att vara under 30 år, och även på alla i sällskapet."
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "Något annat än täckbyxor",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"När middagen kräver något finare än underställ kommer Fabe till undsättning. Det är en vanlig klädbutik för dam och herr, till fest och vardag, och den försöker inte ens vara en souvenirbutik. Du hittar den på Hiihtäjänkuja 10."
+],
+"kortti": {
+"myy": "Kläder till fest och vardag",
+"tekee": "Säljer andra märken",
+"matka": "I centrala Levi",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko, Aarikka, Pentik och Shepherd i samma butik, och dessutom hemtextilier och kläder. Lisbet kommer från Ylitornio, där det finns en butik till. I Levi är det här det enklaste stället att köpa finsk design som present. Adressen är Keskuskuja 2 B."
+],
+"kortti": {
+"myy": "Marimekko, Aarikka, Pentik och hemtextilier",
+"tekee": "Säljer andra märken",
+"matka": "I centrala Levi",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "Sista dagen, presenter och väskor",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"Ska du köpa en enda present i Levi, köp den hos Wood Jewel. Deras finska puukkoknivar, kuksor (kåsor i trä) och saker av renhorn görs i den egna verkstaden i Kolari, och på knivbladet får du ett namn gratis. Materialen är finsk masurbjörk, färgad laminerad björk och renhorn. De billigaste sakerna kostar under fem euro. Här säljs också silversmycken, renskinn och bastutextilier från andra tillverkare, så fråga om du vill ha något som de har gjort själva. Butiken ligger på gågatan, på Torikuja 4 B."
+],
+"kortti": {
+"myy": "Knivar, kuksor och hornslöjd",
+"tekee": "Tillverkar själv i verkstaden i Kolari",
+"matka": "På gågatan i centrala Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "Jultomtens postkontor och butik",
+"kappaleet": [
+"Skriv ett kort här, så får det jultomtens specialstämpel och skickas från en röd magisk brevlåda. Butiken har julsaker, souvenirer och lokalt hantverk året runt. Det mest praktiska skälet att titta in är bagageförvaringen, när rummet ska lämnas på morgonen och flyget går på kvällen. Adressen är Leviraitti 26."
+],
+"kortti": {
+"myy": "Vykort, julsaker och souvenirer",
+"tekee": "Säljer andras arbeten",
+"matka": "I centrala Levi",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "När inköpen är packade hittar du bussarna till flygplatsen i Kittilä och till tåget i Kolari i [transportguiden för Levi](https://laplandtransport.com/sv/city/levi/).",
+"ankkuri": "transportguiden för Levi",
+"osoite": "https://laplandtransport.com/sv/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Finns det någon mataffär i Levi?",
+"vastaus": "Ja, i centrum ligger K-Supermarket LeviMarket och S-market. Öppettiderna för båda finns på [Levis turistsida](https://www.levi.fi/en/info/openinghours/shops/)."
+},
+{
+"id": "k2",
+"kysymys": "Kan jag köpa handgjorda presenter i Levi?",
+"vastaus": "Ja. Wood Jewel tillverkar själv sina knivar, kuksor och hornföremål i Kolari och säljer dem i centrala Levi. På Jultomtens postkontor finns dessutom arbeten av lokala hantverkare."
+},
+{
+"id": "k3",
+"kysymys": "Var kan jag lämna väskorna på avresedagen?",
+"vastaus": "Jultomtens postkontor på Leviraitti har bagageförvaring. Fråga i butiken om pris och öppettider."
+}
+]
+}

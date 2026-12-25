@@ -1,0 +1,118 @@
+{
+"title": "Saariselkä shops in the village and on the fell",
+"kuvaus": "Berry jam, fresh bread, a gift shop on top of Kaunispää fell and a family farm where Granny knits. Four places to shop and how to reach them.",
+"h1": "Saariselkä shops, from village to fell top",
+"johdanto": "Shopping in Saariselkä goes in three directions. The village has a small shopping centre, the fell top has a gift shop, and out along the E75 you will find a family farm and the art shop at Kakslauttanen. Pick the one that is on your way, because each sells something different.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Edible souvenirs in the village",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"The souvenir here is something to eat. The house makes its own berry jams, jellies, syrups and juices, and its bakery bakes every day. Baked goods are sold from the morning for as long as they last, so by afternoon the shelf may be bare. Souvenirs and textiles come from other makers. The shop is in the Kuukkeli shopping centre at Saariseläntie 1."
+],
+"kortti": {
+"myy": "Berry jams, baked goods and souvenirs",
+"tekee": "Makes its own jams and baked goods",
+"matka": "In the centre of Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "What else is under the same roof",
+"kappaleet": [
+"The Kuukkeli centre also has Alko for wine and spirits, a Kesport sports shop with equipment hire, a bistro, a post point and a locker for medicines ordered from the pharmacy in Ivalo. You can store your luggage, which helps on a day when the flight leaves late."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "On top of Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Huippu gift shop, Tuliaistupa",
+"kappaleet": [
+"People come up for the view and go home with mittens. Tuliaistupa has local handicrafts, knitwear, leather, knives, silver jewellery and Finnish gemstones. Nothing is made on the spot, so ask the staff for the maker’s name. The restaurant is in the same building. The address is Kaunispääntie 260, at the top of the fell. On a cold day, wear one layer more than you would in the village."
+],
+"kortti": {
+"myy": "Handicrafts, jewellery, knitwear and knives",
+"tekee": "Sells other makers’ work",
+"matka": "On top of Kaunispää fell",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "Along the E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Lilli and Granny Liisa knit the jumpers, socks and mittens. The country shop is on a family farm between Ivalo and Saariselkä, and it also sells treats and products from nature, many of them made on the farm or nearby. There are huskies in the yard and a café, so children have plenty to look at. The shop opens with the café and with booked activities. Call before you turn in at Rovaniementie 915 a."
+],
+"kortti": {
+"myy": "Wool jumpers, socks, mittens and treats",
+"tekee": "Partly, the woollens come from its own knitters",
+"matka": "On the E75 between Ivalo and Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"Next to the resort’s planetarium is a shop with jewellery, textiles, ceramics and art. Many of the makers live nearby, in Saariselkä, Ivalo, Inari, Sodankylä or Utsjoki. You can buy a large piece without worrying about your suitcase, because the staff arrange shipping abroad. The resort does not publish opening hours for the shop, or say whether it is open to people staying elsewhere. Ask at reception if you are not a guest."
+],
+"kortti": {
+"myy": "Jewellery, textiles, ceramics and art",
+"tekee": "Sells work by makers from the area",
+"matka": "In the resort on Kiilopääntie road",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Shopping by ski bus",
+"kappaleet": [
+"In winter a ski bus links Ivalo, Saariselkä and Kiilopää, and you buy the ticket from the driver. On some winter Saturdays it runs all the way to Inari. If you want Sámi handicrafts straight from the maker, go to [Inari](/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "If the jam jar will not fit in your bag, you can [order cloudberry jam and other Finnish treats](https://laplandgifts.com/treats/) online.",
+"ankkuri": "order cloudberry jam and other Finnish treats",
+"osoite": "https://laplandgifts.com/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "What shops are in the Saariselkä shopping centre?",
+"vastaus": "Kuukkeli has Kuukkeli Shop, Alko and Kesport, along with a bistro and a post point."
+},
+{
+"id": "k2",
+"kysymys": "Where can I buy handicrafts in Saariselkä?",
+"vastaus": "Tuliaistupa on Kaunispää has handicrafts from mittens to silver jewellery. If you want to know who did the knitting, go to Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "How do I get from Saariselkä to Ivalo without a car?",
+"vastaus": "In the winter season the ski bus runs daily between Ivalo and Saariselkä. The timetable is on the [Lapland North website](https://laplandnorth.fi/en/ski-bus/)."
+}
+]
+}

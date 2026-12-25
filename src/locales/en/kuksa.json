@@ -1,0 +1,130 @@
+{
+"title": "Kuksa cup care and where to buy one in Lapland",
+"kuvaus": "How to prepare a new kuksa with coffee, why you should never use washing-up liquid, and where in Lapland to buy one with your name on it.",
+"h1": "The kuksa, a wooden cup that improves with use",
+"johdanto": "A new kuksa tastes of salt at first, and many crack because of bad advice. Here you get a kuksa maker’s own instructions for preparing and looking after the cup, and four shops in Lapland that sell them. The advice is from Lasse Laulainen, who had made kuksa cups for almost 30 years at the time of an interview with the broadcaster Yle.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "Prepare it with coffee",
+"luettelo": [
+"Pour coffee into the cup and leave it for two minutes. Do not drink it, because it is drawing salt out of the wood.",
+"Pour the coffee away and let the cup dry for a couple of hours.",
+"Take a tablespoon of warm, wet coffee grounds from the filter. Rub them hard into the sides with your thumb until the grounds are dry."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"The oils in the coffee soak into the wood and leave a film that repels water. After that the cup no longer takes on the taste of a drink and is less likely to crack. If your cup came with its own instructions, follow those, because not every kuksa has been treated in the same way."
+]
+},
+{
+"id": "virheet",
+"h2": "Three ways to ruin a kuksa",
+"kappaleet": [
+"The first is to fill a new cup with strong spirits. You may hear this even in shops, but Laulainen says spirits go right through the wood, and the next hot or cold drink can then split the cup. The second is washing-up liquid, which soaks in and turns up in your next coffee. The third is varnish. In Laulainen’s view a varnished cup is an ornament and not a kuksa at all. For daily care, just drink and leave it to dry. After pea soup, even Laulainen rinses the cup."
+]
+},
+{
+"id": "tunnistus",
+"h2": "How to see what you are buying",
+"kappaleet": [
+"In Lapland, a kuksa is made from birch burl or curly birch. The outside of a boiled cup tastes of salt, because the wood has been boiled in salt water. On the same shelf you may see a Kupilka, which looks like a kuksa but is made of wood fibre and plastic. It is dishwasher safe and handy for a child on a hike, but it is made in North Karelia, not in Lapland."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Where to buy a kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"At Lauri you can compare burl and curly birch side by side, with handles for one finger or two, and a small one for spirits. Some are decorated with reindeer antler. Prices in the online shop run from about 30 to 130 euros, and engraving a name is included."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and reindeer antler jewellery",
+"tekee": "Made in its own workshop",
+"matka": "Close to Rovaniemi city centre",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Santa Claus Village",
+"kappaleet": [
+"Here your name is burned into the wood while you visit, at no charge. It is a good stop when the whole family wants a cup each and Santa is waiting next door."
+],
+"kortti": {
+"myy": "Antler jewellery, key rings and kuksa cups",
+"tekee": "Makes its own antler products",
+"matka": "In Santa Claus Village, next to the Arctic Circle line",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi and Äkäslompolo",
+"kappaleet": [
+"If you are on a ski holiday, Wood Jewel is probably your nearest kuksa shop. The cups and other wooden items come from the company’s workshop in Kolari. Ask about engraving, because the free offer is for knife blades."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and antler items",
+"tekee": "Made in its own workshop in Kolari",
+"matka": "On the pedestrian street in central Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Santa Claus Village",
+"kappaleet": [
+"You will find an ordinary souvenir kuksa in Santa’s Gift House. Ask whether the cup has been oiled or varnished, because the coffee treatment is meant for untreated wood."
+],
+"kortti": {
+"myy": "Souvenirs, knives, kuksa cups and leather goods",
+"tekee": "Partly its own, partly other makers’ products",
+"matka": "In Santa’s Gift House, in the middle of the village",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "If your trip is already over, you can look at kuksa cups and other woodwork in the [Lapland Gifts handicraft section](https://laplandgifts.com/handicrafts/).",
+"ankkuri": "Lapland Gifts handicraft section",
+"osoite": "https://laplandgifts.com/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Can you drink coffee from a kuksa cup?",
+"vastaus": "Yes, and it is the best drink to start with, because coffee seals the wood. After a month of use you can drink anything from it, says the kuksa maker."
+},
+{
+"id": "k2",
+"kysymys": "How do you clean a kuksa?",
+"vastaus": "Not with washing-up liquid. The maker we quote would not wash it at all, and rinses the cup only after soup."
+},
+{
+"id": "k3",
+"kysymys": "How do you treat a new kuksa with coffee?",
+"vastaus": "Leave coffee in the cup for two minutes and pour it away. After a couple of hours of drying, rub warm coffee grounds into the sides until they are dry."
+},
+{
+"id": "k4",
+"kysymys": "What type of wood is a kuksa made of?",
+"vastaus": "Birch burl or curly birch. Lauri Handicrafts in Rovaniemi makes cups from both, so you can compare them in the shop."
+},
+{
+"id": "k5",
+"kysymys": "Where can I buy a kuksa with my name on it?",
+"vastaus": "In Rovaniemi. Lauri Handicrafts engraves the name and Rovaniemi Souvenirs Shop burns it into the wood, both for free."
+}
+]
+}

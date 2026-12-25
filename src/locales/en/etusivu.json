@@ -1,0 +1,175 @@
+{
+"title": "Lapland shops and crafts, town by town",
+"kuvaus": "Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there.",
+"h1": "Lapland shops and crafts",
+"johdanto": "The same souvenir is sold all over Lapland, and the maker’s own shop is easy to miss. We have gathered shops from Rovaniemi to Inari and say for each one whether it makes its own products. Choose the town you are in, or the thing you are looking for.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Choose a town",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"Three shopping centres, a knife workshop and the makers of reindeer leather bags, all in one city. Good for gifts and for the winter boots you left at home."
+],
+"linkki": "/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Santa Claus Village",
+"kappaleet": [
+"Six shops close to the Arctic Circle line. Two of them put a name on your gift at no extra cost."
+],
+"linkki": "/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"Everything is within walking distance. Knives, down jackets, groceries and a place to leave your bags are all in the centre."
+],
+"linkki": "/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Two villages, and Äkäslompolo is the one for shopping. Three addresses along one road sell handicrafts."
+],
+"linkki": "/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"Berry jam from the village, mittens from the fell top and a wool jumper from a family farm."
+],
+"linkki": "/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Inari",
+"kappaleet": [
+"The strongest place in the north for Sámi handicrafts and jewellery. In two of the shops, the jewellery is made in the same building."
+],
+"linkki": "/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "Worth a stop elsewhere in Lapland",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik Hill, Posio",
+"kappaleet": [
+"Beside the ceramics factory in Posio is a shop with discontinued designs, test pieces and seconds. Collectors of old Pentik will find cups from the 1970s and 1980s. The coffee cup museum is free, and glass corridors lead from one building to the next. That is reason enough to drive to Posio, even if your cupboards are full."
+],
+"kortti": {
+"myy": "Ceramics, test pieces and vintage Pentik tableware",
+"tekee": "Made in the factory next door",
+"matka": "In Posio, beside the ceramics factory",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"This silver workshop in Hetta sells traditional Lapland jewellery and its own designs. They also repair and polish jewellery, and there is a small museum, described on our [workshops page](/workshops/)."
+],
+"kortti": {
+"myy": "Silver jewellery, antler pendants and local knitwear",
+"tekee": "Makes its own jewellery",
+"matka": "In Hetta village, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"At the same address as Hetta Silver is a clothes shop for the whole family. It is not a souvenir shop, but if you left your hat somewhere along the way, you can replace it here. Brands include Luhta, Nanso and Rukka."
+],
+"kortti": {
+"myy": "Clothes and accessories for the whole family",
+"tekee": "Sells other brands",
+"matka": "In Hetta village, Enontekiö",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"If you are driving from Rovaniemi to Levi or Ylläs, you can take the route along the Tornionjoki river. This house in Pello has four shops with Pentik, Marimekko, fishing tackle and local handicrafts, and its Kauppahalli sells chef’s knives forged in Pello. You can charge your car while you shop."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, outdoor gear and handicrafts",
+"tekee": "Four shops, mostly other makers’ work",
+"matka": "In Pello, by the Tornionjoki river",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Volunteers from the Salla art society run this art café, where work by local artists is on show and for sale. You are welcome to sit down and do some craft work of your own. Nobody expects you to buy."
+],
+"kortti": {
+"myy": "Art and handicrafts by makers from Salla",
+"tekee": "Work by members of the local art society",
+"matka": "In Salla village",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Find it by item",
+"kappaleet": [
+"Hold a [puukko knife](/puukko/) in your hand before you buy, and read how to pack it for a flight. A new [kuksa cup](/kuksa/) is prepared with coffee. The marks on [Sámi handicrafts](/sami-handicraft/) have their own page, and the page on [reindeer hides and antler](/reindeer-hides-and-antler/) has care instructions. To see makers at work, start with the [workshops](/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "How we chose the shops",
+"kappaleet": [
+"We list shops for which we could check the facts on the company’s own website or the area’s official one. If a shop does not say who makes its products, we tell you that too. We have not visited every shop ourselves. Opening hours in Lapland change with the season, so each entry links to the shop’s own hours."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "If your trip is over or your suitcase is full, these [gift guides](https://laplandgifts.com/gift-guides/) show what you can order from Lapland and the rest of Finland.",
+"ankkuri": "gift guides",
+"osoite": "https://laplandgifts.com/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "What should I bring back from Lapland?",
+"vastaus": "Something useful with a maker behind it. A knife, a kuksa, wool mittens or a silver brooch will last for years, and berry jam pleases people straight away. Always ask where it was made."
+},
+{
+"id": "k2",
+"kysymys": "How do I know if a souvenir was made in Lapland?",
+"vastaus": "Ask for the maker’s name and the town. On this site, every shop entry says whether it makes its own products or sells other makers’ work."
+},
+{
+"id": "k3",
+"kysymys": "Where is the best shopping in Lapland?",
+"vastaus": "Rovaniemi has the most shops. Inari is the easiest place to buy straight from the maker."
+}
+]
+}

@@ -1,0 +1,130 @@
+{
+"title": "Taza kuksa, cómo estrenarla, cuidarla y dónde comprarla",
+"kuvaus": "Cómo estrenar una kuksa nueva con café, por qué no se lava con detergente y dónde comprar en Laponia una taza kuksa con su nombre.",
+"h1": "La kuksa, una taza de madera que mejora con el uso",
+"johdanto": "Una kuksa nueva sabe al principio a sal, y muchas se agrietan por culpa de un mal consejo. En esta página encontrará las instrucciones de un artesano para estrenarla y cuidarla, además de cuatro tiendas de Laponia donde comprarla. Las instrucciones son de Lasse Laulainen, que llevaba casi 30 años haciendo kuksas en el momento de la entrevista con Yle, la radiotelevisión pública finlandesa.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "Cómo estrenarla con café",
+"luettelo": [
+"Vierta café en la taza y déjelo reposar dos minutos. No se lo beba, porque está sacando la sal de la madera.",
+"Tire el café y deje que la taza se seque durante un par de horas.",
+"Tome del filtro una cucharada sopera de posos de café calientes y mojados. Frótelos con fuerza contra las paredes con el pulgar hasta que se sequen."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"La grasa del café penetra en la madera y deja en la superficie una película que repele el agua. A partir de entonces, la kuksa no absorbe el sabor de la bebida ni se agrieta con tanta facilidad. Si la taza venía con sus propias instrucciones, sígalas, porque no todas las kuksas se han tratado igual."
+]
+},
+{
+"id": "virheet",
+"h2": "Tres formas de estropear una kuksa",
+"kappaleet": [
+"La primera es llenar de alcohol fuerte una taza nueva. El consejo circula todavía incluso en las tiendas, pero según Laulainen el alcohol atraviesa la madera, y la siguiente bebida caliente o fría puede partir la taza. La segunda es el detergente, que penetra en la madera y se nota en el sabor del siguiente café. La tercera es el barniz. Para Laulainen, una taza barnizada es un adorno y no una kuksa. En el día a día basta con beber y dejar que la taza se seque. Después de una sopa de guisantes, también Laulainen enjuaga la suya."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Cómo saber qué está comprando",
+"kappaleet": [
+"En Laponia, la kuksa se hace de nudo de abedul o de abedul rizado. El exterior de una taza hervida sabe a sal, porque la madera se ha cocido en agua salada. En el mismo estante puede haber una Kupilka, que parece una kuksa pero es de fibra de madera y plástico. Aguanta el lavavajillas y va bien para que un niño la lleve de excursión, pero se fabrica en Carelia del Norte y no en Laponia."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Dónde comprar una kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"En Lauri verá juntas las tazas de nudo de abedul y las de abedul rizado, asas para uno y para dos dedos y una kuksa pequeña de chupito. Algunas llevan adornos de asta de reno. En la tienda online, los precios van de unos 30 a 130 euros, con el grabado del nombre incluido."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y joyas de asta de reno",
+"tekee": "Se hace en su propio taller",
+"matka": "Cerca del centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Pueblo de Papá Noel",
+"kappaleet": [
+"Aquí marcan el nombre a fuego en la madera durante la misma visita y no cobran por ello. Es un buen sitio cuando toda la familia quiere su propia taza y Papá Noel espera al lado."
+],
+"kortti": {
+"myy": "Joyas de asta de reno, llaveros y kuksas",
+"tekee": "Hace sus propias piezas de asta",
+"matka": "En el Pueblo de Papá Noel, junto a la línea del Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi y Äkäslompolo",
+"kappaleet": [
+"Si está de vacaciones de esquí, la tienda de kuksas más cercana es Wood Jewel. Las tazas y los demás objetos de madera vienen del taller de la empresa en Kolari. Pregunte aparte por el grabado del nombre, porque el que se ofrece gratis es el de la hoja del puukko, el cuchillo finlandés."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y piezas de asta de reno",
+"tekee": "Se hace en su propio taller de Kolari",
+"matka": "En la calle peatonal del centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Pueblo de Papá Noel",
+"kappaleet": [
+"La kuksa corriente de recuerdo la encontrará en la Casa de Regalos de Papá Noel. Pregunte si la taza está aceitada o barnizada, porque el tratamiento con café es para madera sin tratar."
+],
+"kortti": {
+"myy": "Recuerdos, cuchillos, kuksas y artículos de cuero",
+"tekee": "En parte productos propios, en parte de otros",
+"matka": "En la Casa de Regalos de Papá Noel, en medio del pueblo",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si el viaje a Laponia ya ha terminado, puede ver kuksas y otros objetos de madera en la [sección de artesanía de Lapland Gifts](https://laplandgifts.com/es/handicrafts/).",
+"ankkuri": "sección de artesanía de Lapland Gifts",
+"osoite": "https://laplandgifts.com/es/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué se puede beber en una kuksa?",
+"vastaus": "Empiece con café. Cuando la taza lleve un mes de uso, podrá beber en ella cualquier cosa, según el artesano que da estos consejos."
+},
+{
+"id": "k2",
+"kysymys": "¿Hay que lavar la kuksa?",
+"vastaus": "Con detergente, no. El artesano no la lavaría nunca y solo enjuaga la taza después de una sopa."
+},
+{
+"id": "k3",
+"kysymys": "¿Cómo se trata una kuksa con café?",
+"vastaus": "Primero se deja café en la taza durante dos minutos y se tira. Tras un par de horas de secado, se frotan las paredes con posos de café calientes hasta que estén secos."
+},
+{
+"id": "k4",
+"kysymys": "¿De qué madera se hace la kuksa?",
+"vastaus": "De nudo de abedul o de abedul rizado. En Rovaniemi, Lauri Handicrafts hace tazas de los dos tipos, así que puede ver la diferencia en la tienda."
+},
+{
+"id": "k5",
+"kysymys": "¿Dónde comprar una kuksa con mi nombre?",
+"vastaus": "En Rovaniemi. Lauri Handicrafts graba el nombre y Rovaniemi Souvenirs Shop lo marca a fuego en la madera, en los dos casos gratis."
+}
+]
+}

@@ -1,0 +1,130 @@
+{
+"title": "Caneca kuksa, preparo, cuidados e onde comprar na Lapônia",
+"kuvaus": "Como preparar uma kuksa nova com café, por que não lavar a caneca de madeira com detergente e onde comprar uma com o seu nome na Lapônia.",
+"h1": "Kuksa, a caneca de madeira que melhora com o uso",
+"johdanto": "A kuksa nova tem gosto de sal no começo, e muitas racham por causa de um conselho errado. Aqui você encontra as instruções de quem faz kuksas para preparar e conservar a caneca, e quatro lojas da Lapônia onde comprar a sua. As instruções são de Lasse Laulainen, que fazia kuksas havia quase 30 anos quando deu entrevista à Yle, a rádio e TV pública da Finlândia.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "O preparo é com café",
+"luettelo": [
+"Despeje café na caneca e deixe por dois minutos. Não beba, porque o café está tirando o sal da madeira.",
+"Jogue o café fora e deixe a caneca secar por umas duas horas.",
+"Pegue do filtro uma colher de sopa de borra de café morna e molhada. Esfregue com força nas paredes da caneca, com o polegar, até a borra secar."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"A gordura do café penetra na madeira e deixa na superfície uma película que repele a água. Depois disso, a kuksa não absorve o gosto da bebida nem racha com tanta facilidade. Se a caneca veio com instruções próprias, siga o que elas dizem, porque nem toda kuksa foi tratada do mesmo jeito."
+]
+},
+{
+"id": "virheet",
+"h2": "Três jeitos de estragar uma kuksa",
+"kappaleet": [
+"O primeiro é encher a caneca nova com bebida destilada. O conselho ainda circula até nas lojas, mas, segundo Laulainen, o destilado atravessa a madeira, e a próxima bebida quente ou fria pode rachar a caneca. O segundo é o detergente, que penetra na madeira e aparece no gosto do café seguinte. O terceiro é a caneca envernizada, que para Laulainen é um enfeite e nem chega a ser kuksa. No dia a dia, basta beber e deixar a caneca secar. Depois de uma sopa de ervilha, até Laulainen enxágua a sua."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Como saber o que você está comprando",
+"kappaleet": [
+"Na Lapônia, a kuksa é feita de nó de bétula ou de bétula de veio ondulado. O lado de fora de uma caneca fervida tem gosto de sal, porque a madeira foi fervida em água salgada. Na mesma prateleira pode haver uma Kupilka, que parece uma kuksa, mas é de fibra de madeira e plástico. Ela pode ir à lava-louças e é boa para levar em um passeio com crianças, mas é feita na Carélia do Norte, não na Lapônia."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Onde comprar uma kuksa",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Na Lauri, você vê lado a lado canecas de nó de bétula e de bétula de veio ondulado, com alças para um ou dois dedos, e uma kuksa pequena, do tamanho de uma dose. Algumas são enfeitadas com chifre de rena. Na loja online, os preços vão de cerca de 30 a 130 euros, com a gravação do nome incluída."
+],
+"kortti": {
+"myy": "Facas, kuksas e joias de chifre de rena",
+"tekee": "Faz as peças na própria oficina",
+"matka": "Perto do centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Vila do Papai Noel",
+"kappaleet": [
+"Aqui o nome é gravado a fogo na madeira durante a visita, sem cobrança. É uma boa parada quando cada um da família quer a própria caneca e o Papai Noel espera ali ao lado."
+],
+"kortti": {
+"myy": "Joias de chifre de rena, chaveiros e kuksas",
+"tekee": "Faz as próprias peças de chifre",
+"matka": "Na Vila do Papai Noel, junto à linha do Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi e Äkäslompolo",
+"kappaleet": [
+"Para quem está em férias de esqui, a loja de kuksas mais próxima é a Wood Jewel. As canecas e outras peças de madeira vêm da oficina da empresa, em Kolari. Pergunte à parte sobre a gravação do nome na kuksa, porque a promessa de gravação grátis vale para a lâmina das facas."
+],
+"kortti": {
+"myy": "Facas, kuksas e peças de chifre de rena",
+"tekee": "Faz as peças na própria oficina, em Kolari",
+"matka": "No calçadão do centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Vila do Papai Noel",
+"kappaleet": [
+"Na Casa de Presentes do Papai Noel você encontra a kuksa comum, de lembrança. Pergunte se a caneca recebeu óleo ou verniz, porque o preparo com café é para madeira sem tratamento."
+],
+"kortti": {
+"myy": "Lembranças, facas, kuksas e artigos de couro",
+"tekee": "Parte é própria, parte é de outros fabricantes",
+"matka": "Na Casa de Presentes do Papai Noel, no meio da vila",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Se a viagem à Lapônia já acabou, você pode ver kuksas e outras peças de madeira na [seção de artesanato do Lapland Gifts](https://laplandgifts.com/br/handicrafts/).",
+"ankkuri": "seção de artesanato do Lapland Gifts",
+"osoite": "https://laplandgifts.com/br/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "O que dá para beber na kuksa?",
+"vastaus": "Comece pelo café. Quando a caneca já tiver um mês de uso, dá para beber qualquer coisa nela, diz Lasse Laulainen, que faz kuksas."
+},
+{
+"id": "k2",
+"kysymys": "Precisa lavar a kuksa?",
+"vastaus": "Com detergente, não. Lasse Laulainen, que faz kuksas, nem lavaria a caneca e só enxágua a sua depois de sopa."
+},
+{
+"id": "k3",
+"kysymys": "Como tratar a kuksa com café?",
+"vastaus": "Primeiro, deixe o café na caneca por dois minutos e jogue fora. Depois de umas duas horas secando, esfregue borra de café morna nas paredes até a borra secar."
+},
+{
+"id": "k4",
+"kysymys": "De que madeira é feita a kuksa?",
+"vastaus": "De nó de bétula ou de bétula de veio ondulado. Em Rovaniemi, a Lauri Handicrafts faz canecas dos dois tipos, então você pode ver a diferença na loja."
+},
+{
+"id": "k5",
+"kysymys": "Onde comprar uma kuksa com meu nome?",
+"vastaus": "Em Rovaniemi. A Lauri Handicrafts grava o nome na caneca, e a Rovaniemi Souvenirs Shop grava a fogo na madeira, as duas de graça."
+}
+]
+}

@@ -1,0 +1,106 @@
+{
+"title": "Finsk kniv från Lappland, så väljer och köper du en puukko",
+"kuvaus": "Skillnaden mellan puukko och leuku, gratis namngravyr, tre knivtillverkare i Lappland och hur du packar en finsk kniv när du flyger.",
+"h1": "Puukko från Lappland, present och verktyg",
+"johdanto": "En bra puukko, alltså en finsk kniv, är en present som fortfarande används om tio år. Vi berättar när du behöver en puukko och när du behöver en leuku, var du får namnet på bladet gratis och hur kniven reser hem. Som säljare har vi valt tre knivmärken från Lappland.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko eller leuku",
+"kappaleet": [
+"Med en puukko täljer man. Den är liten och exakt och har ett tunt blad, och med den gör du både tändspån och en korvpinne. Leukun är renskötarnas stora kniv i Lappland och används mer som en yxa, alltså för att kvista och stycka kött. Eggen är slipad i en brantare vinkel, så den passar dåligt för finare täljning. Därför har renskötaren av tradition haft båda i bältet. Den lilla souvenirleukun hamnar mitt emellan, för den är för lätt att hugga med och för bred att tälja med. Köper du en enda kniv och inte bor i skogen, välj en puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Känn på kniven innan du väljer",
+"kappaleet": [
+"Grip om skaftet som om du skulle börja arbeta. Alla fingrar ska få plats på det. Dra kniven ur slidan och skjut in den igen, för den ska sitta stadigt där. Silversmeden på Samekki berättar att en samisk kniv görs så att den snäpper fast i slidan, eftersom det vore en stor förlust att tappa bort den i vildmarken. I Lappland ser du skaft av masurbjörk och renhorn, och ingen bit ser likadan ut som en annan."
+]
+},
+{
+"id": "tekijat",
+"h2": "Tre tillverkare i Lappland",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Hit går du när du vill se var din kniv blir till. Puukkoknivarna och fällknivarna görs i den egna verkstaden, som du kan besöka på vardagar. Fällkniven är den enklaste presenten, för den får plats i fickan. De graverade mästarknivarna kostar omkring 700 euro i webbutiken och är mer för samlaren än för fiskaren."
+],
+"kortti": {
+"myy": "Knivar, kuksor och smycken av renhorn",
+"tekee": "Tillverkar själv i egen verkstad",
+"matka": "Nära centrum i Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo och Levi",
+"kappaleet": [
+"En brukskniv till rimligt pris är Wood Jewels styrka. Företaget säger att knivarna i första hand är formgivna för att användas, och av huvudprodukten görs omkring 50 000 stycken om året. Ett namn på bladet kostar inget extra. Själva verkstaden ligger i Kolari, men butikerna i [Levi](/sv/levi/) och [Äkäslompolo](/sv/yllas/) ligger närmare för de flesta."
+],
+"kortti": {
+"myy": "Knivar, kuksor och hornslöjd",
+"tekee": "Tillverkar själv i verkstaden i Kolari",
+"matka": "På gågatan i centrala Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi och polcirkeln",
+"kappaleet": [
+"Marttiini har puukkoknivar, leukuknivar, filéknivar och knivslipar under samma tak. I butikerna finns också andrasortering, så be att få se den och bedöm felet själv. Gravyren ingår i priset i alla märkets egna butiker."
+],
+"kortti": {
+"myy": "Puukko-, leuku- och köksknivar",
+"tekee": "Eget knivmärke, ingen verkstad i butiken",
+"matka": "I centrala Rovaniemi och i Santa Claus Village",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "På flyget ska kniven i incheckat bagage",
+"kappaleet": [
+"Finavia, som driver Finlands flygplatser, uppmanar resenärer att packa alla knivar i det incheckade bagaget. Flyger du med bara handbagage kan du alltså inte ta med dig någon puukko. Be då butiken skicka den. Alla tre tillverkare skickar beställningar utanför Finland, men länder och avgifter varierar. Kontrollera också ditt eget lands regler för att bära kniv innan du stoppar den i fickan där hemma."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Du kan också jämföra Marttiinis modeller i lugn och ro hos [Lapland Gifts](https://laplandgifts.com/sv/brand/marttiini/) före resan.",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/sv/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vad används en puukko till?",
+"vastaus": "Till att tälja, laga mat ute, rensa fisk och allt smått som kräver ett kort och vasst blad."
+},
+{
+"id": "k2",
+"kysymys": "Vad är skillnaden mellan en puukko och en leuku?",
+"vastaus": "Storleken och arbetet. En puukko är en liten täljkniv. En leuku är stor och bred, och med den hugger man grenar och styckar kött."
+},
+{
+"id": "k3",
+"kysymys": "Får jag ta med en puukko på flyget?",
+"vastaus": "Inte i kabinen. Packa den i det incheckade bagaget med slidan på."
+},
+{
+"id": "k4",
+"kysymys": "Var får jag en puukko med mitt namn på?",
+"vastaus": "Wood Jewel och Marttiini graverar ett namn på bladet gratis när du köper. Räkna med lite extra tid om det är mycket folk i butiken."
+}
+]
+}

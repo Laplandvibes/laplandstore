@@ -1,0 +1,130 @@
+{
+"title": "Kuksabeker in gebruik nemen, onderhouden en kopen in Lapland",
+"kuvaus": "Hoe u een nieuwe kuksa met koffie in gebruik neemt, waarom afwasmiddel niet mag en waar u in Lapland een houten kuksabeker met uw naam erop koopt.",
+"h1": "De kuksa, een houten beker die beter wordt met gebruik",
+"johdanto": "Een nieuwe kuksa smaakt eerst naar zout, en veel bekers barsten door verkeerd advies. Op deze pagina krijgt u de aanwijzingen van een kuksamaker voor het eerste gebruik en het onderhoud, en vier winkels in Lapland waar u de beker kunt kopen. Het advies komt van Lasse Laulainen, die ten tijde van een interview met de Finse omroep Yle al bijna 30 jaar kuksa’s maakte.",
+"osiot": [
+{
+"id": "kayttoonotto",
+"h2": "In gebruik nemen met koffie",
+"luettelo": [
+"Giet koffie in de beker en laat die twee minuten staan. Drink deze koffie niet, want er komt nu zout uit het hout.",
+"Giet de koffie weg en laat de beker een paar uur drogen.",
+"Neem een eetlepel warm, nat koffiedik uit het filter. Wrijf het met uw duim stevig in de wanden, tot het koffiedik droog is."
+],
+"luettelo_tyyppi": "numeroitu",
+"kappaleet_luettelon_jalkeen": [
+"Het vet uit de koffie trekt in het hout en laat een laagje achter dat water afstoot. Daarna neemt de kuksa de smaak van dranken niet meer op en barst hij minder snel. Zat er een eigen gebruiksaanwijzing bij de beker, volg die dan, want niet elke kuksa is op dezelfde manier behandeld."
+]
+},
+{
+"id": "virheet",
+"h2": "Drie manieren om een kuksa te verpesten",
+"kappaleet": [
+"De eerste is een nieuwe beker vullen met sterkedrank. Dat advies hoort u zelfs in winkels nog, maar volgens Laulainen trekt sterkedrank dwars door het hout, en daarna kan een warme of koude drank de beker laten barsten. De tweede is afwasmiddel, dat in het hout trekt en in de volgende koffie terug te proeven is. De derde is een gelakte beker, en die is volgens Laulainen een siervoorwerp en helemaal geen kuksa. Als dagelijks onderhoud is het genoeg om de beker leeg te drinken en te laten drogen. Na erwtensoep spoelt ook Laulainen de beker om."
+]
+},
+{
+"id": "tunnistus",
+"h2": "Zo ziet u wat u koopt",
+"kappaleet": [
+"In Lapland wordt een kuksa gemaakt van berkenknoest of maserberkenhout. De buitenkant van een gekookte beker smaakt naar zout, omdat het hout in zout water is gekookt. Op dezelfde plank kan een Kupilka staan, die op een kuksa lijkt maar van houtvezel en kunststof is. Een Kupilka kan in de vaatwasser en is handig voor een kind op een tocht, maar wordt gemaakt in Noord-Karelië en niet in Lapland."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Waar u een kuksa koopt",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Bij Lauri ziet u bekers van berkenknoest en van maserberkenhout naast elkaar, met een oor voor één of twee vingers, en een kleine kuksa voor sterkedrank. Sommige zijn versierd met rendiergewei. De prijzen in de webwinkel lopen van zo’n 30 tot 130 euro, en een naam laten graveren is daarbij inbegrepen."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en sieraden van rendiergewei",
+"tekee": "Zelf gemaakt in de eigen werkplaats",
+"matka": "Vlak bij het centrum van Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Kerstmandorp",
+"kappaleet": [
+"Hier wordt uw naam tijdens uw bezoek in het hout gebrand, en dat kost niets. Een goede plek als het hele gezin een eigen beker wil en de Kerstman hiernaast wacht."
+],
+"kortti": {
+"myy": "Sieraden van gewei, sleutelhangers en kuksa’s",
+"tekee": "Maakt de producten van gewei zelf",
+"matka": "In het Kerstmandorp, naast de poolcirkellijn",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi en Äkäslompolo",
+"kappaleet": [
+"Bent u op skivakantie, dan is Wood Jewel de dichtstbijzijnde kuksawinkel. De bekers en het andere houtwerk komen uit de werkplaats van het bedrijf in Kolari. Vraag apart naar een gegraveerde naam, want gratis graveren belooft de winkel alleen voor het lemmet van een puukko, een Fins mes."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en producten van gewei",
+"tekee": "Zelf gemaakt in de werkplaats in Kolari",
+"matka": "Aan de voetgangersstraat in het centrum van Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop, Kerstmandorp",
+"kappaleet": [
+"Een gewone souvenirkuksa vindt u in het Cadeauhuis van de Kerstman. Vraag of de beker geolied of gelakt is, want de koffiebehandeling is bedoeld voor onbehandeld hout."
+],
+"kortti": {
+"myy": "Souvenirs, messen, kuksa’s en leerwerk",
+"tekee": "Deels eigen producten, deels van anderen",
+"matka": "In het Cadeauhuis van de Kerstman, midden in het dorp",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Is uw reis naar Lapland al voorbij? Kuksa’s en ander houtwerk kunt u bekijken bij het [handwerk van Lapland Gifts](https://laplandgifts.com/nl/handicrafts/).",
+"ankkuri": "handwerk van Lapland Gifts",
+"osoite": "https://laplandgifts.com/nl/handicrafts/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Wat kunt u uit een kuksa drinken?",
+"vastaus": "Begin met koffie. Als de beker een maand in gebruik is, kunt u er volgens de kuksamaker alles uit drinken."
+},
+{
+"id": "k2",
+"kysymys": "Moet ik een kuksa afwassen?",
+"vastaus": "Niet met afwasmiddel. De kuksamaker zou de beker helemaal niet wassen en spoelt hem alleen om na soep."
+},
+{
+"id": "k3",
+"kysymys": "Hoe behandel ik een nieuwe kuksa met koffie?",
+"vastaus": "Laat eerst koffie twee minuten in de beker staan en giet de koffie weg. Laat de beker een paar uur drogen en wrijf dan warm koffiedik in de wanden, tot het droog is."
+},
+{
+"id": "k4",
+"kysymys": "Van welk hout wordt een kuksa gemaakt?",
+"vastaus": "Van berkenknoest of maserberkenhout. Lauri Handicrafts in Rovaniemi maakt bekers van allebei, dus het verschil kunt u in de winkel bekijken."
+},
+{
+"id": "k5",
+"kysymys": "Waar koop ik een kuksabeker met mijn naam erop?",
+"vastaus": "In Rovaniemi. Lauri Handicrafts graveert de naam en Rovaniemi Souvenirs Shop brandt hem in het hout, allebei gratis."
+}
+]
+}

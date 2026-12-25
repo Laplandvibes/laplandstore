@@ -1,0 +1,126 @@
+{
+"title": "Butiker i Ylläs, i Äkäslompolo och Ylläsjärvi",
+"kuvaus": "Ylläs har två byar med varsina butiker. Här hittar du hantverk, en lampa av torrfura, mat till stugan och presenter utan att köra runt fjället i onödan.",
+"h1": "Butiker i Ylläs, by för by",
+"johdanto": "Kolla vilken by du bor i innan du ger dig ut och handlar. Äkäslompolo och Ylläsjärvi ligger på var sin sida av fjället, och de flesta hantverksbutikerna finns i Äkäslompolo. Här ser du vad som säljs i de båda byarna och när det är värt att ta sig till andra sidan.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Tunturintie i Äkäslompolo är shoppinggatan",
+"kappaleet": [
+"Tre adresser ligger längs samma väg, på nummer 6, 16 och 22. Du kan alltså parkera en gång och gå till resten."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"År 1970 började Maila Alatalo sälja eget hantverk, renhorn och renskinn på gården till sitt barndomshem i mars och april. Två år senare flyttades ett hus till platsen, och i dag är det andra generationen som driver butiken. Den kallar sig själv störst i sitt slag i Ylläs. Här hittar du föremål av torrfura, ben, horn och glas, vart och ett gjort i ett enda exemplar, eller vantar och tofflor redan till samma kväll. Butiken ligger vid korsningen i byn."
+],
+"kortti": {
+"myy": "Slöjd i trä, horn och läder, smycken och stickat",
+"tekee": "Mest andras hantverk",
+"matka": "Vid vägkorsningen i Äkäslompolo",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"En kniv som du köper här har inte rest långt. Den tillverkas i verkstaden i Kolari, alltså i samma kommun som Äkäslompolo. Företaget gör omkring 50 000 finska puukkoknivar om året och graverar ett namn på bladet gratis. Kommer du via Kolari med tåg eller bil finns det en butik till nära verkstaden, på Jokijalantie."
+],
+"kortti": {
+"myy": "Knivar, kuksor och hornslöjd",
+"tekee": "Tillverkar själv i verkstaden i Kolari",
+"matka": "I byn Äkäslompolo",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"En del av det mest egensinniga hantverket i Ylläs visas på ett kafé. Vesa Kaulanen från Äkäslompolo gör bordslampor, vägglampor och ljusstakar av kelo, tall som torkat och grånat stående, och av renhorn. Ibland har en bäver hjälpt till med virket. En lampa eller en namnskylt till stugan kan du beställa efter egna mått. Försäljningsutställningen finns på Cafe & Kitchen Well. Ring innan du kör långt, för bara det som är färdigt just nu visas."
+],
+"kortti": {
+"myy": "Lampor och ljusstakar av torrfura och renhorn",
+"tekee": "Tillverkar själv i Äkäslompolo",
+"matka": "Visas på ett kafé i byn Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "Matinköp och Alko på samma gång",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa på Sannanrannantie är byns mittpunkt. Förutom matvaror finns här produkter från lokala småproducenter, en ostdisk, en avdelning med Lapplandsprodukter och Kota Bistro med 25 platser. Alko, den statliga alkoholbutiken, ligger i samma hus, och i entrén finns turistinformation. Är det bytesdag och bråttom kan du fylla varukorgen på nätet i förväg och bara hämta den."
+],
+"kortti": {
+"myy": "Mat, delikatesser från småproducenter och souvenirer",
+"tekee": "Säljer andra tillverkares produkter",
+"matka": "I centrala Äkäslompolo",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "På Ylläsjärvisidan",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"Bor du i Ylläsjärvi behöver du inte åka runt fjället för presenternas skull. Ylläspuoti säljer souvenirer och hantverk vid sjön, på Tirroniementie 2, och här finns också UniKelos lampor. Varorna är gjorda av andra. Byns mataffär är K-Market Eelin kauppa, och på skidanläggningen finns en mindre butik."
+],
+"kortti": {
+"myy": "Souvenirer och hantverk",
+"tekee": "Säljer andras arbeten",
+"matka": "I byn Ylläsjärvi",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "Mellan byarna utan bil",
+"kappaleet": [
+"Skidbussen går från Äkäslompolo och Ylläsjärvi till fjället och vidare till andra sidan. Kolla tidtabellen innan du åker iväg för att handla."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Uppgifter om skidbussen, flygbussen och bussen till tåget i Kolari hittar du i [transportguiden för Ylläs](https://laplandtransport.com/sv/city/yllas/).",
+"ankkuri": "transportguiden för Ylläs",
+"osoite": "https://laplandtransport.com/sv/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vilka mataffärer finns i Ylläs?",
+"vastaus": "I Äkäslompolo finns K-Market Jounin Kauppa och i byn Ylläsjärvi K-Market Eelin kauppa. Dessutom finns en mindre mataffär på skidanläggningen i Ylläsjärvi."
+},
+{
+"id": "k2",
+"kysymys": "Vad säljer Jounin Kauppa?",
+"vastaus": "Mat, specialostar, delikatesser från småproducenter, Lapplandsprodukter, souvenirer, kläder och hushållsvaror. På Kota Bistro kan du äta."
+},
+{
+"id": "k3",
+"kysymys": "Finns det något Alko i Ylläs?",
+"vastaus": "Ja, i Äkäslompolo, i samma hus som K-Market Jounin Kauppa."
+}
+]
+}

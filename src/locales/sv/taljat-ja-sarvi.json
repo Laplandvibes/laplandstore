@@ -1,0 +1,175 @@
+{
+"title": "Renskinn och renhorn, skötsel och butiker i Lappland",
+"kuvaus": "Varför ett renskinn fäller hår, hur du dammsuger det och var i Lappland du köper ett renskinn eller ett smycke av renhorn direkt av den som har gjort det.",
+"h1": "Renskinn och renhorn från Lappland",
+"johdanto": "Renens hår är ihåligt, och därför värmer skinnet men fäller också hår. När du vet var skinnet passar och hur du dammsuger det, håller en renfäll i många år. Längre ner på sidan hittar du dem som arbetar med renhorn, om du vill ha en liten och lätt present.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Var skinnet kommer ifrån",
+"kappaleet": [
+"Renskinn är en biprodukt från köttproduktionen. Finska public service-bolaget Yle har rapporterat att tiotusentals skinn en höst blev avfall när ingen ville köpa dem. Renar föds alltså inte upp för skinnens skull."
+]
+},
+{
+"id": "karva",
+"h2": "Det fäller hår, och det är normalt",
+"kappaleet": [
+"Pokka i Rovaniemi har berett renskinn sedan 1969 och säger samma sak som alla ägare märker. Det ihåliga håret går lätt av, så ett nytt skinn fäller i några månader. Sedan avtar det, men helt slutar det aldrig. Mörka byxor och ett renskinn på stolen är alltså ingen bra kombination."
+]
+},
+{
+"id": "hoito",
+"h2": "Så håller sig skinnet fint",
+"luettelo": [
+"Dammsug medhårs med borstmunstycke och på lägsta effekt.",
+"Förvara skinnet svalt och torrt, inte i direkt solljus.",
+"Låt inte tunga möbler stå på det.",
+"Vänd på skinnet då och då om det ligger på golvet.",
+"Se till att hunden eller katten inte kommer åt att dra i håret."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Skinnet mår bäst av att ligga plant, för då belastas huden inte i onödan. Många hänger ändå upp det på väggen, och det går också bra."
+]
+},
+{
+"id": "taljat",
+"h2": "Här kan du köpa renskinn",
+"kappaleet": [
+"Pokkas fabrik i Rovaniemi har ingen butik, så det är ingen idé att åka dit. Renskinn säljs i souvenirbutikerna."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"Den enklaste adressen i centrum, för butiken ligger i Sampokeskus vid det centrala torget. Köp skinnet sist på dagen, så slipper du bära runt på rullen."
+],
+"kortti": {
+"myy": "Presenter, kort, renskinn och Muminprodukter",
+"tekee": "Säljer andra tillverkares produkter",
+"matka": "I Sampokeskus vid Rovaniemis centrala torg",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa Claus Village",
+"kappaleet": [
+"I Santa Claus Village säljs renskinn i butiken i Christmas House, granne med gosedjuren. Bussen stannar vid dörren, vilket underlättar med ett stort paket."
+],
+"kortti": {
+"myy": "Gosedjur, renskinn och polcirkelcertifikat",
+"tekee": "Säljer andra tillverkares produkter",
+"matka": "I Santa Claus Village, vid busshållplatsen",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"I Levi finns renskinnen hos Wood Jewel, som också säljer små sittunderlag av renskinn. På ett sådant sitter du varmt i vindskyddet eller när du tar paus i skidspåret, och det får plats i ryggsäcken."
+],
+"kortti": {
+"myy": "Knivar, kuksor och hornslöjd",
+"tekee": "Tillverkar själv i verkstaden i Kolari",
+"matka": "På gågatan i centrala Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Renhorn är en lätt present",
+"kappaleet": [
+"Av horn görs knappar, hängen, nyckelringar och knivskaft. Köper du av den som har gjort dem får du fråga om allt."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Santa Claus Village",
+"kappaleet": [
+"Bland Markku Valkamas nyckelringar finns till och med stjärntecken. Behöver du små presenter till åtta kollegor löser du det här, och alla får sitt eget namn."
+],
+"kortti": {
+"myy": "Smycken av renhorn, nyckelringar och kuksor",
+"tekee": "Tillverkar sin egen hornslöjd",
+"matka": "I Santa Claus Village, intill polcirkelns linje",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauris smycken görs bara av renhorn från Lappland. Här finns också knappar, nålar och ett graverat plektrum till gitarristen."
+],
+"kortti": {
+"myy": "Knivar, kuksor och smycken av renhorn",
+"tekee": "Tillverkar själv i egen verkstad",
+"matka": "Nära centrum i Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"I silververkstaden i Hetta möter hornet silvret. Verkstaden gör hängen och pins, och du kan be om ett eget mönster eller en egen text."
+],
+"kortti": {
+"myy": "Silversmycken, hängen av renhorn och lokalt stickat",
+"tekee": "Tillverkar sina egna smycken",
+"matka": "I byn Hetta i Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"Det största hornarbetet du hittar på de här sidorna är en ljuskrona. Den får knappast plats i väskan, så fråga om frakt innan du blir förälskad."
+],
+"kortti": {
+"myy": "Lampor och ljusstakar av torrfura och renhorn",
+"tekee": "Tillverkar själv i Äkäslompolo",
+"matka": "Visas på ett kafé i byn Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Renköttet är själva anledningen till att skinnen finns. Receptet på renskav hittar du på [Lapland Food](https://laplandfood.com/sv/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/sv/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Är det etiskt att köpa renskinn?",
+"vastaus": "Renskinn är en biprodukt från köttproduktionen, och en del skinn har aldrig kommit till användning. När du köper ett ger du värde åt ett material som annars kan bli avfall. Undviker du animaliska produkter helt är en biprodukt också en animalisk produkt."
+},
+{
+"id": "k2",
+"kysymys": "Hur länge håller ett renskinn?",
+"vastaus": "Enligt Pokka kan ett väl skött skinn hålla i generationer. Hantera det varsamt, för det ihåliga håret går lätt av."
+},
+{
+"id": "k3",
+"kysymys": "Kan man använda ett renskinn utomhus?",
+"vastaus": "Som sittunderlag på utflykten går det bra. Lämna det inte ute, för skinnet ska förvaras torrt och skyddat från solen."
+}
+]
+}

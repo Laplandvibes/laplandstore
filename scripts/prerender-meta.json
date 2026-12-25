@@ -49,54 +49,554 @@
       "description": "Handplockade butiker i Lappland, från Rovaniemi till Inari, med hantverk, smycken, renhorn, keramik och delikatesser. Vissa skickar hem till dig."
     }
   },
-  "/cookie-policy": {
+  "/rovaniemi/": {
     "en": {
-      "title": "Cookie Policy",
-      "description": "Which cookies LaplandStore (LaPeso Oy) uses and why: Consent Mode v2, Google Analytics 4 and affiliate attribution, and how to manage your choices."
+      "title": "Rovaniemi shopping, from malls to craft workshops",
+      "description": "Where to buy a knife from the workshop, a reindeer leather bag from its maker or the winter clothes you forgot. Nine places to shop in Rovaniemi."
     },
     "fi": {
-      "title": "Evästekäytäntö",
-      "description": "Mitä evästeitä LaplandStore (LaPeso Oy) käyttää ja miksi: Consent Mode v2, Google Analytics 4 ja affiliate-seuranta, sekä miten hallitset valintojasi."
+      "title": "Rovaniemen kaupat, kauppakeskukset ja käsityöpajat",
+      "description": "Mistä Rovaniemeltä saa puukon suoraan pajasta, poronnahkalaukun tekijältään, lapaslangat tai unohtuneet talvivaatteet. Yhdeksän ostospaikkaa."
     },
     "de": {
-      "title": "Cookie-Richtlinie",
-      "description": "Welche Cookies LaplandStore (LaPeso Oy) verwendet und warum: Consent Mode v2, Google Analytics 4 und Affiliate-Zuordnung. So verwalten Sie Ihre Auswahl."
+      "title": "Shopping in Rovaniemi, vom Center bis zur Werkstatt",
+      "description": "Wo Sie ein Messer aus der Werkstatt, eine Tasche aus Rentierleder oder vergessene Winterkleidung kaufen. Neun Adressen zum Einkaufen in Rovaniemi."
     },
     "ja": {
-      "title": "クッキーポリシー",
-      "description": "LaplandStore（LaPeso Oy）が使用するクッキーとその目的：Consent Mode v2、Google Analytics 4、アフィリエイト計測、および設定の管理方法。"
+      "title": "ロヴァニエミのお土産と買い物、商業施設から工房まで",
+      "description": "ロヴァニエミで、工房直売のプーッコナイフ、作り手から買うトナカイ革のバッグ、ミトン用の毛糸、忘れてきた冬服はどこで買えるのか。買い物スポット9か所を紹介します。"
     },
     "es": {
-      "title": "Política de cookies y consentimiento",
-      "description": "Qué cookies usa LaplandStore (LaPeso Oy) y por qué: Consent Mode v2, Google Analytics 4 y atribución de afiliados, y cómo gestionar sus preferencias."
+      "title": "Qué comprar en Rovaniemi, centros comerciales y talleres",
+      "description": "Dónde comprar en Rovaniemi un puukko en el mismo taller, un bolso de cuero de reno a quien lo hace, lana para tejer y ropa de invierno. Nueve direcciones."
     },
     "pt-BR": {
-      "title": "Política de cookies",
-      "description": "Quais cookies a LaplandStore (LaPeso Oy) usa e por quê: Consent Mode v2, Google Analytics 4 e atribuição de afiliados, e como gerenciar suas escolhas."
+      "title": "Compras em Rovaniemi, dos shoppings às oficinas de artesanato",
+      "description": "Onde comprar faca direto da oficina, bolsa de couro de rena com quem faz, lã para tricotar luvas ou roupas de inverno que faltaram. Nove lugares em Rovaniemi."
     },
     "zh-CN": {
-      "title": "Cookie 政策",
-      "description": "LaplandStore（LaPeso Oy）使用哪些 Cookie 及其原因：Consent Mode v2、Google Analytics 4 和联盟归因，以及如何管理您的选择。"
+      "title": "在罗瓦涅米购物，从购物中心到手工坊",
+      "description": "在罗瓦涅米，芬兰小刀可以直接在工坊买，驯鹿皮革包可以向制作者买，织手套的毛线和忘带的冬衣也都有地方买。本页介绍九个购物地点。"
     },
     "ko": {
-      "title": "쿠키 정책",
-      "description": "LaplandStore(LaPeso Oy)가 사용하는 쿠키와 이유: Consent Mode v2, Google Analytics 4, 제휴 어트리뷰션, 그리고 설정을 관리하는 방법."
+      "title": "로바니에미 쇼핑, 쇼핑센터부터 수공예 공방까지",
+      "description": "로바니에미 쇼핑 안내입니다. 공방에서 바로 사는 푸코 나이프, 만든 사람에게 사는 순록 가죽 가방, 장갑 뜨는 털실, 깜빡한 겨울옷까지 살 수 있는 아홉 곳을 소개합니다."
     },
     "fr": {
-      "title": "Politique relative aux cookies",
-      "description": "Quels cookies LaplandStore (LaPeso Oy) utilise et pourquoi : Consent Mode v2, Google Analytics 4 et attribution d'affiliation, et comment gérer vos choix."
+      "title": "Shopping à Rovaniemi, des centres aux ateliers",
+      "description": "Où acheter un couteau à l’atelier, un sac en cuir de renne ou les vêtements d’hiver oubliés. Neuf adresses pour faire vos achats à Rovaniemi."
     },
     "it": {
-      "title": "Politica sui cookie",
-      "description": "Quali cookie usa LaplandStore (LaPeso Oy) e perché: Consent Mode v2, Google Analytics 4 e attribuzione di affiliazione, e come gestire le Sue scelte."
+      "title": "Shopping a Rovaniemi, dai centri ai laboratori",
+      "description": "Dove comprare un coltello in laboratorio, una borsa in pelle di renna o i vestiti invernali dimenticati. Nove indirizzi per gli acquisti a Rovaniemi."
     },
     "nl": {
-      "title": "Cookiebeleid",
-      "description": "Welke cookies LaplandStore (LaPeso Oy) gebruikt en waarom: Consent Mode v2, Google Analytics 4 en affiliate-attributie, en hoe u uw keuzes beheert."
+      "title": "Winkels in Rovaniemi, van winkelcentrum tot werkplaats",
+      "description": "Winkels in Rovaniemi voor een puukkomes uit de werkplaats, een rendierleren tas van de maker, garen voor wanten of vergeten winterkleding. Negen adressen."
     },
     "sv": {
-      "title": "Cookiepolicy",
-      "description": "Vilka cookies LaplandStore (LaPeso Oy) använder och varför: Consent Mode v2, Google Analytics 4 och partnerattribution, och hur du hanterar dina val."
+      "title": "Shopping i Rovaniemi, från köpcentrum till verkstäder",
+      "description": "Köp en kniv direkt från verkstaden, en renlädersväska av hantverkaren, garn till vantar eller vinterkläderna du glömde. Nio ställen för shopping i Rovaniemi."
+    }
+  },
+  "/santa-claus-village/": {
+    "en": {
+      "title": "Santa Claus Village shops and what to buy in them",
+      "description": "Which Santa Claus Village shops engrave names for free, who makes their own products and where to get an Arctic Circle certificate. Six shops, one walk."
+    },
+    "fi": {
+      "title": "Joulupukin Pajakylän kaupat ja mitä niistä kannattaa ostaa",
+      "description": "Missä Pajakylän kaupassa nimi kaiverretaan ilmaiseksi, kuka tekee tuotteensa itse ja mistä saa napapiiritodistuksen. Kuusi kauppaa ja ohje perille."
+    },
+    "de": {
+      "title": "Weihnachtsmanndorf, die Shops und was sich lohnt",
+      "description": "Welche Shops im Weihnachtsmanndorf Namen kostenlos gravieren, wer selbst herstellt und wo es die Polarkreis-Urkunde gibt. Sechs Läden, ein Spaziergang."
+    },
+    "ja": {
+      "title": "サンタクロース村のお土産、どの店で何を買うか",
+      "description": "無料で名前を彫ってくれる店、商品を自ら作る店、北極圏到達証明書を買える店はどこか。サンタクロース村のお店6軒と、村への行き方をご案内します。"
+    },
+    "es": {
+      "title": "Tiendas del Pueblo de Papá Noel y qué comprar en ellas",
+      "description": "Qué tiendas del Pueblo de Papá Noel graban nombres gratis, quién hace sus productos y dónde hay certificados del Círculo Polar. Seis tiendas y cómo llegar."
+    },
+    "pt-BR": {
+      "title": "Lojas da Vila do Papai Noel e o que comprar em cada uma",
+      "description": "Quais lojas da Vila do Papai Noel gravam nomes de graça, quem faz as próprias peças e onde pegar o certificado do Círculo Polar. Seis lojas e como chegar."
+    },
+    "zh-CN": {
+      "title": "圣诞老人村有哪些商店，值得买什么",
+      "description": "圣诞老人村里，哪几家店可以免费刻名字，哪家的东西是自己做的，北极圈证书又在哪里买？本页介绍六家商店，并说明怎么过去。"
+    },
+    "ko": {
+      "title": "산타클로스 마을 상점과 사 올 만한 선물",
+      "description": "산타클로스 마을에서 이름을 무료로 새겨 주는 상점, 제품을 직접 만드는 상점, 북극권 통과 증명서를 받는 곳을 알려 드립니다. 상점 여섯 곳과 찾아가는 길 안내입니다."
+    },
+    "fr": {
+      "title": "Village du Père Noël, les boutiques et quoi acheter",
+      "description": "Quelles boutiques du Village du Père Noël gravent un nom gratuitement, qui fabrique ses produits et où trouver le certificat du cercle polaire."
+    },
+    "it": {
+      "title": "Villaggio di Babbo Natale, i negozi e cosa comprare",
+      "description": "Quali negozi del Villaggio di Babbo Natale incidono i nomi gratis, chi produce in proprio e dove si trova il certificato del Circolo Polare."
+    },
+    "nl": {
+      "title": "Winkels in het Kerstmandorp en wat u er kunt kopen",
+      "description": "Welke winkels in het Kerstmandorp graveren gratis een naam, wie maakt zelf en waar krijgt u een poolcirkelcertificaat? Zes winkels en hoe u er komt."
+    },
+    "sv": {
+      "title": "Butikerna i Santa Claus Village och vad du ska köpa där",
+      "description": "Vilka butiker i Santa Claus Village som graverar namn gratis, vem som tillverkar själv och var du får ett polcirkelcertifikat. Sex butiker och vägen dit."
+    }
+  },
+  "/levi/": {
+    "en": {
+      "title": "Shops in Levi for souvenirs, clothes and groceries",
+      "description": "Where in Levi to find a warm coat, an engraved gift, groceries for the cabin and a place to leave your bags on the last day. Five shops in the village."
+    },
+    "fi": {
+      "title": "Levin kaupat, tuliaiset ja ruokaostokset",
+      "description": "Mistä Leviltä saa lämpimän takin, tuliaisen nimikaiverruksella, ruokaa mökille ja säilytyspaikan laukuille lähtöpäivänä. Viisi liikettä keskustasta."
+    },
+    "de": {
+      "title": "Shops in Levi für Souvenirs, Kleidung und Lebensmittel",
+      "description": "Wo Sie in Levi eine warme Jacke, ein graviertes Geschenk, Lebensmittel für die Hütte und einen Platz für das Gepäck am letzten Tag finden."
+    },
+    "ja": {
+      "title": "レヴィのお店、お土産から服、食料品まで",
+      "description": "レヴィで暖かいコート、名前入りのお土産、コテージ用の食料品はどこで買えるのか。出発日に荷物を預けられる場所も含めて、中心部のお店5軒を紹介します。"
+    },
+    "es": {
+      "title": "Tiendas en Levi para recuerdos, ropa y comida",
+      "description": "Dónde comprar en Levi ropa de abrigo, un regalo con nombre grabado y comida para la cabaña, y dónde dejar las maletas el último día. Cinco tiendas del centro."
+    },
+    "pt-BR": {
+      "title": "Lojas em Levi para lembranças, roupas e mercado",
+      "description": "Onde achar em Levi um casaco quente, um presente com nome gravado, comida para o chalé e um lugar para as malas no último dia. Cinco lojas no centro."
+    },
+    "zh-CN": {
+      "title": "莱维购物，纪念品、服装和食品超市",
+      "description": "在莱维，去哪里买保暖外套、可以刻名字的礼物和度假木屋要备的食材，离开那天行李又寄存在哪里？本页介绍中心区的五家店。"
+    },
+    "ko": {
+      "title": "레비 쇼핑, 기념품부터 장보기까지",
+      "description": "레비에서 따뜻한 재킷, 이름을 새긴 선물, 숙소에서 먹을 식료품, 떠나는 날 짐 맡길 곳을 찾고 계신가요? 중심가의 상점 다섯 곳을 안내합니다."
+    },
+    "fr": {
+      "title": "Boutiques à Levi, souvenirs, vêtements et courses",
+      "description": "Où trouver à Levi un manteau chaud, un cadeau gravé, de quoi remplir le frigo du chalet et une consigne pour vos bagages le dernier jour."
+    },
+    "it": {
+      "title": "Negozi a Levi, souvenir, abbigliamento e spesa",
+      "description": "Dove trovare a Levi una giacca calda, un regalo inciso, la spesa per lo chalet e un posto in cui lasciare i bagagli l’ultimo giorno."
+    },
+    "nl": {
+      "title": "Winkels in Levi voor souvenirs, kleding en boodschappen",
+      "description": "Waar vindt u in Levi een warme jas, een cadeau met naam, boodschappen voor uw huisje en bagageopslag op de laatste dag? Vijf winkels in het centrum."
+    },
+    "sv": {
+      "title": "Butiker i Levi för presenter, kläder och matinköp",
+      "description": "Var i Levi du hittar en varm jacka, en present med namngravyr, mat till stugan och bagageförvaring på avresedagen. Fem butiker i centrum."
+    }
+  },
+  "/yllas/": {
+    "en": {
+      "title": "Ylläs shops in Äkäslompolo and Ylläsjärvi",
+      "description": "Ylläs has two villages, each with its own shops. Where to find handicrafts, a lamp made of old pine, groceries and gifts without driving round the fell."
+    },
+    "fi": {
+      "title": "Ylläksen kaupat Äkäslompolossa ja Ylläsjärvellä",
+      "description": "Ylläksellä on kaksi kylää ja kummallakin omat kauppansa. Mistä saat käsityöt, kelolampun, mökin ruoat ja tuliaiset ilman turhaa ajoa tunturin ympäri."
+    },
+    "de": {
+      "title": "Shops in Ylläs, Äkäslompolo und Ylläsjärvi",
+      "description": "Ylläs hat zwei Dörfer mit eigenen Geschäften. Wo Sie Kunsthandwerk, eine Lampe aus altem Kiefernholz und Lebensmittel finden, ohne das Fjell zu umrunden."
+    },
+    "ja": {
+      "title": "ユッラスのお店、アカスロンポロとユッラスヤルヴィ",
+      "description": "ユッラスには2つの村があり、それぞれにお店があります。フェルをぐるりと回らなくても、手工芸品、立ち枯れの松のランプ、コテージ用の食料品、お土産が買える場所を紹介します。"
+    },
+    "es": {
+      "title": "Tiendas de Ylläs en Äkäslompolo y Ylläsjärvi",
+      "description": "Ylläs tiene dos pueblos y cada uno sus propias tiendas. Dónde comprar artesanía, una lámpara de pino viejo, comida y regalos sin rodear el fell en balde."
+    },
+    "pt-BR": {
+      "title": "Lojas em Ylläs, nas vilas de Äkäslompolo e Ylläsjärvi",
+      "description": "Ylläs tem duas vilas, cada uma com as próprias lojas. Onde achar artesanato, luminária de pinho kelo, comida e lembranças sem dar a volta no fell à toa."
+    },
+    "zh-CN": {
+      "title": "于拉斯的商店，阿卡斯隆波洛与于拉斯耶尔维",
+      "description": "于拉斯有两个村子，各有自己的商店。手工艺品、枯松木灯具、度假木屋的食材和礼物分别在哪里买，先看这一页，就不用绕着山丘白跑。"
+    },
+    "ko": {
+      "title": "윌래스 상점, 애캐슬롬폴로와 윌래스예르비",
+      "description": "윌래스에는 마을이 두 곳 있고 상점도 따로 있습니다. 펠을 빙 돌지 않고 수공예품과 켈로 소나무 조명, 숙소에서 먹을 식료품, 기념품을 살 수 있는 곳을 알려 드립니다."
+    },
+    "fr": {
+      "title": "Boutiques à Ylläs, Äkäslompolo et Ylläsjärvi",
+      "description": "Ylläs a deux villages, chacun avec ses boutiques. Où trouver de l’artisanat, une lampe en vieux pin et des courses sans faire le tour du mont."
+    },
+    "it": {
+      "title": "Negozi a Ylläs, Äkäslompolo e Ylläsjärvi",
+      "description": "Ylläs ha due villaggi, ognuno con i suoi negozi. Dove trovare artigianato, una lampada di vecchio pino e la spesa senza fare il giro del monte."
+    },
+    "nl": {
+      "title": "Winkels in Ylläs, van Äkäslompolo tot Ylläsjärvi",
+      "description": "Ylläs heeft twee dorpen met elk eigen winkels. Lees waar u handwerk, een lamp van oud dennenhout, boodschappen en cadeaus vindt zonder om de berg te rijden."
+    },
+    "sv": {
+      "title": "Butiker i Ylläs, i Äkäslompolo och Ylläsjärvi",
+      "description": "Ylläs har två byar med varsina butiker. Här hittar du hantverk, en lampa av torrfura, mat till stugan och presenter utan att köra runt fjället i onödan."
+    }
+  },
+  "/saariselka/": {
+    "en": {
+      "title": "Saariselkä shops in the village and on the fell",
+      "description": "Berry jam, fresh bread, a gift shop on top of Kaunispää fell and a family farm where Granny knits. Four places to shop and how to reach them."
+    },
+    "fi": {
+      "title": "Saariselän kaupat kylässä ja tunturin laella",
+      "description": "Saariselältä löytyy marjahilloa, tuoretta leipää, Kaunispään laen tuliaistupa ja perhetila, jossa mummu neuloo. Neljä ostospaikkaa ja miten niihin pääsee."
+    },
+    "de": {
+      "title": "Shops in Saariselkä, im Dorf und auf dem Fjell",
+      "description": "Beerenmarmelade, frisches Brot, ein Geschenkladen auf dem Kaunispää und ein Familienhof, auf dem Oma strickt. Vier Adressen und wie Sie hinkommen."
+    },
+    "ja": {
+      "title": "サーリセルカのお土産とお店、村からフェルの頂上まで",
+      "description": "ベリージャム、焼きたてのパン、カウニスパー山頂のお土産店、おばあちゃんが編み物をする家族農場。サーリセルカで買い物ができる4か所と、その行き方を紹介します。"
+    },
+    "es": {
+      "title": "Tiendas de Saariselkä, en el pueblo y en lo alto del fell",
+      "description": "Mermelada de bayas, pan recién hecho, una tienda de regalos en la cima de Kaunispää y una granja donde teje la abuela. Cuatro tiendas y cómo llegar."
+    },
+    "pt-BR": {
+      "title": "Lojas em Saariselkä, na vila e no topo do fell",
+      "description": "Em Saariselkä há geleia de frutas silvestres, pão fresco, lembranças no topo do fell Kaunispää e uma fazenda onde a vovó tricota. Quatro lojas e como chegar."
+    },
+    "zh-CN": {
+      "title": "萨利色尔卡的商店，村里和山丘顶上",
+      "description": "萨利色尔卡有莓果酱、新鲜面包、考尼斯帕山丘顶上的礼品店，还有一家老奶奶织毛衣的家庭农场。本页介绍四个购物地点和前往方法。"
+    },
+    "ko": {
+      "title": "사리셀카 상점, 마을과 펠 정상의 쇼핑",
+      "description": "사리셀카에는 베리 잼과 갓 구운 빵, 카우니스패 정상의 기념품점, 할머니가 뜨개질하는 가족 농장이 있습니다. 쇼핑할 만한 네 곳과 가는 방법을 소개합니다."
+    },
+    "fr": {
+      "title": "Boutiques à Saariselkä, au village et au sommet",
+      "description": "Confiture de baies, pain frais, une boutique au sommet du Kaunispää et une ferme où la grand-mère tricote. Quatre adresses et comment s’y rendre."
+    },
+    "it": {
+      "title": "Negozi a Saariselkä, in paese e in cima al monte",
+      "description": "Marmellata di bacche, pane fresco, un negozio in cima al Kaunispää e una fattoria in cui la nonna lavora a maglia. Quattro indirizzi e come arrivarci."
+    },
+    "nl": {
+      "title": "Winkels in Saariselkä, in het dorp en op de fjäll",
+      "description": "In Saariselkä vindt u bessenjam, vers brood, een souvenirwinkel boven op Kaunispää en een familieboerderij waar oma breit. Vier adressen en hoe u er komt."
+    },
+    "sv": {
+      "title": "Butiker i Saariselkä, i byn och uppe på fjället",
+      "description": "Bärsylt, färskt bröd, en presentbutik på toppen av Kaunispää och en familjegård där mormor stickar. Fyra ställen att handla på i Saariselkä och vägen dit."
+    }
+  },
+  "/inari/": {
+    "en": {
+      "title": "Inari shops, silversmiths and Sámi handicrafts",
+      "description": "In Inari you can buy jewellery from the smith and Sámi handicrafts from a shop that knows its makers. Four places, in the order we would visit them."
+    },
+    "fi": {
+      "title": "Inarin kaupat, korupajat ja saamenkäsityö",
+      "description": "Inarissa korun voi ostaa sepältä itseltään ja saamenkäsityön liikkeestä, joka tuntee tekijänsä. Neljä paikkaa ja järjestys, jossa ne kannattaa kiertää."
+    },
+    "de": {
+      "title": "Shops in Inari, Silberschmuck und samisches Handwerk",
+      "description": "In Inari kaufen Sie Schmuck direkt in der Werkstatt und samisches Handwerk, dessen Herkunft bekannt ist. Vier Adressen in der Reihenfolge unseres Rundgangs."
+    },
+    "ja": {
+      "title": "イナリのお店、ジュエリー工房とサーミの手工芸品",
+      "description": "イナリでは、ジュエリーは職人本人から、サーミの手工芸品は作り手をよく知る店から買えます。4つのお店を、おすすめの回り順で紹介します。"
+    },
+    "es": {
+      "title": "Tiendas de Inari, talleres de joyas y artesanía sami",
+      "description": "En Inari puede comprar una joya a quien la hace y artesanía sami en una tienda que conoce a sus artesanos. Cuatro sitios y el orden para visitarlos."
+    },
+    "pt-BR": {
+      "title": "Lojas em Inari, oficinas de joias e artesanato sami",
+      "description": "Em Inari, você compra joias direto do ourives e artesanato sami em lojas que conhecem seus artesãos. Quatro lugares, na ordem em que vale a pena visitar."
+    },
+    "zh-CN": {
+      "title": "伊纳里的商店、首饰工坊和萨米手工艺品",
+      "description": "在伊纳里，首饰可以直接向匠人买，萨米手工艺品可以在熟悉制作者的店里买。本页介绍四个地方，以及适合的游览顺序。"
+    },
+    "ko": {
+      "title": "이나리 상점, 장신구 공방과 사미 공예품",
+      "description": "이나리에서는 장신구를 세공사에게 직접 사고, 만든 사람을 아는 가게에서 사미 공예품을 살 수 있습니다. 들를 만한 네 곳을 돌아보기 좋은 순서로 소개합니다."
+    },
+    "fr": {
+      "title": "Boutiques à Inari, bijoux en argent, artisanat sâme",
+      "description": "À Inari, on achète un bijou à l’atelier et de l’artisanat sâme dont l’origine est connue. Quatre adresses, dans l’ordre où nous irions."
+    },
+    "it": {
+      "title": "Negozi a Inari, gioielli d’argento e artigianato sami",
+      "description": "A Inari può comprare un gioiello in laboratorio e artigianato sami di cui si conosce l’origine. Quattro indirizzi, nell’ordine in cui andremmo noi."
+    },
+    "nl": {
+      "title": "Winkels in Inari, edelsmeden en Sámi-ambacht",
+      "description": "In Inari koopt u een sieraad bij de smid zelf en Sámi-ambacht in een winkel die de makers kent. Vier adressen, en in welke volgorde u ze bezoekt."
+    },
+    "sv": {
+      "title": "Butiker i Enare, smyckesverkstäder och samiskt hantverk",
+      "description": "I Enare köper du smycken av smeden själv och samiskt hantverk i en butik som känner sina hantverkare. Fyra ställen och en bra ordning att besöka dem i."
+    }
+  },
+  "/sami-handicraft/": {
+    "en": {
+      "title": "Sámi handicrafts, the Duodji mark and where to buy",
+      "description": "What the Sámi Duodji and Sámi Made marks tell you, what to ask the seller, and where in Lapland to buy handicrafts and jewellery made by Sámi people."
+    },
+    "fi": {
+      "title": "Saamenkäsityö eli duodji, merkit ja ostopaikat",
+      "description": "Mitä Sámi Duodji ja Sámi Made -merkit kertovat, mitä kannattaa kysyä myyjältä ja mistä Lapista saa saamelaisten tekemiä käsitöitä ja koruja."
+    },
+    "de": {
+      "title": "Samisches Handwerk, das Duodji-Siegel und Shops",
+      "description": "Was die Siegel Sámi Duodji und Sámi Made aussagen, was Sie im Laden fragen sollten und wo es in Lappland Handwerk und Schmuck von Samen gibt."
+    },
+    "ja": {
+      "title": "サーミの手工芸ドゥオッジ、マークの見方と買える店",
+      "description": "Sámi DuodjiとSámi Madeのマークは何を示すのか。お店の人に聞きたいことと、サーミの人が作った手工芸品やジュエリーをラップランドで買える場所を紹介します。"
+    },
+    "es": {
+      "title": "Artesanía sami o duodji, sellos y dónde comprar",
+      "description": "Qué indican los sellos Sámi Duodji y Sámi Made, qué conviene preguntar al vendedor y dónde comprar en Laponia artesanía y joyas hechas por los sami."
+    },
+    "pt-BR": {
+      "title": "Artesanato sami (duodji), selos e onde comprar",
+      "description": "O que dizem os selos Sámi Duodji e Sámi Made, o que perguntar a quem vende e onde comprar na Lapônia artesanato e joias feitos pelos sami."
+    },
+    "zh-CN": {
+      "title": "萨米手工艺 duodji，标志与购买地点",
+      "description": "Sámi Duodji 和 Sámi Made 两个标志说明什么，该向卖家问些什么，在拉普兰哪里能买到萨米人制作的手工艺品和首饰，本页都有说明。"
+    },
+    "ko": {
+      "title": "사미 공예 두오지(duodji), 마크와 구입처",
+      "description": "Sámi Duodji와 Sámi Made 마크가 무엇을 뜻하는지, 판매자에게 무엇을 물어보면 좋은지, 라플란드 어디에서 사미인이 만든 공예품과 장신구를 살 수 있는지 알려 드립니다."
+    },
+    "fr": {
+      "title": "Artisanat sâme, le label Duodji et où acheter",
+      "description": "Ce que disent les labels Sámi Duodji et Sámi Made, quoi demander en boutique et où acheter en Laponie de l’artisanat et des bijoux faits par des Sâmes."
+    },
+    "it": {
+      "title": "Artigianato sami, il marchio Duodji e dove comprare",
+      "description": "Che cosa dicono i marchi Sámi Duodji e Sámi Made, che cosa chiedere in negozio e dove comprare in Lapponia artigianato e gioielli fatti da sami."
+    },
+    "nl": {
+      "title": "Sámi-ambacht (duodji), keurmerken en waar u het koopt",
+      "description": "Wat de keurmerken Sámi Duodji en Sámi Made betekenen, wat u de verkoper vraagt en waar in Lapland u ambacht en sieraden koopt die door Sámi zijn gemaakt."
+    },
+    "sv": {
+      "title": "Samiskt hantverk (duodji), märken och butiker",
+      "description": "Vad märkena Sámi Duodji och Sámi Made betyder, vad du ska fråga säljaren och var i Lappland du köper samiska smycken och annat hantverk gjort av samer."
+    }
+  },
+  "/puukko/": {
+    "en": {
+      "title": "Puukko knives from Lapland and where to buy one",
+      "description": "How a puukko differs from a leuku, where the name on the blade is free, three knife makers in Lapland and how to pack a knife when you fly."
+    },
+    "fi": {
+      "title": "Lapin puukko, mistä ostaa ja miten valita",
+      "description": "Puukon ja leukun ero, ilmainen nimikaiverrus, kolme Lapin puukontekijää ja se, minne puukko pakataan lentokoneessa."
+    },
+    "de": {
+      "title": "Puukko aus Lappland, Messer auswählen und kaufen",
+      "description": "Worin sich Puukko und Leuku unterscheiden, wo der Name auf der Klinge nichts kostet, drei Messerhersteller in Lappland und wie das Messer in den Flieger kommt."
+    },
+    "ja": {
+      "title": "ラップランドのプーッコナイフ、買える店と選び方",
+      "description": "プーッコとレウクの違い、刃への無料の名入れ、ラップランドのナイフの作り手3社、そして飛行機に乗るときにプーッコをどこへ入れるかを説明します。"
+    },
+    "es": {
+      "title": "Puukko de Laponia, el cuchillo finlandés y dónde comprarlo",
+      "description": "En qué se diferencian el puukko y el leuku, dónde graban gratis el nombre, tres fabricantes de Laponia y en qué maleta va el cuchillo al viajar en avión."
+    },
+    "pt-BR": {
+      "title": "Puukko da Lapônia, onde comprar e como escolher a faca",
+      "description": "A diferença entre puukko e leuku, gravação de nome grátis, três fabricantes da Lapônia e em que mala a faca finlandesa deve ir quando você voa."
+    },
+    "zh-CN": {
+      "title": "拉普兰的 puukko 芬兰小刀，怎么选、在哪买",
+      "description": "芬兰小刀 puukko 和 leuku 有什么区别，哪里可以免费刻名字，拉普兰有哪三家制刀者，坐飞机时刀又该放进哪件行李，本页都有说明。"
+    },
+    "ko": {
+      "title": "푸코 나이프, 고르는 법과 라플란드 구입처",
+      "description": "푸코와 레우쿠의 차이, 이름을 무료로 새겨 주는 곳, 라플란드의 푸코 제작사 세 곳, 그리고 비행기를 탈 때 푸코 나이프를 어디에 넣어야 하는지 정리했습니다."
+    },
+    "fr": {
+      "title": "Puukko, le couteau de Laponie et où l’acheter",
+      "description": "Ce qui distingue un puukko d’un leuku, où le nom sur la lame est gratuit, trois fabricants de Laponie et comment transporter un couteau en avion."
+    },
+    "it": {
+      "title": "Puukko, il coltello della Lapponia e dove comprarlo",
+      "description": "In che cosa un puukko è diverso da un leuku, dove il nome sulla lama è gratis, tre produttori lapponi e come portare un coltello in aereo."
+    },
+    "nl": {
+      "title": "Puukkomes uit Lapland, waar u het koopt en hoe u kiest",
+      "description": "Het verschil tussen puukko en leuku, gratis een naam laten graveren, drie messenmakers in Lapland en waar een Fins mes hoort als u gaat vliegen."
+    },
+    "sv": {
+      "title": "Finsk kniv från Lappland, så väljer och köper du en puukko",
+      "description": "Skillnaden mellan puukko och leuku, gratis namngravyr, tre knivtillverkare i Lappland och hur du packar en finsk kniv när du flyger."
+    }
+  },
+  "/kuksa/": {
+    "en": {
+      "title": "Kuksa cup care and where to buy one in Lapland",
+      "description": "How to prepare a new kuksa with coffee, why you should never use washing-up liquid, and where in Lapland to buy one with your name on it."
+    },
+    "fi": {
+      "title": "Kuksan käyttöönotto, hoito ja ostopaikat Lapissa",
+      "description": "Näin uusi kuksa otetaan käyttöön kahvilla, miksi sitä ei pestä tiskiaineella ja mistä Lapista saa kuksan omalla nimellä."
+    },
+    "de": {
+      "title": "Kuksa pflegen und kaufen, Tipps aus Lappland",
+      "description": "Wie Sie eine neue Kuksa mit Kaffee vorbereiten, warum Spülmittel tabu ist und wo Sie in Lappland eine Kuksa mit Ihrem Namen bekommen."
+    },
+    "ja": {
+      "title": "ククサの使い始めと手入れ、ラップランドで買える店",
+      "description": "新しいククサの使い始めはコーヒーで。食器用洗剤で洗ってはいけない理由と、名前入りのククサをラップランドで買える店を紹介します。"
+    },
+    "es": {
+      "title": "Taza kuksa, cómo estrenarla, cuidarla y dónde comprarla",
+      "description": "Cómo estrenar una kuksa nueva con café, por qué no se lava con detergente y dónde comprar en Laponia una taza kuksa con su nombre."
+    },
+    "pt-BR": {
+      "title": "Caneca kuksa, preparo, cuidados e onde comprar na Lapônia",
+      "description": "Como preparar uma kuksa nova com café, por que não lavar a caneca de madeira com detergente e onde comprar uma com o seu nome na Lapônia."
+    },
+    "zh-CN": {
+      "title": "kuksa 木杯怎么用、怎么养，在拉普兰哪里买",
+      "description": "新的 kuksa 木杯第一次使用前怎样用咖啡处理，为什么不能用洗洁精，在拉普兰哪里能买到带自己名字的 kuksa，本页都有说明。"
+    },
+    "ko": {
+      "title": "쿡사 길들이기와 관리법, 라플란드 구입처",
+      "description": "새 쿡사를 커피로 길들이는 방법, 주방 세제로 씻으면 안 되는 이유, 라플란드에서 이름을 새긴 쿡사를 살 수 있는 곳을 안내합니다."
+    },
+    "fr": {
+      "title": "Kuksa, entretien et où en acheter en Laponie",
+      "description": "Comment préparer une kuksa neuve avec du café, pourquoi éviter le liquide vaisselle et où acheter en Laponie une kuksa à votre nom."
+    },
+    "it": {
+      "title": "Kuksa, come curarla e dove comprarla in Lapponia",
+      "description": "Come preparare una kuksa nuova con il caffè, perché non usare mai il detersivo e dove comprare in Lapponia una kuksa con il Suo nome."
+    },
+    "nl": {
+      "title": "Kuksabeker in gebruik nemen, onderhouden en kopen in Lapland",
+      "description": "Hoe u een nieuwe kuksa met koffie in gebruik neemt, waarom afwasmiddel niet mag en waar u in Lapland een houten kuksabeker met uw naam erop koopt."
+    },
+    "sv": {
+      "title": "Kuksa, kåsa i trä från Lappland, skötsel och butiker",
+      "description": "Så inviger du en ny kuksa, en kåsa i trä, med kaffe. Läs varför du inte ska använda diskmedel och var i Lappland du köper en med ditt eget namn."
+    }
+  },
+  "/reindeer-hides-and-antler/": {
+    "en": {
+      "title": "Reindeer hide and antler, care and where to buy",
+      "description": "Why a reindeer hide sheds, how to vacuum it, and where in Lapland to buy a hide or a piece of antler jewellery straight from the maker."
+    },
+    "fi": {
+      "title": "Porontalja ja sarvityöt, hoito ja ostopaikat",
+      "description": "Miksi porontaljasta irtoaa karvaa, miten se imuroidaan ja mistä Lapista saa taljan tai poronsarvisen korun suoraan tekijältä."
+    },
+    "de": {
+      "title": "Rentierfell und Geweih, Pflege und Kauftipps",
+      "description": "Warum ein Rentierfell haart, wie Sie es absaugen und wo Sie in Lappland ein Fell oder Geweihschmuck direkt aus der Werkstatt bekommen."
+    },
+    "ja": {
+      "title": "トナカイの毛皮と角、お手入れ方法と買える店",
+      "description": "トナカイの毛皮はなぜ毛が抜けるのか、掃除機はどうかけるのか。毛皮やトナカイの角のジュエリーを、ラップランドで作り手から直接買える店も紹介します。"
+    },
+    "es": {
+      "title": "Piel de reno y asta de reno, cuidados y dónde comprar",
+      "description": "Por qué una piel de reno suelta pelo, cómo se aspira y dónde comprar en Laponia una piel o una joya de asta de reno directamente al artesano."
+    },
+    "pt-BR": {
+      "title": "Pele e chifre de rena da Lapônia, cuidados e onde comprar",
+      "description": "Por que a pele de rena solta pelo, como passar o aspirador e onde comprar na Lapônia uma pele ou uma joia de chifre de rena direto de quem faz."
+    },
+    "zh-CN": {
+      "title": "驯鹿毛皮和驯鹿角，保养与购买地点",
+      "description": "驯鹿毛皮为什么会掉毛，该怎么吸尘，在拉普兰哪里能买到驯鹿毛皮，或者直接向制作者买驯鹿角首饰，本页都有说明。"
+    },
+    "ko": {
+      "title": "순록 털가죽과 순록 뿔, 관리법과 구입처",
+      "description": "순록 털가죽에서 털이 빠지는 이유와 청소기로 관리하는 방법, 라플란드에서 털가죽을 사거나 순록 뿔 장신구를 만든 사람에게 직접 살 수 있는 곳을 알려 드립니다."
+    },
+    "fr": {
+      "title": "Peau et bois de renne, entretien et où acheter",
+      "description": "Pourquoi une peau de renne perd ses poils, comment l’aspirer et où acheter en Laponie une peau ou un bijou en bois de renne à l’atelier."
+    },
+    "it": {
+      "title": "Pelle e corno di renna, cura e dove comprare",
+      "description": "Perché una pelle di renna perde il pelo, come passarci l’aspirapolvere e dove comprare in Lapponia una pelle o un gioiello di corno in laboratorio."
+    },
+    "nl": {
+      "title": "Rendierhuid en rendiergewei, onderhoud en winkels",
+      "description": "Waarom een rendierhuid haren verliest, hoe u hem stofzuigt en waar u in Lapland een rendiervel of een sieraad van gewei direct bij de maker koopt."
+    },
+    "sv": {
+      "title": "Renskinn och renhorn, skötsel och butiker i Lappland",
+      "description": "Varför ett renskinn fäller hår, hur du dammsuger det och var i Lappland du köper ett renskinn eller ett smycke av renhorn direkt av den som har gjort det."
+    }
+  },
+  "/workshops/": {
+    "en": {
+      "title": "Craft workshops in Lapland you can visit",
+      "description": "Four workshops in Rovaniemi, Inari and Hetta where you can see where a knife or a silver brooch is made, and one where you make the souvenir yourself."
+    },
+    "fi": {
+      "title": "Lapin käsityöpajat, joihin saa tulla käymään",
+      "description": "Neljä pajaa Rovaniemellä, Inarissa ja Hetassa, joissa näet missä puukko tai hopeakoru syntyy, ja yksi, jossa teet matkamuiston itse."
+    },
+    "de": {
+      "title": "Handwerkstätten in Lappland, die Sie besuchen können",
+      "description": "Vier Werkstätten in Rovaniemi, Inari und Hetta, in denen Messer oder Silberbroschen entstehen, und eine, in der Sie Ihr Mitbringsel selbst machen."
+    },
+    "ja": {
+      "title": "見学できるラップランドの手工芸工房",
+      "description": "ロヴァニエミ、イナリ、ヘッタで、プーッコナイフや銀のジュエリーが生まれる場所を見られる4つの工房と、自分の手でお土産を作れる工房1か所を紹介します。"
+    },
+    "es": {
+      "title": "Talleres de artesanía de Laponia que se pueden visitar",
+      "description": "Cuatro talleres de Rovaniemi, Inari y Hetta donde verá dónde nace un puukko o una joya de plata, y uno donde hará usted su propio recuerdo."
+    },
+    "pt-BR": {
+      "title": "Oficinas de artesanato da Lapônia abertas a visitas",
+      "description": "Quatro oficinas em Rovaniemi, Inari e Hetta onde dá para ver de onde saem facas e joias de prata, e uma em que a lembrança é você quem faz."
+    },
+    "zh-CN": {
+      "title": "拉普兰可以参观的手工坊",
+      "description": "在罗瓦涅米、伊纳里和赫塔的四间工坊，您能看到芬兰小刀和银饰在哪里诞生。另有一间工坊，可以自己动手做纪念品。"
+    },
+    "ko": {
+      "title": "방문할 수 있는 라플란드의 수공예 공방",
+      "description": "로바니에미와 이나리, 헤타에서 푸코 나이프나 은 장신구가 만들어지는 곳을 볼 수 있는 공방 네 곳, 그리고 기념품을 직접 만들어 보는 공방 한 곳을 소개합니다."
+    },
+    "fr": {
+      "title": "Ateliers d’artisans à visiter en Laponie",
+      "description": "Quatre ateliers à Rovaniemi, Inari et Hetta où naissent un couteau ou une broche en argent, et un autre où vous fabriquez vous-même votre souvenir."
+    },
+    "it": {
+      "title": "Laboratori artigiani da visitare in Lapponia",
+      "description": "Quattro laboratori a Rovaniemi, Inari e Hetta in cui nascono un coltello o una spilla d’argento, e uno in cui il souvenir lo fa Lei."
+    },
+    "nl": {
+      "title": "Ambachtelijke werkplaatsen in Lapland die u kunt bezoeken",
+      "description": "Zie waar een Fins mes of een zilveren sieraad ontstaat in vier werkplaatsen in Rovaniemi, Inari en Hetta, en maak in de vijfde zelf een souvenir."
+    },
+    "sv": {
+      "title": "Verkstäder i Lappland där hantverkarna tar emot besök",
+      "description": "Fyra verkstäder i Rovaniemi, Enare och Hetta där du ser var en kniv eller ett silversmycke blir till, och en workshop där du gör souveniren själv."
     }
   },
   "/privacy": {
@@ -197,6 +697,56 @@
     "sv": {
       "title": "Användarvillkor",
       "description": "Villkoren för att använda LaplandStore (LaPeso Oy): beställningar, leverans, returer, partnerlänkar och ansvar, förklarade på ett enkelt sätt."
+    }
+  },
+  "/cookie-policy": {
+    "en": {
+      "title": "Cookie Policy",
+      "description": "Which cookies LaplandStore (LaPeso Oy) uses and why: Consent Mode v2, Google Analytics 4 and affiliate attribution, and how to manage your choices."
+    },
+    "fi": {
+      "title": "Evästekäytäntö",
+      "description": "Mitä evästeitä LaplandStore (LaPeso Oy) käyttää ja miksi: Consent Mode v2, Google Analytics 4 ja affiliate-seuranta, sekä miten hallitset valintojasi."
+    },
+    "de": {
+      "title": "Cookie-Richtlinie",
+      "description": "Welche Cookies LaplandStore (LaPeso Oy) verwendet und warum: Consent Mode v2, Google Analytics 4 und Affiliate-Zuordnung. So verwalten Sie Ihre Auswahl."
+    },
+    "ja": {
+      "title": "クッキーポリシー",
+      "description": "LaplandStore（LaPeso Oy）が使用するクッキーとその目的：Consent Mode v2、Google Analytics 4、アフィリエイト計測、および設定の管理方法。"
+    },
+    "es": {
+      "title": "Política de cookies y consentimiento",
+      "description": "Qué cookies usa LaplandStore (LaPeso Oy) y por qué: Consent Mode v2, Google Analytics 4 y atribución de afiliados, y cómo gestionar sus preferencias."
+    },
+    "pt-BR": {
+      "title": "Política de cookies",
+      "description": "Quais cookies a LaplandStore (LaPeso Oy) usa e por quê: Consent Mode v2, Google Analytics 4 e atribuição de afiliados, e como gerenciar suas escolhas."
+    },
+    "zh-CN": {
+      "title": "Cookie 政策",
+      "description": "LaplandStore（LaPeso Oy）使用哪些 Cookie 及其原因：Consent Mode v2、Google Analytics 4 和联盟归因，以及如何管理您的选择。"
+    },
+    "ko": {
+      "title": "쿠키 정책",
+      "description": "LaplandStore(LaPeso Oy)가 사용하는 쿠키와 이유: Consent Mode v2, Google Analytics 4, 제휴 어트리뷰션, 그리고 설정을 관리하는 방법."
+    },
+    "fr": {
+      "title": "Politique relative aux cookies",
+      "description": "Quels cookies LaplandStore (LaPeso Oy) utilise et pourquoi : Consent Mode v2, Google Analytics 4 et attribution d'affiliation, et comment gérer vos choix."
+    },
+    "it": {
+      "title": "Politica sui cookie",
+      "description": "Quali cookie usa LaplandStore (LaPeso Oy) e perché: Consent Mode v2, Google Analytics 4 e attribuzione di affiliazione, e come gestire le Sue scelte."
+    },
+    "nl": {
+      "title": "Cookiebeleid",
+      "description": "Welke cookies LaplandStore (LaPeso Oy) gebruikt en waarom: Consent Mode v2, Google Analytics 4 en affiliate-attributie, en hoe u uw keuzes beheert."
+    },
+    "sv": {
+      "title": "Cookiepolicy",
+      "description": "Vilka cookies LaplandStore (LaPeso Oy) använder och varför: Consent Mode v2, Google Analytics 4 och partnerattribution, och hur du hanterar dina val."
     }
   }
 }

@@ -1,0 +1,115 @@
+{
+"title": "Samisches Handwerk, das Duodji-Siegel und Shops",
+"kuvaus": "Was die Siegel Sámi Duodji und Sámi Made aussagen, was Sie im Laden fragen sollten und wo es in Lappland Handwerk und Schmuck von Samen gibt.",
+"h1": "Samisches Handwerk und samischer Schmuck in Lappland",
+"johdanto": "Duodji ist ein Gegenstand, den eine samische Person von Hand gemacht hat, in einer Form, die sich über Generationen im Gebrauch bewährt hat. Hier lesen Sie, was die beiden Siegel versprechen, was ein fehlendes Siegel bedeutet und welche Läden die Hersteller nennen können. Auch um Schmuck geht es, denn dabei irrt man sich am leichtesten.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Zwei Siegel, zwei verschiedene Versprechen",
+"kappaleet": [
+"Sámi Duodji besagt, dass ein Gegenstand aus samischer Handarbeit stammt und überlieferten Materialien, Techniken und Formen folgt. Sámi Made besagt, dass er von einer samischen Person oder einem Unternehmen in samischem Besitz kommt. Dieses Siegel kann auch auf anderem als Handwerk stehen, sogar auf digitalen Produkten. Beide Siegel gehören dem samischen Volk und werden vom Samischen Rat verwaltet. In Finnland kümmert sich Sámi Duodji ry in Inari um das Siegel Sámi Duodji."
+]
+},
+{
+"id": "ilman",
+"h2": "Wenn das Siegel fehlt",
+"kappaleet": [
+"Ein fehlendes Siegel beweist für sich genommen nichts. Der Duodji Shop erklärt, dass reine Souvenirs nicht gekennzeichnet werden, und nicht alle samischen Werkstätten erwähnen das Siegel auf ihrer Website. Drei Fragen helfen weiter. Wer hat das gemacht, wo wurde es gemacht und woraus besteht es? Kommt als Antwort ein Name, sind Sie fast am Ziel. Bleibt sie vage, kaufen Sie das Stück, weil es Ihnen gefällt, und nicht als samisches Handwerk."
+]
+},
+{
+"id": "korut",
+"h2": "Schmuck und der Risku",
+"kappaleet": [
+"Ein Risku ist eine Silberbrosche und Teil der samischen Tracht. Sami Laiti aus der Silberwerkstatt in Inari schreibt, dass viele Samen einen Risku auch allein als Zeichen ihrer Identität tragen, sodass andere die Person für samisch halten können. Ohrringe haben nicht dasselbe Gewicht. Eine einheitliche Richtlinie, was andere tragen dürfen, gibt es laut Laiti nicht. Ein Kauf in einer samischen Werkstatt trägt aber zum Lebensunterhalt der Menschen dort bei. In Lappland gibt es auch schönen Schmuck, der kein samisches Handwerk ist. Inarin Hopea zum Beispiel sagt, dass es Schmuck aus Lappland herstellt, und das ist etwas anderes."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Wo Sie kaufen können",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"Hier fangen Sie am sichersten an, denn der Laden verkauft nach eigenen Angaben nur Produkte, die von Samen hergestellt wurden. Dahinter steht derselbe Verein, der sich in Finnland um das Siegel Sámi Duodji kümmert. Sie finden den Laden im Gebäude Sajos im Dorf Inari, und er verschickt in viele Länder."
+],
+"kortti": {
+"myy": "Samisches Handwerk, Schmuck, Bücher und Musik",
+"tekee": "Verkauft Arbeiten samischer Hersteller",
+"matka": "Im Gebäude Sajos im Dorf Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Kaufen Sie Ihren Schmuck hier, wenn Sie wissen möchten, wessen Arbeit es ist. Sami Laiti fertigt Einzelstücke und kleine Serien und prüft jedes Stück persönlich. Die Arbeiten werden als Duodji beschrieben, ein Siegel erwähnt die Website aber nicht. Der Stempel im Silber zeigt, dass ein Stück aus dieser Werkstatt kommt."
+],
+"kortti": {
+"myy": "Silberbroschen, Ringe und anderes Duodji",
+"tekee": "Handarbeit aus der eigenen Silberwerkstatt",
+"matka": "Im Dorf Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"Im Museumsshop ist Duodji eine Abteilung unter mehreren. Er passt gut, wenn Sie zuerst die Ausstellung sehen und danach auswählen möchten. Fragen Sie, von wem Ihr Lieblingsstück ist, denn es gibt hier auch Geschenke kleiner Betriebe."
+],
+"kortti": {
+"myy": "Samisches Handwerk, Textilien, Leckereien und Bücher",
+"tekee": "Arbeiten aus Werkstätten und eigene Produkte",
+"matka": "In Siida, im Dorf Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Wenn Ihre Reise nicht bis Inari führt, sind die Rentierledertaschen von Wigel in Rovaniemi eine gute Wahl. Sie tragen das Siegel Sámi Made, gefertigt werden sie von Jaana und Taija Aikio."
+],
+"kortti": {
+"myy": "Taschen und Geldbörsen aus Rentierleder",
+"tekee": "Wigel fertigt die Lederwaren selbst",
+"matka": "Im Zentrum von Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Am 6. Februar ist der Nationalfeiertag der Samen, und dazu gibt es [einen eigenen Artikel](https://laplandvibes.com/de/blog/sami-national-day-6-february/).",
+"ankkuri": "einen eigenen Artikel",
+"osoite": "https://laplandvibes.com/de/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Woran erkennt man samisches Handwerk?",
+"vastaus": "Achten Sie auf das Siegel Sámi Duodji oder fragen Sie, wer das Stück wo gemacht hat. Ein buntes Band oder ein Stück Geweih macht aus einem Gegenstand noch kein samisches Handwerk."
+},
+{
+"id": "k2",
+"kysymys": "Darf ich samischen Schmuck tragen, wenn ich nicht samisch bin?",
+"vastaus": "Eine einheitliche Richtlinie gibt es nicht, sagt Sami Laiti von der Silberwerkstatt Samekki. Ein Risku ist aber ein starkes Symbol, und das sollte man wissen, wenn man ihn trägt. Ohrringe haben nicht dieselbe Bedeutung."
+},
+{
+"id": "k3",
+"kysymys": "Wo kann man samischen Schmuck kaufen?",
+"vastaus": "In der Silberwerkstatt Samekki und im Duodji Shop, beide in Inari. Der Siida Shop führt Schmuck aus mehreren Werkstätten."
+}
+]
+}

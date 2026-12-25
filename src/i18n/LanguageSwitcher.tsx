@@ -1,22 +1,30 @@
+import { useLocation } from 'react-router-dom';
 import LanguageMenu, { type LanguageOption } from './LanguageMenu';
-// SIVUSTOKOHTAINEN RIVI — laplandstore: `src/lang.tsx`, laplandweddings: `./LangContext`.
-import { useLang } from '../lang';
+import { useLang } from './useLang';
 
 /**
- * Kielivalitsimen kytkentä sivustoille, joilla kielen vaihto kulkee sivuston
- * OMAN funktion kautta eikä suoran linkin kautta.
+ * Sivustokohtainen kytkentä kanoniseen `LanguageMenu`-komponenttiin niillä
+ * sivustoilla, joiden kieli on URL-etuliitteessä (`/fi`, `/de`, `/br`, …).
  *
- * Miksi näillä kahdella on eri sovitin kuin muilla 26:lla: laplandstoren
- * `setLang` säilyttää osoitteen `?query`- ja `#hash`-osat (kaupan suodattimet
- * ovat siellä), ja laplandweddingsin kieli elää Reactin contextissa eikä
- * URL-etuliitteessä. Jos rivit olisivat `<Link>`-elementtejä, ensimmäinen
- * menettäisi suodattimet ja toinen ei vaihtaisi kieltä lainkaan. Siksi rivit
- * ovat painikkeita ja valinta menee `onSelect`-kutsuun.
+ * Tämä tiedosto tietää TÄMÄN sivuston reitityksen; LanguageMenu ei tiedä
+ * sivustosta mitään. Ulkoasu, näppäimistö, liput ja mobiili ovat siellä, ja se
+ * on tavu tavulta sama kaikilla 28 sivustolla:
+ *   node scripts/rollout_language_menu.mjs --check
  *
- * Ulkoasu, liput, näppäimistö ja mobiili tulevat silti samasta kanonisesta
- * `LanguageMenu`-komponentista kuin kaikkialla muualla.
+ * Etuliitetaulukko on VERKOSTON INVARIANTTI, ei arvaus: kaikkien 18
+ * etuliitepohjaisen sivuston `src/i18n/useLang.ts` käyttää tarkalleen näitä
+ * yhdentoista etuliitteen joukkoa ja EN:ää juuressa (tarkistettu 10.9.2026
+ * jokaisesta tiedostosta erikseen). Jos joskus lisäät kielen, se lisätään
+ * tänne, `LOCALE_FLAG`-tauluun ja sivustojen omiin `useLang`-tiedostoihin.
  */
 
+/** Kieli → URL-etuliite. Tyhjä = englanti asuu juuressa. */
+const PREFIX_OF: Record<string, string> = {
+  en: '', fi: 'fi', de: 'de', ja: 'ja', es: 'es', 'pt-BR': 'br',
+  'zh-CN': 'cn', ko: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv',
+};
+
+/** Näyttöjärjestys ja kielten omat nimet — sama koko verkostossa. */
 const LANGS: { code: string; label: string; native: string }[] = [
   { code: 'en', label: 'EN', native: 'English' },
   { code: 'fi', label: 'FI', native: 'Suomi' },
@@ -32,15 +40,34 @@ const LANGS: { code: string; label: string; native: string }[] = [
   { code: 'sv', label: 'SV', native: 'Svenska' },
 ];
 
+/**
+ * Saavutettava nimi kävijän omalla kielellä. Taulukko on tässä eikä `pick()`:in
+ * takana, koska `pick` puuttuu kahdeksalta sivustolta ja tämän tiedoston pitää
+ * pysyä samana kaikilla.
+ */
 const ARIA: Record<string, string> = {
   en: 'Change language', fi: 'Vaihda kieli', de: 'Sprache wechseln', ja: '言語を切り替える',
   es: 'Cambiar idioma', 'pt-BR': 'Mudar idioma', 'zh-CN': '切换语言', ko: '언어 변경',
   fr: 'Changer de langue', it: 'Cambia lingua', nl: 'Taal wijzigen', sv: 'Byt språk',
 };
 
+const KNOWN_PREFIXES = new Set(Object.values(PREFIX_OF).filter(Boolean));
+
+/** Riisuu polusta kieletuliitteen. `/br/hotels` → `/hotels`, `/br` → `/`. */
+function bareOf(pathname: string): string {
+  const seg = pathname.split('/')[1];
+  if (seg && KNOWN_PREFIXES.has(seg)) {
+    const rest = pathname.slice(seg.length + 1);
+    return rest || '/';
+  }
+  return pathname || '/';
+}
+
 interface Props {
   className?: string;
+  /** 'pill' = reunustettu nappi (navi), 'inline' = paljas teksti. */
   variant?: 'pill' | 'inline';
+  /** Navin pohjan sävy. Vaalealla navilla 'light'. */
   tone?: 'dark' | 'light';
   align?: 'right' | 'left';
 }
@@ -51,13 +78,20 @@ export default function LanguageSwitcher({
   tone = 'dark',
   align = 'right',
 }: Props) {
-  const { lang, setLang } = useLang();
+  const lang = useLang() as string;
+  const { pathname } = useLocation();
+  const bare = bareOf(pathname);
 
-  const items: LanguageOption[] = LANGS.map((l) => ({
-    code: l.code,
-    label: l.label,
-    native: l.native,
-  }));
+  const items: LanguageOption[] = LANGS.map((l) => {
+    const prefix = PREFIX_OF[l.code];
+    return {
+      code: l.code,
+      label: l.label,
+      native: l.native,
+      href: prefix ? (bare === '/' ? `/${prefix}` : `/${prefix}${bare}`) : bare,
+      hrefLang: l.code,
+    };
+  });
 
   return (
     <LanguageMenu
@@ -68,7 +102,6 @@ export default function LanguageSwitcher({
       align={align}
       label={ARIA[lang] ?? ARIA.en}
       className={className}
-      onSelect={(code) => setLang(code as typeof lang)}
     />
   );
 }

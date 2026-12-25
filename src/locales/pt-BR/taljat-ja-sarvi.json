@@ -1,0 +1,175 @@
+{
+"title": "Pele e chifre de rena da Lapônia, cuidados e onde comprar",
+"kuvaus": "Por que a pele de rena solta pelo, como passar o aspirador e onde comprar na Lapônia uma pele ou uma joia de chifre de rena direto de quem faz.",
+"h1": "Peles e chifre de rena da Lapônia",
+"johdanto": "O pelo da rena é oco, por isso a pele aquece, mas também solta pelo. Quando você sabe para que a pele serve e como aspirá-la, ela dura anos. Mais abaixo estão os artesãos que trabalham o chifre de rena e fazem lembranças pequenas e leves.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "De onde vem a pele",
+"kappaleet": [
+"A pele de rena é um subproduto da produção de carne. A Yle, a rádio e TV pública da Finlândia, noticiou que, em um outono, dezenas de milhares de peles viraram lixo porque ninguém as comprou. As renas, portanto, não são criadas por causa da pele."
+]
+},
+{
+"id": "karva",
+"h2": "Ela solta pelo, e isso é normal",
+"kappaleet": [
+"A Pokka, de Rovaniemi, prepara peles desde 1969 e conta o mesmo que todo dono de pele percebe. O pelo oco quebra com facilidade, então uma pele nova solta pelo por alguns meses. Depois o ritmo diminui, mas nunca para de vez. Ou seja, calça escura e pele na cadeira não combinam."
+]
+},
+{
+"id": "hoito",
+"h2": "Como conservar a pele",
+"luettelo": [
+"Passe o aspirador com o bocal de escova, na potência mínima e no sentido do pelo.",
+"Mantenha a pele em lugar fresco e seco, longe do sol direto.",
+"Não deixe móveis pesados em cima dela.",
+"Se a pele fica no chão, vire-a de vez em quando.",
+"Cuide para que o cachorro ou o gato não arranque o pelo."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"A pele fica melhor na horizontal, porque assim o couro não sofre esforço à toa. Mesmo assim, muita gente a pendura na parede, e isso também funciona."
+]
+},
+{
+"id": "taljat",
+"h2": "Onde comprar uma pele de rena",
+"kappaleet": [
+"A fábrica da Pokka em Rovaniemi não tem loja, então não adianta ir até lá. Quem vende as peles são as lojas de lembranças."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"É o endereço mais fácil do centro, no Sampokeskus, na praça central. Deixe a pele para a última compra do dia, assim você não precisa carregar o rolo por aí."
+],
+"kortti": {
+"myy": "Presentes, cartões, peles de rena e produtos Moomin",
+"tekee": "Vende produtos de outros fabricantes",
+"matka": "No Sampokeskus, na praça central de Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Vila do Papai Noel",
+"kappaleet": [
+"Na Vila do Papai Noel, as peles ficam na loja da Christmas House, ao lado dos bichos de pelúcia. O ponto de ônibus é na porta, o que ajuda quando o pacote é grande."
+],
+"kortti": {
+"myy": "Bichos de pelúcia, peles de rena e certificados do Círculo Polar",
+"tekee": "Vende produtos de outros fabricantes",
+"matka": "Na Vila do Papai Noel, ao lado do ponto de ônibus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"Em Levi, as peles estão na Wood Jewel, que vende também pequenos assentos de pele de rena. Com um deles, você tem um lugar quente para sentar no abrigo da trilha ou na pausa do esqui, e ele cabe na mochila."
+],
+"kortti": {
+"myy": "Facas, kuksas e peças de chifre de rena",
+"tekee": "Faz as peças na própria oficina, em Kolari",
+"matka": "No calçadão do centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Chifre de rena é uma lembrança leve",
+"kappaleet": [
+"Do chifre se fazem botões, pingentes, chaveiros e cabos de faca. Comprando de quem faz, você pode perguntar o que quiser."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Vila do Papai Noel",
+"kappaleet": [
+"Entre os chaveiros de Markku Valkama há até signos do zodíaco. Se você precisa de um presentinho para oito colegas de trabalho, aqui resolve, e cada um leva o próprio nome."
+],
+"kortti": {
+"myy": "Joias de chifre de rena, chaveiros e kuksas",
+"tekee": "Faz as próprias peças de chifre",
+"matka": "Na Vila do Papai Noel, junto à linha do Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"As joias da Lauri são feitas só com chifre de rena da Lapônia. Há também botões, agulhas e uma palheta gravada para quem toca violão."
+],
+"kortti": {
+"myy": "Facas, kuksas e joias de chifre de rena",
+"tekee": "Faz as peças na própria oficina",
+"matka": "Perto do centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"Na oficina de prata de Hetta, o chifre se une à prata. Ela faz pingentes e pins, e você pode pedir um desenho ou um texto seu."
+],
+"kortti": {
+"myy": "Joias de prata, pingentes de chifre e malhas locais",
+"tekee": "Faz as próprias joias",
+"matka": "Na vila de Hetta, em Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"A maior peça de chifre que você encontra nestas páginas é um lustre. Na mala ele não cabe bem, então pergunte sobre o envio antes de se apaixonar."
+],
+"kortti": {
+"myy": "Luminárias e castiçais de pinho kelo e chifre de rena",
+"tekee": "Faz as peças em Äkäslompolo",
+"matka": "Em exposição em um café na vila de Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "É por causa da carne de rena que as peles existem. A receita do poronkäristys, o refogado de rena, está no [Lapland Food](https://laplandfood.com/br/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/br/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "É ético comprar pele de rena?",
+"vastaus": "A pele é um subproduto da produção de carne, e parte das peles ficou sem nenhum uso. A compra dá valor a um material que, de outro modo, pode acabar no lixo. Se você não usa nenhum produto de origem animal, um subproduto também é de origem animal."
+},
+{
+"id": "k2",
+"kysymys": "Quanto tempo dura uma pele de rena?",
+"vastaus": "Segundo a Pokka, uma pele bem cuidada pode durar gerações. Manuseie com cuidado, porque o pelo oco quebra com facilidade."
+},
+{
+"id": "k3",
+"kysymys": "Dá para usar a pele de rena ao ar livre?",
+"vastaus": "Como assento em um passeio, sim. Não a deixe do lado de fora, porque a pele deve ficar seca e protegida do sol."
+}
+]
+}

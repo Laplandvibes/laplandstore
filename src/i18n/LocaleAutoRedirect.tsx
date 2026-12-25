@@ -1,9 +1,14 @@
 import { useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { LANG_PREFIX, type Lang } from '../lang';
 
 const STORAGE_KEY = 'lv_locale_choice';
-const ALL: Lang[] = ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'];
+
+type StoredLocale = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv';
+
+const URL_PREFIX: Record<StoredLocale, string> = {
+  en: '', fi: '/fi', de: '/de', ja: '/ja', es: '/es', 'pt-BR': '/br', 'zh-CN': '/cn',
+  ko: '/kr', fr: '/fr', it: '/it', nl: '/nl', sv: '/sv',
+};
 
 export default function LocaleAutoRedirect() {
   const { pathname } = useLocation();
@@ -17,18 +22,19 @@ export default function LocaleAutoRedirect() {
         ? window.localStorage.getItem(STORAGE_KEY)
         : null;
 
-    let target: Lang = 'en';
+    let target: StoredLocale = 'en';
+    const valid: StoredLocale[] = ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'];
 
-    if (stored && (ALL as string[]).includes(stored)) {
-      target = stored as Lang;
+    if (stored && (valid as string[]).includes(stored)) {
+      target = stored as StoredLocale;
     } else if (typeof navigator !== 'undefined') {
       const lang = (navigator.languages?.[0] || navigator.language || 'en').toLowerCase();
       if (lang.startsWith('fi')) target = 'fi';
       else if (lang.startsWith('de')) target = 'de';
       else if (lang.startsWith('ja')) target = 'ja';
-      else if (lang.startsWith('es')) target = 'es';
       else if (lang.startsWith('pt')) target = 'pt-BR';
       else if (lang.startsWith('zh')) target = 'zh-CN';
+      else if (lang.startsWith('es')) target = 'es';
       else if (lang.startsWith('ko')) target = 'ko';
       else if (lang.startsWith('fr')) target = 'fr';
       else if (lang.startsWith('it')) target = 'it';
@@ -36,9 +42,8 @@ export default function LocaleAutoRedirect() {
       else if (lang.startsWith('sv')) target = 'sv';
     }
 
-    if (target !== 'en') {
-      navigate(`/${LANG_PREFIX[target]}`, { replace: true });
-    }
+    const prefix = URL_PREFIX[target];
+    if (prefix) navigate(prefix, { replace: true });
   }, [pathname, navigate]);
 
   return null;

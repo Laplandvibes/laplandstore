@@ -1,0 +1,175 @@
+{
+"title": "Rentierfell und Geweih, Pflege und Kauftipps",
+"kuvaus": "Warum ein Rentierfell haart, wie Sie es absaugen und wo Sie in Lappland ein Fell oder Geweihschmuck direkt aus der Werkstatt bekommen.",
+"h1": "Rentierfelle und Geweih aus Lappland",
+"johdanto": "Rentierhaar ist hohl, deshalb wärmt ein Fell so gut, und deshalb haart es auch. Wenn Sie wissen, wohin es in der Wohnung passt und wie man es absaugt, hält es viele Jahre. Weiter unten finden Sie Werkstätten, die Geweih verarbeiten, falls das Geschenk klein und leicht sein soll.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Woher das Fell kommt",
+"kappaleet": [
+"Ein Rentierfell ist ein Nebenprodukt der Fleischerzeugung. Der finnische Rundfunk Yle berichtete, dass in einem Herbst Zehntausende Felle im Abfall landeten, weil niemand sie kaufte. Wegen des Fells werden Rentiere nicht gehalten."
+]
+},
+{
+"id": "karva",
+"h2": "Es haart, und das ist normal",
+"kappaleet": [
+"Pokka in Rovaniemi verarbeitet seit 1969 Felle und bestätigt, was alle bemerken, die eines besitzen. Hohles Haar bricht leicht, ein neues Fell haart daher einige Monate lang. Danach lässt es nach, hört aber nie ganz auf. Eine dunkle Hose und ein Fell auf dem Stuhl passen schlecht zusammen."
+]
+},
+{
+"id": "hoito",
+"h2": "So pflegen Sie es",
+"luettelo": [
+"Saugen Sie es mit Bürstenaufsatz auf der niedrigsten Stufe ab, immer in Haarrichtung.",
+"Halten Sie das Fell kühl und trocken und schützen Sie es vor direkter Sonne.",
+"Lassen Sie keine schweren Möbel darauf stehen.",
+"Drehen Sie es ab und zu um, wenn es auf dem Boden liegt.",
+"Behalten Sie Hunde und Katzen im Auge, denn sie zupfen gern die Haare heraus."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Am besten liegt ein Fell flach, dann wird die Haut nicht unnötig belastet. Viele hängen es trotzdem an die Wand, und auch das geht."
+]
+},
+{
+"id": "taljat",
+"h2": "Wo Sie ein Fell kaufen können",
+"kappaleet": [
+"Die Fabrik von Pokka in Rovaniemi hat keinen Laden, fahren Sie also nicht dorthin. Felle gibt es in Geschenkläden."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"Das ist die einfachste Adresse im Zentrum, im Sampokeskus am zentralen Platz. Kaufen Sie das Fell zuletzt, dann müssen Sie die Rolle nicht den ganzen Tag tragen."
+],
+"kortti": {
+"myy": "Geschenke, Karten, Felle und Mumin-Produkte",
+"tekee": "Verkauft Produkte anderer Hersteller",
+"matka": "Im Sampokeskus am zentralen Platz von Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Weihnachtsmanndorf",
+"kappaleet": [
+"Im Dorf gibt es Felle im Laden des Christmas House, gleich neben den Kuscheltieren. Der Bus hält vor der Tür, das hilft bei einem großen Paket."
+],
+"kortti": {
+"myy": "Kuscheltiere, Felle und Polarkreis-Urkunden",
+"tekee": "Verkauft Produkte anderer Hersteller",
+"matka": "Im Weihnachtsmanndorf, neben der Bushaltestelle",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"In Levi verkauft Wood Jewel Felle und auch kleine Sitzunterlagen aus Rentierfell. Damit sitzen Sie am Lagerfeuer oder in der Skipause warm, und in den Rucksack passt die Unterlage auch."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Geweihprodukte",
+"tekee": "Fertigt in der eigenen Werkstatt in Kolari",
+"matka": "In der Fußgängerzone im Zentrum von Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Geweih ist ein leichtes Mitbringsel",
+"kappaleet": [
+"Aus Geweih entstehen Knöpfe, Anhänger, Schlüsselanhänger und Messergriffe. Kaufen Sie direkt in der Werkstatt, dann können Sie alles fragen, was Sie wissen möchten."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Weihnachtsmanndorf",
+"kappaleet": [
+"Die Schlüsselanhänger von Markku Valkama gibt es sogar mit Sternzeichen. Wenn Sie kleine Geschenke für acht Kollegen brauchen, sind Sie hier richtig, und auf jedem steht ein anderer Name."
+],
+"kortti": {
+"myy": "Geweihschmuck, Schlüsselanhänger und Kuksas",
+"tekee": "Fertigt die Geweihprodukte selbst",
+"matka": "Im Weihnachtsmanndorf, neben der Polarkreislinie",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauri fertigt seinen Schmuck nur aus dem Geweih lappländischer Rentiere. Es gibt auch Knöpfe, Nadeln und für Gitarristen ein graviertes Plektrum."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Schmuck aus Rentiergeweih",
+"tekee": "Fertigt in der eigenen Werkstatt",
+"matka": "Nah am Zentrum von Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"In dieser Silberwerkstatt in Hetta trifft Geweih auf Silber. Es entstehen Anhänger und Anstecker, und Sie können ein eigenes Muster oder einen eigenen Text bestellen."
+],
+"kortti": {
+"myy": "Silberschmuck, Geweihanhänger und Strickwaren aus der Region",
+"tekee": "Fertigt den Schmuck selbst",
+"matka": "Im Dorf Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"Das größte Geweihstück auf diesen Seiten ist ein Kronleuchter. In den Koffer passt er nicht, fragen Sie also nach dem Versand, bevor Sie sich in ihn verlieben."
+],
+"kortti": {
+"myy": "Lampen und Kerzenhalter aus Kelo-Holz und Geweih",
+"tekee": "In Äkäslompolo von Hand gefertigt",
+"matka": "Ausgestellt in einem Café im Dorf Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Felle gibt es überhaupt nur, weil es Rentierfleisch gibt. Das Rezept für das klassische Rentiergeschnetzelte steht bei [Lapland Food](https://laplandfood.com/de/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/de/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Sind Rentierfelle ethisch vertretbar?",
+"vastaus": "Ein Fell ist ein Nebenprodukt der Fleischerzeugung, und manche Felle bleiben ganz ungenutzt. Mit dem Kauf bekommt ein Material einen Wert, das sonst im Abfall landen kann. Wenn Sie auf tierische Produkte ganz verzichten, bleibt auch ein Nebenprodukt eines."
+},
+{
+"id": "k2",
+"kysymys": "Wie lange hält ein Rentierfell?",
+"vastaus": "Laut Pokka kann ein gut gepflegtes Fell über Generationen halten. Behandeln Sie es vorsichtig, denn das hohle Haar bricht leicht."
+},
+{
+"id": "k3",
+"kysymys": "Kann man ein Rentierfell draußen benutzen?",
+"vastaus": "Als Sitzunterlage auf einem Ausflug ja. Lassen Sie es nicht draußen liegen, denn ein Fell gehört ins Trockene und nicht in die Sonne."
+}
+]
+}

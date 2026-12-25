@@ -1,0 +1,120 @@
+{
+"title": "Shops in Inari, Silberschmuck und samisches Handwerk",
+"kuvaus": "In Inari kaufen Sie Schmuck direkt in der Werkstatt und samisches Handwerk, dessen Herkunft bekannt ist. Vier Adressen in der Reihenfolge unseres Rundgangs.",
+"h1": "Einkaufen in Inari, direkt an der Werkstatt",
+"johdanto": "Im Dorf Inari gibt es vier Geschäfte, in denen sich die Frage lohnt, wer das Stück in Ihrer Hand gemacht hat. In zwei davon wird im selben Haus gearbeitet. Unser Rundgang beginnt im Museum, denn nach der Ausstellung sehen Sie einen Gürtel oder eine Brosche mit anderen Augen.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Kommen Sie an einem Wochentag",
+"kappaleet": [
+"In der Wintersaison haben drei der vier Geschäfte nur von Montag bis Freitag geöffnet. Am Samstag kommen Sie in den Siida Shop, am Sonntag nicht einmal dorthin. Im Sommer ist es einfacher, dann öffnen Siida und Inarin Hopea jeden Tag. Die genauen Zeiten stehen auf den Websites von [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) und [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Zuerst Siida, dann über die Straße",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"In der Ausstellung des Sámi-Museums stehen samische Handwerkerinnen, Handwerker und Künstler von heute neben der Geschichte. Im Shop im Foyer nehmen Sie dieselben Materialien in die Hand, Zinnfaden, Geweih und Sisna, also gegerbtes Rentierleder. Die Arbeiten kommen aus ganz Sápmi, und vieles gibt es nur in kleinen Mengen. Für Kinder und Sprachinteressierte gibt es Bücher auf Inarisamisch, Skoltsamisch und Nordsamisch. Der Verkauf ist hier mehrwertsteuerfrei, zurückzufordern gibt es also nichts. Die Adresse ist Inarintie 46."
+],
+"kortti": {
+"myy": "Samisches Handwerk, Textilien, Leckereien und Bücher",
+"tekee": "Arbeiten aus Werkstätten und eigene Produkte",
+"matka": "In Siida, im Dorf Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Gegenüber von Siida fertigt Matti Qvick den Schmuck in einer eigenen Goldschmiedewerkstatt. In manchen Stücken steckt Gold vom Lemmenjoki, einem Fluss in derselben Gemeinde. Es gibt Ohrringe, Anhänger, Ringe und Herrenschmuck, und manchmal können Sie bei der Arbeit zusehen. Das Unternehmen nennt seine Stücke Schmuck aus Lappland und nicht samisches Handwerk, und das ist ehrlich. Die Adresse ist Inarintie 61."
+],
+"kortti": {
+"myy": "Silber- und Goldschmuck, teils mit Gold vom Lemmenjoki",
+"tekee": "Fertigt in der eigenen Goldschmiedewerkstatt",
+"matka": "Gegenüber von Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Eine Silberwerkstatt im alten Blockhaus",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Sami Laiti führt das Silberhandwerk von Petteri Laiti, der vorigen Generation, in einem denkmalgeschützten Haus von 1945 weiter. Hierher kommt man wegen der Silberbroschen, die Risku heißen, und wegen Ringen, Schließen und Knöpfen. Fragen Sie, woher das Muster einer Brosche stammt, denn die Muster zur samischen Tracht sagen etwas über die Person aus, die sie trägt. Sonderanfertigungen werden zurzeit nicht angenommen, wählen Sie also aus dem, was fertig ist. Laiti unterrichtet auch, rufen Sie deshalb an, wenn Sie am Vormittag kommen möchten. Die Adresse ist Lehtolantie 5."
+],
+"kortti": {
+"myy": "Silberbroschen, Ringe und anderes Duodji",
+"tekee": "Handarbeit aus der eigenen Silberwerkstatt",
+"matka": "Im Dorf Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Stoffe, Bücher und samische Musik",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Dieser Laden im samischen Kulturzentrum Sajos verkauft samisches Handwerk, und die Preise legen die Menschen fest, die es gemacht haben. Gegründet wurde er von Sámi Duodji ry, dem Verein der samischen Handwerkerinnen und Handwerker. Neben Schmuck und Tüchern gibt es Wollstoff, Bänder und anderes Material für eigene Arbeiten, Bücher in drei samischen Sprachen und Musik. Die Adresse ist Menesjärventie 2."
+],
+"kortti": {
+"myy": "Samisches Handwerk, Schmuck, Bücher und Musik",
+"tekee": "Verkauft Arbeiten samischer Hersteller",
+"matka": "Im Gebäude Sajos im Dorf Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Wenn Sie selbst etwas machen möchten",
+"kappaleet": [
+"Im Workshop von Taveämmi machen Sie Ihr Mitbringsel selbst, aus Naturmaterialien der Gegend. Die Plätze für die zwei Stunden verkauft Visit Inari, das Mindestalter ist zehn Jahre. Weitere Werkstätten, die Sie besuchen können, stehen auf unserer [Werkstattseite](/de/workshops/), und die Siegel erklärt die [Seite über samisches Handwerk](/de/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Ein Mittagessen und einen kurzen Spaziergang zwischen zwei Läden finden Sie auf der [Inari-Seite von LaplandVibes](https://laplandvibes.com/de/destination/inari/).",
+"ankkuri": "Inari-Seite von LaplandVibes",
+"osoite": "https://laplandvibes.com/de/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Wo kann ich in Inari Handwerk von Samen kaufen?",
+"vastaus": "Der Duodji Shop verkauft Arbeiten samischer Handwerkerinnen und Handwerker, und Samekki ist eine samische Silberwerkstatt. Im Siida Shop gibt es samisches Handwerk neben dem übrigen Museumssortiment."
+},
+{
+"id": "k2",
+"kysymys": "Kann man in Inari beim Silberschmieden zusehen?",
+"vastaus": "Manchmal, versprochen wird es aber nirgends. Die Werkstatt von Samekki können Sie während der Öffnungszeiten besuchen, und bei Inarin Hopea können Sie gelegentlich zusehen."
+},
+{
+"id": "k3",
+"kysymys": "Welche Geschäfte in Inari haben am Wochenende geöffnet?",
+"vastaus": "Im Winter öffnet am Samstag der Siida Shop. Am Sonntag sind alle vier geschlossen. Im Sommer haben Siida und Inarin Hopea jeden Tag geöffnet."
+}
+]
+}

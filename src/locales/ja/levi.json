@@ -1,0 +1,126 @@
+{
+"title": "レヴィのお店、お土産から服、食料品まで",
+"kuvaus": "レヴィで暖かいコート、名前入りのお土産、コテージ用の食料品はどこで買えるのか。出発日に荷物を預けられる場所も含めて、中心部のお店5軒を紹介します。",
+"h1": "レヴィのお店、到着日から出発日まで",
+"johdanto": "レヴィのお店は歩いて回れる範囲に集まっているので、買い物のために一日空ける必要はありません。ここでは、旅先で必要になる順に紹介します。まず足りないコートと食料品、次に夜の服、最後にお土産です。レヴィには手工芸品の店が少ないため、作り手がわかる店はどこかもはっきりお伝えします。",
+"osiot": [
+{
+"id": "saapuminen",
+"h2": "到着した日、寒さに驚いたら",
+"paikat": [
+{
+"id": "lumi-shop-levi",
+"h3": "Lumi Shop",
+"kappaleet": [
+"持ってきたコートが薄すぎたと気づくのは、たいてい最初の夜です。Lumi Shopでは、フィンランドのブランドJoutsenのダウンジャケットと寝具を扱い、ギフトやお土産も一緒に並んでいます。場所はLevintie沿い、Design Hotel LeviのフロントとClassic Pizzaの間です。"
+],
+"kortti": {
+"myy": "Joutsenのダウンジャケットとお土産",
+"tekee": "他社ブランドを販売",
+"matka": "Design Hotel Leviの隣",
+"linkki": "https://www.levi.fi/en/services/lumi-shop/",
+"aukiolo_linkki": "https://www.levi.fi/en/services/lumi-shop/"
+}
+},
+{
+"id": "ruoka",
+"h3": "食料品店とAlko",
+"kappaleet": [
+"コテージの冷蔵庫に入れる食料は、K-Supermarket LeviMarketかS-marketで買えます。どちらも中心部にあります。国営の酒類販売店Alkoは、LeviraittiのS-marketと同じ建物に入っています。身分証明書をお持ちください。レヴィのAlkoでは、30歳未満に見える人は全員、グループの場合は同行者も全員、年齢を確認されます。"
+]
+}
+]
+},
+{
+"id": "vaatteet",
+"h2": "スキーウェア以外の服も",
+"paikat": [
+{
+"id": "fabe-levi",
+"h3": "Fabe Levi",
+"kappaleet": [
+"ベースレイヤーよりきちんとした服で夕食に出かけたいとき、頼りになるのがFabeです。よそ行きから普段着まで、女性と男性の服をそろえたごく普通の洋服店で、お土産店のふりもしていません。住所はHiihtäjänkuja 10です。"
+],
+"kortti": {
+"myy": "お出かけ着と普段着",
+"tekee": "他社ブランドを販売",
+"matka": "レヴィ中心部",
+"linkki": "https://www.fabe.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+},
+{
+"id": "lisbet-levi",
+"h3": "Lisbet Levi",
+"kappaleet": [
+"Marimekko、Aarikka、Pentik、Shepherdが1軒にそろい、ホームテキスタイルや服もあります。Lisbetはユリトルニオから来た店で、そちらにも店舗があります。レヴィでフィンランドデザインの贈り物を買うなら、ここがいちばん手軽です。住所はKeskuskuja 2 Bです。"
+],
+"kortti": {
+"myy": "Marimekko、Aarikka、Pentik、ホームテキスタイル",
+"tekee": "他社ブランドを販売",
+"matka": "レヴィ中心部",
+"linkki": "https://www.lisbetmuoti.fi",
+"aukiolo_linkki": "https://www.levi.fi/en/info/openinghours/shops/"
+}
+}
+]
+},
+{
+"id": "lahto",
+"h2": "最終日はお土産と荷物の預け先",
+"paikat": [
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel",
+"kappaleet": [
+"レヴィでお土産を一つだけ買うなら、ここにしましょう。Wood Jewelのプーッコ（puukko、フィンランドの小型ナイフ）、ククサ（木のカップ）、トナカイの角の品は、コラリにある自社工房で作られています。プーッコの刃には無料で名前を入れてもらえます。材料は、フィンランド産のカーリーバーチ（縮れ杢の白樺）、染色した積層バーチ、トナカイの角です。いちばん安い品は5ユーロもしません。他の作り手によるシルバージュエリー、毛皮、サウナ用テキスタイルも置いているので、自社製の品が欲しいときは店員に聞いてください。店は歩行者専用通りのTorikuja 4 Bにあります。"
+],
+"kortti": {
+"myy": "ナイフ、ククサ、トナカイの角細工",
+"tekee": "コラリの自社工房で制作",
+"matka": "レヴィ中心部の歩行者専用通り",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "joulupukin-postikonttori-levi",
+"h3": "サンタクロースの郵便局とショップ",
+"kappaleet": [
+"ここでカードを書くと、サンタクロースの特別な消印が押され、赤い魔法のポストから旅立ちます。ショップには、クリスマス用品、お土産、地元の手工芸品が一年中そろっています。立ち寄るいちばん実用的な理由は、荷物の預かりです。朝に部屋を出て、飛行機は夜という日に助かります。住所はLeviraitti 26です。"
+],
+"kortti": {
+"myy": "ポストカード、クリスマス用品、お土産",
+"tekee": "他の作り手の作品を販売",
+"matka": "レヴィ中心部",
+"linkki": "https://www.santaspostofficelevi.fi",
+"aukiolo_linkki": "https://www.santaspostofficelevi.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "荷造りが済んだら、キッティラ空港やコラリの列車へ向かうバスを[レヴィの交通ガイド](https://laplandtransport.com/ja/city/levi/)で調べましょう。",
+"ankkuri": "レヴィの交通ガイド",
+"osoite": "https://laplandtransport.com/ja/city/levi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "レヴィにスーパーはありますか？",
+"vastaus": "はい。中心部にK-Supermarket LeviMarketとS-marketがあります。営業時間は[レヴィの観光サイト](https://www.levi.fi/en/info/openinghours/shops/)で確認できます。"
+},
+{
+"id": "k2",
+"kysymys": "レヴィで手作りのお土産は買えますか？",
+"vastaus": "はい。Wood Jewelはプーッコ、ククサ、角細工をコラリの自社工房で作り、レヴィ中心部で販売しています。サンタクロースの郵便局にも、地元の作り手の作品があります。"
+},
+{
+"id": "k3",
+"kysymys": "出発日に荷物を預けられる場所はありますか？",
+"vastaus": "Leviraittiにあるサンタクロースの郵便局で荷物を預けられます。料金と営業時間はお店に確認してください。"
+}
+]
+}

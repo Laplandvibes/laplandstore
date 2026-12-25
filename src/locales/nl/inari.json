@@ -1,0 +1,120 @@
+{
+"title": "Winkels in Inari, edelsmeden en Sámi-ambacht",
+"kuvaus": "In Inari koopt u een sieraad bij de smid zelf en Sámi-ambacht in een winkel die de makers kent. Vier adressen, en in welke volgorde u ze bezoekt.",
+"h1": "Winkels in Inari, op zoek naar de maker",
+"johdanto": "In het dorp Inari zijn vier winkels waar het loont om te vragen wie iets heeft gemaakt. In twee ervan werkt de maker in het gebouw zelf. De route begint bij het museum, want na de tentoonstelling kijkt u met andere ogen naar een riem of een risku, een zilveren broche.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Kom op een doordeweekse dag",
+"kappaleet": [
+"In het winterseizoen zijn drie van de vier winkels alleen op werkdagen open. Op zaterdag kunt u terecht bij Siida Shop, op zondag zelfs daar niet. In de zomer is het makkelijker, want dan zijn Siida en Inarin Hopea elke dag open. De precieze tijden vindt u op de websites van [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) en [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Eerst naar Siida, dan de weg over",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"In de tentoonstelling van het Sámi-museum staan de Sámi-ambachtslieden en kunstenaars van nu naast de geschiedenis. In de winkel in de hal houdt u dezelfde materialen in uw hand, namelijk tindraad, gewei en sisna (gelooid rendierleer). Het werk komt uit heel Sápmi, het gebied van de Sámi, en van veel stukken is er maar een kleine serie. Voor een kind of een taalliefhebber zijn er boeken in het Inari-Sámi, Skolt-Sámi en Noord-Sámi. De verkoop is vrij van btw, dus u hoeft niets terug te vragen. Het adres is Inarintie 46."
+],
+"kortti": {
+"myy": "Sámi-ambacht, textiel, lekkers en boeken",
+"tekee": "Werk van ambachtslieden en eigen producten",
+"matka": "In Siida, in het dorp Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Tegenover Siida maakt goudsmid Matti Qvick de sieraden in de eigen werkplaats. In sommige zit goud uit Lemmenjoki, dat in deze zelfde gemeente is gewassen. U vindt er oorbellen, hangers, ringen en herensieraden, en soms kunt u de smid vanuit de winkel aan het werk zien. Het bedrijf noemt zijn producten Laplandse sieraden en geen Sámi-ambacht, en is daar duidelijk over. Het adres is Inarintie 61."
+],
+"kortti": {
+"myy": "Zilveren en gouden sieraden, soms met goud uit Lemmenjoki",
+"tekee": "Gemaakt door de goudsmid zelf",
+"matka": "Tegenover Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Een zilverwerkplaats in een oud blokhuis",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Zilversmid Sami Laiti zet het werk van vader Petteri Laiti voort in een werkplaats in een beschermd huis uit 1945. Hier komt u voor zilveren risku’s, ringen, sluitingen en knopen. Vraag uit welke streek het model van een risku komt, want bij de sieraden van de Sámi-klederdracht vertellen de patronen iets over wie ze draagt. Bestellingen op maat worden nu niet aangenomen, dus kies uit wat er klaarligt. Laiti geeft ook les, en daarom kunt u een bezoek in de ochtend beter telefonisch afspreken. Het adres is Lehtolantie 5."
+],
+"kortti": {
+"myy": "Zilveren broches, ringen en andere duodji",
+"tekee": "Gemaakt door de zilversmid zelf",
+"matka": "In het dorp Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Stof, boeken en Sámi-muziek",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"Deze winkel in het Sámi-cultuurcentrum Sajos verkoopt werk van Sámi-ambachtslieden, en de makers bepalen hun prijzen zelf. De winkel is opgericht door Sámi Duodji ry, de eigen vereniging van de ambachtslieden. Naast sieraden en sjaals vindt u er wollen laken, linten en andere materialen voor eigen werk, boeken in drie Sámi-talen en muziek. Het adres is Menesjärventie 2."
+],
+"kortti": {
+"myy": "Sámi-ambacht, sieraden, boeken en muziek",
+"tekee": "Verkoopt werk van Sámi-makers",
+"matka": "In het gebouw Sajos in het dorp Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Als u zelf iets wilt maken",
+"kappaleet": [
+"In de werkplaats van Taveämmi maakt u uw eigen souvenir van natuurlijke materialen uit de streek. De workshop duurt twee uur, plaatsen boekt u bij Visit Inari en de minimumleeftijd is tien jaar. Andere werkplaatsen die u kunt bezoeken, staan op onze [pagina over werkplaatsen](/nl/workshops/), en wat de keurmerken betekenen, leest u op de [pagina over Sámi-ambacht](/nl/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Een lunchadres en een korte wandeling tussen de winkels door vindt u op de [pagina over Inari](https://laplandvibes.com/nl/destination/inari/).",
+"ankkuri": "pagina over Inari",
+"osoite": "https://laplandvibes.com/nl/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Waar in Inari koop ik handwerk dat door Sámi is gemaakt?",
+"vastaus": "Duodji Shop verkoopt werk van Sámi-ambachtslieden, en bij Samekki is de zilversmid zelf Sámi. Siida Shop heeft Sámi-ambacht naast de rest van het assortiment van de museumwinkel."
+},
+{
+"id": "k2",
+"kysymys": "Kan ik in Inari een zilversmid aan het werk zien?",
+"vastaus": "Soms wel, maar niemand belooft het. Bij Samekki kunt u tijdens openingstijden de werkplaats bezoeken, en bij Inarin Hopea kunt u het werk af en toe volgen."
+},
+{
+"id": "k3",
+"kysymys": "Welke winkels in Inari zijn in het weekend open?",
+"vastaus": "In de winter is Siida Shop op zaterdag open. Op zondag zijn deze vier winkels dicht. In het zomerseizoen zijn Siida en Inarin Hopea elke dag open."
+}
+]
+}

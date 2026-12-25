@@ -1,0 +1,175 @@
+{
+"title": "Pelle e corno di renna, cura e dove comprare",
+"kuvaus": "Perché una pelle di renna perde il pelo, come passarci l’aspirapolvere e dove comprare in Lapponia una pelle o un gioiello di corno in laboratorio.",
+"h1": "Pelli e corno di renna dalla Lapponia",
+"johdanto": "Il pelo della renna è cavo, per questo una pelle tiene caldo e per questo perde pelo. Se sa dove metterla in casa e come passarci l’aspirapolvere, dura anni. Più sotto trova i laboratori che lavorano il corno, per un regalo piccolo e leggero.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Da dove viene la pelle",
+"kappaleet": [
+"La pelle di renna è un sottoprodotto della carne. L’emittente finlandese Yle ha raccontato che in un autunno decine di migliaia di pelli finirono tra i rifiuti perché nessuno le comprava. Le renne non si allevano per la pelle."
+]
+},
+{
+"id": "karva",
+"h2": "Perde il pelo, ed è normale",
+"kappaleet": [
+"Pokka, a Rovaniemi, lavora le pelli dal 1969 e conferma quello che nota chiunque ne abbia una. Il pelo cavo si spezza facilmente, quindi una pelle nuova ne perde per qualche mese. Poi diminuisce, ma non smette mai del tutto. Pantaloni scuri e una pelle sulla sedia non vanno d’accordo."
+]
+},
+{
+"id": "hoito",
+"h2": "Come averne cura",
+"luettelo": [
+"Passi l’aspirapolvere con la spazzola alla potenza minima, nel verso del pelo.",
+"Tenga la pelle al fresco e all’asciutto, lontano dal sole diretto.",
+"Non ci lasci sopra mobili pesanti.",
+"La giri ogni tanto se sta sul pavimento.",
+"Tenga d’occhio cani e gatti, a cui piace strappare il pelo."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Una pelle sta meglio distesa, perché così non viene tirata inutilmente. Molti la appendono comunque al muro, e va bene anche così."
+]
+},
+{
+"id": "taljat",
+"h2": "Dove comprare una pelle",
+"kappaleet": [
+"La fabbrica Pokka di Rovaniemi non ha un negozio, quindi non ci vada. Le pelli si vendono nei negozi di regali."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"È l’indirizzo più semplice in centro, al Sampokeskus, sulla piazza centrale. Compri la pelle per ultima, così non dovrà portarsi dietro il rotolo tutto il giorno."
+],
+"kortti": {
+"myy": "Regali, biglietti, pelli e prodotti dei Mumin",
+"tekee": "Vende prodotti di altri",
+"matka": "Al Sampokeskus, sulla piazza centrale di Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Villaggio di Babbo Natale",
+"kappaleet": [
+"Al villaggio le pelli si trovano nel negozio Christmas House, accanto ai peluche. L’autobus ferma davanti alla porta, e con un pacco grande è comodo."
+],
+"kortti": {
+"myy": "Peluche, pelli e certificati del Circolo Polare",
+"tekee": "Vende prodotti di altri",
+"matka": "Al Villaggio di Babbo Natale, accanto alla fermata dell’autobus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"A Levi Wood Jewel vende pelli e anche piccole sedute in pelle di renna. Ci si siede al caldo accanto al fuoco o durante una pausa sugli sci, e stanno nello zaino."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e oggetti in corno",
+"tekee": "Produce nel proprio laboratorio di Kolari",
+"matka": "Nella via pedonale, nel centro di Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Il corno è un regalo leggero",
+"kappaleet": [
+"Con il corno si fanno bottoni, ciondoli, portachiavi e manici di coltello. Lo compri in laboratorio e potrà chiedere tutto quello che vuole."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Villaggio di Babbo Natale",
+"kappaleet": [
+"I portachiavi di Markku Valkama ci sono persino con i segni zodiacali. Se Le servono piccoli regali per otto colleghi, è il posto giusto, con un nome diverso su ognuno."
+],
+"kortti": {
+"myy": "Gioielli in corno, portachiavi e kuksa",
+"tekee": "Fa da sé gli oggetti in corno",
+"matka": "Al Villaggio di Babbo Natale, accanto alla linea del Circolo Polare",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauri fa i suoi gioielli solo con corno di renne lapponi. Ci sono anche bottoni, aghi e un plettro inciso per chi suona la chitarra."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e gioielli in corno di renna",
+"tekee": "Produce nel proprio laboratorio",
+"matka": "Vicino al centro di Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"In questo laboratorio d’argento di Hetta il corno incontra l’argento. Si fanno ciondoli e spille, e può chiedere un motivo o un testo Suo."
+],
+"kortti": {
+"myy": "Gioielli d’argento, ciondoli in corno e maglieria locale",
+"tekee": "Fa da sé i gioielli",
+"matka": "Nel paese di Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"Il pezzo in corno più grande di queste pagine è un lampadario. In valigia non entra, quindi chieda della spedizione prima di innamorarsene."
+],
+"kortti": {
+"myy": "Lampade e portacandele in kelo e corno",
+"tekee": "Fatto a mano ad Äkäslompolo",
+"matka": "Esposto in un caffè del villaggio di Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Senza la carne di renna non ci sarebbero nemmeno le pelli. La ricetta classica della renna saltata in padella è su [Lapland Food](https://laplandfood.com/it/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/it/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Comprare una pelle di renna è etico?",
+"vastaus": "La pelle è un sottoprodotto della carne, e alcune restano del tutto inutilizzate. Comprandone una si dà valore a un materiale che altrimenti può finire tra i rifiuti. Se evita del tutto i prodotti animali, anche un sottoprodotto lo è."
+},
+{
+"id": "k2",
+"kysymys": "Quanto dura una pelle di renna?",
+"vastaus": "Secondo Pokka una pelle ben tenuta può durare per generazioni. La maneggi con delicatezza, perché il pelo cavo si spezza facilmente."
+},
+{
+"id": "k3",
+"kysymys": "Si può usare una pelle di renna all’aperto?",
+"vastaus": "Per sedersi durante una gita, sì. Non la lasci fuori, perché una pelle va tenuta all’asciutto e lontano dal sole."
+}
+]
+}

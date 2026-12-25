@@ -1,0 +1,115 @@
+{
+"title": "萨米手工艺 duodji，标志与购买地点",
+"kuvaus": "Sámi Duodji 和 Sámi Made 两个标志说明什么，该向卖家问些什么，在拉普兰哪里能买到萨米人制作的手工艺品和首饰，本页都有说明。",
+"h1": "拉普兰的萨米手工艺品与首饰",
+"johdanto": "duodji 是萨米人亲手制作的物件，形状在一代代人的使用中打磨而成。本页告诉您两个标志各自承诺什么，没有标志又意味着什么，以及哪些店说得出制作者。首饰也写在这里，因为买首饰最容易弄错。",
+"osiot": [
+{
+"id": "merkit",
+"h2": "两个标志，两种承诺",
+"kappaleet": [
+"Sámi Duodji 表示，这件东西出自萨米手工艺人之手，并遵循传统的材料、技法和形制。Sámi Made 表示，制作方是萨米人或萨米人拥有的企业。它不只用于手工艺品，甚至可以用于数字产品。两个标志都归萨米人民所有，由萨米理事会（Saami Council）管理。在芬兰，Sámi Duodji 标志的相关事务由伊纳里的 Sámi Duodji ry 协会负责。"
+]
+},
+{
+"id": "ilman",
+"h2": "没有标志怎么办",
+"kappaleet": [
+"没有标志，还不能证明什么。Duodji Shop 说，纯粹作为纪念品制作的东西不会加标志，也不是每位萨米制作者都会在网站上提到标志。这时，三个问题会有帮助。这是谁做的，在哪里做的，用什么材料做的。如果卖家答得出名字，您就已经离答案不远了。如果回答含糊，那就因为喜欢而买，不要当作萨米手工艺品来买。"
+]
+},
+{
+"id": "korut",
+"h2": "首饰和 risku",
+"kappaleet": [
+"risku 是银胸针，也是萨米传统服饰的一部分。伊纳里的银匠 Sami Laiti 写道，许多萨米人会单独佩戴 risku，以此表明自己的身份，所以别人可能会把佩戴者也当成萨米人。耳环没有同样的分量。Laiti 说，关于其他人可以佩戴什么，并没有大家共同认可的准则。不过，购买萨米制作者的作品，能支持制作者的生计。拉普兰也有一些漂亮的首饰，并不是萨米手工艺品。比如 Inarin Hopea 说自己做的是拉普兰首饰，那是另一回事。"
+]
+},
+{
+"id": "ostopaikat",
+"h2": "在哪里买",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop，伊纳里",
+"kappaleet": [
+"从这里开始最稳妥，因为店家说自己只卖萨米人制作的产品。店铺背后的协会，也就是在芬兰负责 Sámi Duodji 标志的那一家。店在伊纳里村的 Sajos 里，订单可以寄往许多国家。"
+],
+"kortti": {
+"myy": "萨米手工艺品、首饰、书籍和音乐",
+"tekee": "销售萨米制作者的作品",
+"matka": "伊纳里村的 Sajos 内",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki，伊纳里",
+"kappaleet": [
+"如果想见到做首饰的人，就在这里买。Sami Laiti 单件或小批量制作首饰，每一件都亲自检查。Laiti 把自己的作品称为 duodji，但网站上没有提到标志。看银饰上的戳记，就知道它出自这间工坊。"
+],
+"kortti": {
+"myy": "银胸针 risku、戒指和其他 duodji",
+"tekee": "银匠亲手制作",
+"matka": "伊纳里村内",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop，伊纳里",
+"kappaleet": [
+"在博物馆商店里，duodji 只是几个专区中的一个。如果您想先看展览再挑选，这里很合适。看中某件东西时，请问问是谁做的，因为店里也有小企业的礼品。"
+],
+"kortti": {
+"myy": "萨米手工艺品、纺织品、美食和书籍",
+"tekee": "手工艺人的作品，加上自家产品",
+"matka": "伊纳里村的 Siida 内",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop，罗瓦涅米",
+"kappaleet": [
+"如果行程到不了伊纳里，罗瓦涅米有个好选择，就是 Wigel 的驯鹿皮革包。包上带有 Sámi Made 标志，制作者是 Jaana Aikio 和 Taija Aikio。"
+],
+"kortti": {
+"myy": "驯鹿皮革包和钱包",
+"tekee": "Wigel 自家制作皮具",
+"matka": "罗瓦涅米市中心",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "萨米民族日在 2 月 6 日，[另有一篇文章专门介绍](https://laplandvibes.com/cn/blog/sami-national-day-6-february/)。",
+"ankkuri": "另有一篇文章专门介绍",
+"osoite": "https://laplandvibes.com/cn/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "怎么辨认萨米手工艺品？",
+"vastaus": "找 Sámi Duodji 标志，或者问制作者的名字和所在地。光有一条彩色织带或一块驯鹿角，并不能让一件东西成为萨米手工艺品。"
+},
+{
+"id": "k2",
+"kysymys": "不是萨米人，可以佩戴萨米首饰吗？",
+"vastaus": "银匠 Sami Laiti 说，并没有大家共同认可的准则。不过 risku 是一种分量很重的象征，佩戴的人知道这一点比较好。耳环没有同样的含义。"
+},
+{
+"id": "k3",
+"kysymys": "哪里能买到萨米首饰？",
+"vastaus": "可以向 Samekki 的银匠买，也可以去 Duodji Shop，两家都在伊纳里。Siida Shop 有多位制作者的首饰。"
+}
+]
+}

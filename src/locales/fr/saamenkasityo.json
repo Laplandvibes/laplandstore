@@ -1,0 +1,115 @@
+{
+"title": "Artisanat sâme, le label Duodji et où acheter",
+"kuvaus": "Ce que disent les labels Sámi Duodji et Sámi Made, quoi demander en boutique et où acheter en Laponie de l’artisanat et des bijoux faits par des Sâmes.",
+"h1": "Artisanat et bijoux sâmes en Laponie",
+"johdanto": "Le duodji est un objet fait à la main par une personne sâme, dans une forme que des générations d’usage ont affinée. Cette page explique ce que promettent les deux labels, ce que signifie leur absence et quelles boutiques peuvent dire qui a fabriqué l’objet. Nous parlons aussi des bijoux, car c’est là que l’on se trompe le plus facilement.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Deux labels, deux promesses différentes",
+"kappaleet": [
+"Sámi Duodji indique qu’un objet est l’œuvre d’un artisan sâme et qu’il suit des matières, des techniques et des formes traditionnelles. Sámi Made indique qu’il vient d’une personne sâme ou d’une entreprise détenue par des Sâmes. Ce label peut figurer sur autre chose que de l’artisanat, même sur des produits numériques. Les deux labels appartiennent au peuple sâme et sont gérés par le Conseil sâme. En Finlande, c’est Sámi Duodji ry, à Inari, qui s’occupe du label Sámi Duodji."
+]
+},
+{
+"id": "ilman",
+"h2": "Quand il n’y a pas de label",
+"kappaleet": [
+"Seule, l’absence de label ne prouve rien. Duodji Shop explique que les objets conçus comme de simples souvenirs ne sont pas marqués, et tous les ateliers sâmes ne mentionnent pas le label sur leur site. Trois questions aident. Qui l’a fait, où a-t-il été fait et en quoi est-il ? Si la réponse contient un nom, vous y êtes presque. Si elle reste vague, achetez l’objet parce qu’il vous plaît, et non comme de l’artisanat sâme."
+]
+},
+{
+"id": "korut",
+"h2": "Les bijoux et le risku",
+"kappaleet": [
+"Le risku est une broche en argent qui fait partie du costume sâme. Sami Laiti, de l’atelier d’argenterie d’Inari, écrit que beaucoup de Sâmes portent un risku seul, comme signe d’identité, et que l’on peut donc prendre pour sâme la personne qui le porte. Les boucles d’oreilles n’ont pas le même poids. Laiti ajoute qu’il n’existe pas de règle commune sur ce que les autres peuvent porter. Acheter à un atelier sâme aide en tout cas à en faire vivre les artisans. On trouve aussi en Laponie de beaux bijoux qui ne sont pas de l’artisanat sâme. Inarin Hopea, par exemple, dit faire des bijoux de Laponie, et c’est autre chose."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Où acheter",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"C’est l’endroit le plus sûr pour commencer, car la boutique dit ne vendre que des produits faits par des Sâmes. Derrière elle se trouve la même association qui s’occupe du label Sámi Duodji en Finlande. Elle est dans le bâtiment Sajos, au village d’Inari, et elle expédie dans de nombreux pays."
+],
+"kortti": {
+"myy": "Artisanat sâme, bijoux, livres et musique",
+"tekee": "Vend le travail d’artisans sâmes",
+"matka": "Dans le bâtiment Sajos, au village d’Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Achetez votre bijou ici si vous voulez savoir de qui il vient. Sami Laiti travaille à la pièce ou en petites séries et contrôle chaque objet en personne. Les pièces sont décrites comme du duodji, mais le site ne parle pas du label. Le poinçon sur l’argent montre qu’une pièce sort de cet atelier."
+],
+"kortti": {
+"myy": "Broches en argent, bagues et autre duodji",
+"tekee": "Fait à la main dans l’atelier",
+"matka": "Au village d’Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"À la boutique du musée, le duodji est un rayon parmi d’autres. Elle vous conviendra si vous voulez voir l’exposition d’abord et choisir ensuite. Demandez qui a fait la pièce qui vous plaît, car on y vend aussi des cadeaux de petites entreprises."
+],
+"kortti": {
+"myy": "Artisanat sâme, textiles, gourmandises et livres",
+"tekee": "Travail d’artisans et produits propres",
+"matka": "À Siida, au village d’Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Si votre voyage ne va pas jusqu’à Inari, les sacs en cuir de renne Wigel sont un bon choix à Rovaniemi. Ils portent le label Sámi Made et sont faits par Jaana et Taija Aikio."
+],
+"kortti": {
+"myy": "Sacs et portefeuilles en cuir de renne",
+"tekee": "Wigel fabrique sa maroquinerie",
+"matka": "Centre de Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "La fête nationale sâme a lieu le 6 février, et nous lui consacrons [un article à part](https://laplandvibes.com/fr/blog/sami-national-day-6-february/).",
+"ankkuri": "un article à part",
+"osoite": "https://laplandvibes.com/fr/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Comment reconnaître l’artisanat sâme ?",
+"vastaus": "Cherchez le label Sámi Duodji, ou demandez qui a fait l’objet et où. Un ruban coloré ou un morceau de bois de renne ne suffit pas à en faire de l’artisanat sâme."
+},
+{
+"id": "k2",
+"kysymys": "Peut-on porter un bijou sâme sans être sâme ?",
+"vastaus": "Il n’existe pas de règle commune, dit Sami Laiti, de l’atelier Samekki. Le risku est toutefois un symbole fort, et il est bon de le savoir quand on en porte un. Les boucles d’oreilles n’ont pas la même signification."
+},
+{
+"id": "k3",
+"kysymys": "Où acheter des bijoux sâmes ?",
+"vastaus": "À l’atelier Samekki et au Duodji Shop, tous deux à Inari. Siida Shop vend les bijoux de plusieurs ateliers."
+}
+]
+}

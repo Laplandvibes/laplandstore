@@ -1,0 +1,146 @@
+{
+"title": "Villaggio di Babbo Natale, i negozi e cosa comprare",
+"kuvaus": "Quali negozi del Villaggio di Babbo Natale incidono i nomi gratis, chi produce in proprio e dove si trova il certificato del Circolo Polare.",
+"h1": "I negozi del Villaggio di Babbo Natale",
+"johdanto": "Al Villaggio di Babbo Natale le stesse renne, gli stessi coltelli e gli stessi peluche tornano di scaffale in scaffale. Conviene sapere prima quali sono i due negozi che incidono i nomi e chi lavora il corno di renna in proprio. Ecco sei negozi con un buon motivo per entrare in ognuno, tutti lungo la stessa breve passeggiata.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Un regalo con il nome sopra",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Cominci da qui se vuole qualcosa di piccolo che non esce da una fabbrica. In un laboratorio di Rovaniemi Markku Valkama fa portachiavi, gioielli e apribottiglie in corno di renna, e incide un nome a mano senza costi aggiuntivi. Sulla kuksa il nome è inciso a fuoco nel legno, sempre gratis. Nel negozio online la maggior parte dei piccoli oggetti costa circa 20 euro o meno. Il negozio è nella capanna Roosevelt, accanto alla linea del Circolo Polare. Costruita nel 1950, è l’edificio più vecchio del villaggio."
+],
+"kortti": {
+"myy": "Gioielli in corno, portachiavi e kuksa",
+"tekee": "Fa da sé gli oggetti in corno",
+"matka": "Al Villaggio di Babbo Natale, accanto alla linea del Circolo Polare",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini al Circolo Polare",
+"kappaleet": [
+"Se nella Sua lista c’è qualcuno che pesca, caccia o cucina, passi da Marttiini. All’acquisto incidono gratis un nome sulla lama, e il negozio fa anche pacchi regalo. È vicino all’ufficio postale principale di Babbo Natale. Il marchio ha un altro negozio nel centro di Rovaniemi, quindi non è obbligatorio scegliere il coltello con le dita gelate."
+],
+"kortti": {
+"myy": "Puukko, leuku e coltelli da cucina",
+"tekee": "Marchio proprio di coltelli, nessun laboratorio in negozio",
+"matka": "Centro di Rovaniemi e Villaggio di Babbo Natale",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Due negozi nella casa dei regali",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Qui il tema è l’aurora boreale. La si ritrova in tutto l’assortimento, insieme a gioielli, oggetti in corno e bambole lapponi. Quasi tutto è fatto da altri, una parte è dell’azienda. Il negozio è al Circolo Polare dal 2009 e si trova nella casa dei regali, in mezzo al villaggio."
+],
+"kortti": {
+"myy": "Regali a tema aurora, gioielli e oggetti in corno",
+"tekee": "Per lo più lavori di altri",
+"matka": "Nella casa dei regali, in mezzo al villaggio",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"Nello stesso edificio trova anche tutta la gamma classica, con coltelli, kuksa, articoli in pelle e cose da mangiare. L’azienda dice di fare souvenir da 40 anni, ma non tutto quello che c’è sugli scaffali è suo. Se per Lei è importante, chieda chi l’ha fatto. I due negozi sono così vicini che confrontare i prezzi richiede un minuto."
+],
+"kortti": {
+"myy": "Souvenir, coltelli, kuksa e articoli in pelle",
+"tekee": "In parte prodotti propri, in parte di altri",
+"matka": "Nella casa dei regali, in mezzo al villaggio",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Da Babbo Natale dritti in negozio",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Le famiglie finiscono spesso qui. Incontrare Babbo Natale è gratis, e in negozio aspettano i peluche della renna Viti e dell’husky Sisu. Ci sono anche il certificato del Circolo Polare, le pelli di renna e gli articoli della squadra di calcio locale, l’FC Santa Claus. Non lo confonda con il più grande Christmas House Shop, nello stesso cortile."
+],
+"kortti": {
+"myy": "Peluche, pelli e certificati del Circolo Polare",
+"tekee": "Vende prodotti di altri",
+"matka": "Al Villaggio di Babbo Natale, accanto alla fermata dell’autobus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Ceramica di Posio sotto un soffitto di semi",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Alzi gli occhi appena entra. Il soffitto è coperto da Riding the Wind, un’opera di Anu Pentik fatta di centinaia di semi di ceramica. Le stoviglie nascono nella fabbrica di Posio, quindi la tazza viene davvero dalla Lapponia. Tessili e oggetti per la casa cambiano con la stagione. L’indirizzo è Joulumaantie 1."
+],
+"kortti": {
+"myy": "Ceramica fatta a Posio e tessili",
+"tekee": "Marchio proprio, ceramica fatta a Posio",
+"matka": "Al Villaggio di Babbo Natale",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Come arrivare in autobus",
+"kappaleet": [
+"L’autobus locale 8 e quello dell’aeroporto fermano entrambi accanto a Christmas House. Quello dell’aeroporto collega la stazione, il centro, il villaggio e l’aeroporto, e non accetta contanti. Se arriva in auto, davanti a Christmas House il parcheggio è gratuito. Per i negozi in città c’è la nostra [pagina su Rovaniemi](/it/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "L’ufficio di Babbo Natale, la posta principale e tutto il resto sono in questa [guida al Villaggio di Babbo Natale](https://laplandchristmas.com/it/santa-village/).",
+"ankkuri": "guida al Villaggio di Babbo Natale",
+"osoite": "https://laplandchristmas.com/it/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Che cosa è gratis al Villaggio di Babbo Natale?",
+"vastaus": "Incontrare Babbo Natale a Christmas House è gratis, la foto invece si paga. Anche attraversare la linea del Circolo Polare è gratis, il certificato no."
+},
+{
+"id": "k2",
+"kysymys": "Dove far incidere un nome su un souvenir?",
+"vastaus": "Rovaniemi Souvenirs Shop incide il corno e marchia a fuoco i nomi sulle kuksa. Marttiini incide le lame dei coltelli. Nessuno dei due lo fa pagare."
+},
+{
+"id": "k3",
+"kysymys": "Come si arriva da Rovaniemi al Villaggio di Babbo Natale?",
+"vastaus": "Prenda l’autobus 8 o quello dell’aeroporto. Entrambi fermano accanto a Christmas House."
+}
+]
+}

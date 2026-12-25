@@ -1,0 +1,118 @@
+{
+"title": "萨利色尔卡的商店，村里和山丘顶上",
+"kuvaus": "萨利色尔卡有莓果酱、新鲜面包、考尼斯帕山丘顶上的礼品店，还有一家老奶奶织毛衣的家庭农场。本页介绍四个购物地点和前往方法。",
+"h1": "萨利色尔卡的商店，从村里到山丘",
+"johdanto": "在萨利色尔卡购物，有三个方向可选。村中心有购物中心，山丘顶上有礼品店，E75 公路沿线有一家家庭农场和 Kakslauttanen 的艺术品店。每个地方卖的东西都不一样，您顺路去哪里，就选哪里。",
+"osiot": [
+{
+"id": "kyla",
+"h2": "村中心有能吃的伴手礼",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Kuukkeli 的伴手礼是用来吃的。店家自己做莓果酱、果冻、糖浆和果汁，自家烘焙房每天都开炉。烘焙点心从早上开始卖，卖完为止，所以下午货架可能已经空了。纪念品和纺织品来自其他制作者。店铺在 Kuukkeli 购物中心里，地址是 Saariseläntie 1。"
+],
+"kortti": {
+"myy": "莓果酱、烘焙点心和纪念品",
+"tekee": "自家制作果酱和烘焙点心",
+"matka": "萨利色尔卡中心",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "同一栋楼里还有什么",
+"kappaleet": [
+"Kuukkeli 购物中心里还有国营酒类商店 Alko、可以租装备的体育用品店 Kesport、小餐馆、邮政服务点和一个取药柜，向伊瓦洛的药店订的药会送到柜里。行李也可以寄存，飞机晚上才起飞的那天正好用得上。"
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "考尼斯帕山丘顶上",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Tuliaistupa（Huippu）礼品店",
+"kappaleet": [
+"大家上来是为了看风景，顺手就带走一副连指手套。Tuliaistupa 有本地手工艺品、针织品、皮具、芬兰小刀 puukko、银饰和芬兰宝石。东西不在现场制作，所以请向店员打听制作者的名字。餐厅就在同一栋楼里。地址是 Kaunispääntie 260，在山丘顶上。天冷时，要比在村里多穿一层。"
+],
+"kortti": {
+"myy": "手工艺品、首饰、针织品和小刀",
+"tekee": "销售其他制作者的作品",
+"matka": "考尼斯帕山丘顶上",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "E75 公路沿线",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"这里的毛衣、袜子和连指手套，是 Lilli 和 Liisa 奶奶织的。这家乡村小店开在伊瓦洛和萨利色尔卡之间的家庭农场里，还卖美食和天然产品，其中许多是自家或附近做的。院子里有哈士奇，还有一间咖啡馆，孩子们不愁没东西看。咖啡馆营业或有预约的体验活动时，小店才开门。所以开进 Rovaniementie 915 a 的院子之前，请先打电话。"
+],
+"kortti": {
+"myy": "毛衣、羊毛袜、连指手套和美食",
+"tekee": "部分自产，毛织品由自家编织者手织",
+"matka": "E75 公路边，伊瓦洛和萨利色尔卡之间",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"度假村的天文馆旁有一家店，出售首饰、纺织品、陶瓷和艺术品。许多作品的制作者就住在附近，在萨利色尔卡、伊瓦洛、伊纳里、索丹屈莱或乌茨约基。大件也可以买，因为店员会安排寄往国外。度假村的网站没有写商店的营业时间，也没有说明是否接待非住客。如果您不住在那里，请先问前台。"
+],
+"kortti": {
+"myy": "首饰、纺织品、陶瓷和艺术品",
+"tekee": "销售附近制作者的作品",
+"matka": "Kiilopääntie 路边的度假村内",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "坐滑雪巴士去购物",
+"kappaleet": [
+"冬季有滑雪巴士连接伊瓦洛、萨利色尔卡和基洛帕，车票向司机购买。冬天有几个周六，它会一直开到伊纳里。想直接向制作者买萨米手工艺品，就去[伊纳里](/cn/inari/)。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "如果果酱罐放不进行李，可以[在网上订购云莓果酱和其他美食](https://laplandgifts.com/cn/treats/)，直接送到家。",
+"ankkuri": "在网上订购云莓果酱和其他美食",
+"osoite": "https://laplandgifts.com/cn/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "萨利色尔卡的购物中心里有哪些店？",
+"vastaus": "Kuukkeli 购物中心里有 Kuukkeli Shop、Alko 和 Kesport，还有小餐馆和邮政服务点。"
+},
+{
+"id": "k2",
+"kysymys": "在萨利色尔卡，哪里能买到手工艺品？",
+"vastaus": "考尼斯帕山丘上的 Tuliaistupa 出售手工艺品，从连指手套到银饰都有。想知道是谁织的，就去 Ilonkan Putiikki。"
+},
+{
+"id": "k3",
+"kysymys": "没有车，怎么从萨利色尔卡去伊瓦洛购物？",
+"vastaus": "冬季每天都有滑雪巴士往返伊瓦洛和萨利色尔卡。时刻表见[北拉普兰旅游网站](https://laplandnorth.fi/en/ski-bus/)。"
+}
+]
+}

@@ -1,0 +1,115 @@
+{
+"title": "Saamenkäsityö eli duodji, merkit ja ostopaikat",
+"kuvaus": "Mitä Sámi Duodji ja Sámi Made -merkit kertovat, mitä kannattaa kysyä myyjältä ja mistä Lapista saa saamelaisten tekemiä käsitöitä ja koruja.",
+"h1": "Saamenkäsityö ja saamelaiskorut Lapissa",
+"johdanto": "Duodji on saamelaisen käsin tekemä esine, jonka muoto on hioutunut käytössä sukupolvien ajan. Tältä sivulta opit, mitä kaksi merkkiä lupaavat, mitä puuttuva merkki tarkoittaa ja missä liikkeissä tekijä on tiedossa. Korut ovat mukana, koska niiden kohdalla erehtyy helpoimmin.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Kaksi merkkiä, kaksi eri lupausta",
+"kappaleet": [
+"Sámi Duodji kertoo, että esine on saamelaisen käsityöntekijän työtä ja noudattaa perinteisiä materiaaleja, tekniikoita ja muotoja. Sámi Made kertoo, että valmistaja on saamelainen tai saamelaisomisteinen yritys. Sen voi saada muukin tuote kuin käsityö, jopa digitaalinen. Kummankin merkin omistaa saamelaiskansa, ja niitä hallinnoi Saamelaisneuvosto. Suomessa Sámi Duodji -merkin asioita hoitaa Sámi Duodji ry Inarissa."
+]
+},
+{
+"id": "ilman",
+"h2": "Mitä jos merkkiä ei ole",
+"kappaleet": [
+"Merkin puuttuminen ei vielä todista mitään. Duodji Shop kertoo, ettei pelkäksi matkamuistoksi tehtyä esinettä merkitä, eikä jokainen saamelainen tekijä mainitse merkkiä sivuillaan. Silloin auttaa kolme kysymystä. Kuka tämän teki, missä se tehtiin ja mistä aineesta. Jos myyjä vastaa nimellä, olet jo pitkällä. Jos vastaus on epämääräinen, osta esine siksi että pidät siitä, älä saamenkäsityönä."
+]
+},
+{
+"id": "korut",
+"h2": "Korut ja risku",
+"kappaleet": [
+"Risku on hopeinen rintaneula ja osa saamenpukua. Inarilainen hopeaseppä Sami Laiti kirjoittaa, että moni saamelainen käyttää pelkkää riskua identiteettinsä merkkinä, joten muut saattavat pitää kantajaakin saamelaisena. Korvakoruilla ei ole samaa painoa. Yhteisesti sovittua ohjetta siitä, mitä muut voivat käyttää, ei hänen mukaansa ole. Saamelaisen tekijän työn ostaminen kuitenkin tukee hänen toimeentuloaan. Lapissa myydään myös kauniita koruja, jotka eivät ole saamenkäsityötä. Esimerkiksi Inarin Hopea sanoo tekevänsä Lapin koruja, ja se on eri asia."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Mistä ostaa",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"Tämä on varmin aloituspaikka, sillä liike kertoo myyvänsä vain saamelaisten valmistamia tuotteita. Sen taustalla on sama yhdistys, joka hoitaa Sámi Duodji -merkkiä Suomessa. Kauppa on Sajoksessa Inarin kirkonkylällä, ja se lähettää tilauksia moniin maihin."
+],
+"kortti": {
+"myy": "Saamenkäsitöitä, koruja, kirjoja ja musiikkia",
+"tekee": "Myy saamelaisten tekijöiden töitä",
+"matka": "Sajoksessa Inarin kirkonkylällä",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Osta korusi täältä, jos haluat tavata sen tekijän. Sami Laiti valmistaa korut yksittäin tai pieninä sarjoina ja tarkistaa jokaisen itse. Hän kutsuu työtään duodjiksi, mutta sivuilla ei puhuta merkistä. Leimasta näet, että koru on hänen pajastaan."
+],
+"kortti": {
+"myy": "Hopeariskuja, sormuksia ja muuta duodjia",
+"tekee": "Hopeaseppä tekee itse",
+"matka": "Inarin kirkonkylällä",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"Museokaupassa duodji on yksi osasto muiden joukossa. Se sopii sinulle, joka haluat ensin nähdä näyttelyn ja valita vasta sitten. Kysy yksittäisen esineen tekijää, sillä valikoimassa on myös pienyrittäjien lahjatavaraa."
+],
+"kortti": {
+"myy": "Saamenkäsityötä, tekstiilejä, herkkuja ja kirjoja",
+"tekee": "Käsityöläisten töitä ja omaa tuotantoa",
+"matka": "Siidassa Inarin kirkonkylällä",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Jos matkasi ei ulotu Inariin, Wigelin poronnahkalaukut ovat hyvä vaihtoehto Rovaniemellä. Niillä on Sámi Made -merkki, ja tekijät ovat Jaana ja Taija Aikio."
+],
+"kortti": {
+"myy": "Poronnahkaisia laukkuja ja lompakoita",
+"tekee": "Wigelin nahkatyöt tehdään itse",
+"matka": "Rovaniemen keskustassa",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Saamelaisten kansallispäivää vietetään 6. helmikuuta, ja [sen ohjelmasta on oma juttu](https://laplandvibes.com/fi/blog/sami-national-day-6-february/).",
+"ankkuri": "sen ohjelmasta on oma juttu",
+"osoite": "https://laplandvibes.com/fi/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mistä tunnistaa saamenkäsityön?",
+"vastaus": "Etsi Sámi Duodji -merkki tai kysy tekijän nimi ja kotipaikka. Pelkkä kirjava nauha tai poronsarvi ei tee esineestä saamenkäsityötä."
+},
+{
+"id": "k2",
+"kysymys": "Saako muu kuin saamelainen käyttää saamelaiskorua?",
+"vastaus": "Yhteisesti sovittua ohjetta ei ole, kertoo hopeaseppä Sami Laiti. Risku on kuitenkin vahva tunnus, ja kantajan on hyvä tietää se. Korvakoruihin ei liity samaa merkitystä."
+},
+{
+"id": "k3",
+"kysymys": "Mistä saamelaiskoruja voi ostaa?",
+"vastaus": "Hopeasepältä Samekista ja Duodji Shopista Inarista. Siida Shopissa on useiden tekijöiden koruja."
+}
+]
+}

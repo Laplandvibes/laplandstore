@@ -1,0 +1,126 @@
+{
+"title": "Ylläs shops in Äkäslompolo and Ylläsjärvi",
+"kuvaus": "Ylläs has two villages, each with its own shops. Where to find handicrafts, a lamp made of old pine, groceries and gifts without driving round the fell.",
+"h1": "Ylläs shops, village by village",
+"johdanto": "Before you go shopping, check which village you are staying in. Äkäslompolo and Ylläsjärvi lie on opposite sides of the fell, and most of the craft shops are in Äkäslompolo. This page shows what each village sells and when it is worth crossing to the other side.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Tunturintie in Äkäslompolo is the shopping street",
+"kappaleet": [
+"Three addresses sit along one road, at numbers 6, 16 and 22. Park once and walk the rest."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"In 1970 Maila Alatalo started selling homemade handicrafts, reindeer antlers and hides in the yard of the childhood home, in March and April. Two years later a building was moved to the site, and today the second generation runs the shop. It calls itself the largest of its kind in Ylläs. Look for one-off pieces in weathered pine, bone, antler and glass, or get mittens and slippers for the same evening. It stands at the village junction."
+],
+"kortti": {
+"myy": "Wood, antler and leather crafts, jewellery and knitwear",
+"tekee": "Mostly other makers’ handicrafts",
+"matka": "At the Äkäslompolo junction",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"A knife from here has not travelled far. It is made at the Wood Jewel workshop in Kolari, the municipality Äkäslompolo belongs to. The company makes about 50,000 knives a year and engraves a name on the blade for free. If you arrive through Kolari by train or car, there is another shop close to the workshop on Jokijalantie."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and antler items",
+"tekee": "Made in its own workshop in Kolari",
+"matka": "In Äkäslompolo village",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"Some of the most unusual craft work in Ylläs is shown in a café. Vesa Kaulanen from Äkäslompolo makes table lamps, wall lights and candle holders from kelo, pine that has dried and turned grey standing up, and from reindeer antler. Now and then a beaver has helped with the wood. You can order a lamp or a cabin name sign to your own measurements. The sales exhibition is at Cafe & Kitchen Well. Call before a long drive, because only finished pieces are on show."
+],
+"kortti": {
+"myy": "Lamps and candle holders in weathered pine and antler",
+"tekee": "Handmade in Äkäslompolo",
+"matka": "On display in a café in Äkäslompolo village",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "Groceries and Alko in one stop",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa on Sannanrannantie is the hub of the village. Besides groceries it has food from small local producers, a cheese counter, a section of Lapland products and the 25-seat Kota Bistro. Alko, the state-run shop for wine and spirits, is in the same building, and there is a visitor information point in the hall. On a busy changeover day you can fill your basket online and just collect it."
+],
+"kortti": {
+"myy": "Groceries, small producers’ food and souvenirs",
+"tekee": "Sells other makers’ products",
+"matka": "In the centre of Äkäslompolo",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "On the Ylläsjärvi side",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"If you are staying in Ylläsjärvi, you can buy your gifts without circling the fell. Ylläspuoti sells souvenirs and handicrafts by the lake at Tirroniementie 2, and it stocks UniKelo lamps too. The products are made by others. For food, the village has K-Market Eelin kauppa, and there is a smaller grocery shop at the ski resort."
+],
+"kortti": {
+"myy": "Souvenirs and handicrafts",
+"tekee": "Sells other makers’ work",
+"matka": "In Ylläsjärvi village",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "Between the villages without a car",
+"kappaleet": [
+"The ski bus runs from Äkäslompolo and Ylläsjärvi to the fell and round to the other side. Check the timetable before a shopping trip."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Details of the ski bus, the airport bus and the bus from Kolari station are in the [Ylläs transport guide](https://laplandtransport.com/city/yllas/).",
+"ankkuri": "Ylläs transport guide",
+"osoite": "https://laplandtransport.com/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Which grocery shops are there in Ylläs?",
+"vastaus": "Äkäslompolo has K-Market Jounin Kauppa and Ylläsjärvi village has K-Market Eelin kauppa. The ski resort in Ylläsjärvi also has a smaller grocery shop."
+},
+{
+"id": "k2",
+"kysymys": "What does Jounin Kauppa sell?",
+"vastaus": "Groceries, speciality cheeses, food from small producers, Lapland products, souvenirs, clothes and household goods. You can also eat at its Kota Bistro."
+},
+{
+"id": "k3",
+"kysymys": "Is there an Alko in Ylläs?",
+"vastaus": "Yes, in Äkäslompolo, in the same building as K-Market Jounin Kauppa."
+}
+]
+}

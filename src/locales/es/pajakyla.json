@@ -1,0 +1,146 @@
+{
+"title": "Tiendas del Pueblo de Papá Noel y qué comprar en ellas",
+"kuvaus": "Qué tiendas del Pueblo de Papá Noel graban nombres gratis, quién hace sus productos y dónde hay certificados del Círculo Polar. Seis tiendas y cómo llegar.",
+"h1": "Las tiendas del Pueblo de Papá Noel",
+"johdanto": "En los estantes del Pueblo de Papá Noel se repiten los mismos renos, cuchillos y peluches. Por eso conviene saber de antemano qué dos tiendas graban nombres y quién vende piezas de asta hechas por su propia mano. Cada una de las seis tiendas tiene un motivo para entrar, y todas caben en el mismo paseo.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Llévese un regalo con nombre",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Empiece por aquí si busca un detalle pequeño que no sea de fábrica. Markku Valkama hace llaveros, joyas y abrebotellas de asta de reno en su propio taller de Rovaniemi y graba en ellos un nombre a mano sin coste adicional. En la kuksa, la taza de madera, el nombre se marca a fuego, también gratis. En la tienda online, la mayoría de los objetos pequeños cuestan como mucho unos 20 euros. La tienda está en la Cabaña de Roosevelt, junto a la línea del Círculo Polar. La cabaña es de 1950 y es el edificio más antiguo del pueblo."
+],
+"kortti": {
+"myy": "Joyas de asta de reno, llaveros y kuksas",
+"tekee": "Hace sus propias piezas de asta",
+"matka": "En el Pueblo de Papá Noel, junto a la línea del Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini en el Círculo Polar",
+"kappaleet": [
+"Si el regalo es para alguien que pesca, caza o cocina, acérquese a Marttiini. Al comprar le graban gratis el nombre en la hoja, y en la tienda también envuelven los regalos. Está cerca de la oficina de correos principal de Papá Noel. La misma marca tiene otra tienda en el centro de Rovaniemi, así que no hace falta elegir el puukko, el cuchillo finlandés, pasando frío."
+],
+"kortti": {
+"myy": "Puukkos, leukus y cuchillos de cocina",
+"tekee": "Marca propia de cuchillos, sin taller en la tienda",
+"matka": "En el centro de Rovaniemi y en el Pueblo de Papá Noel",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "La Casa de Regalos reúne dos tiendas",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"El tema de esta tienda son las auroras boreales. Aparecen en un producto tras otro, junto a joyas, piezas de asta de reno y muñecas de Laponia. La mayor parte la fabrican otros y el resto son productos de la propia empresa. La tienda está en el Círculo Polar desde 2009, dentro de la Casa de Regalos de Papá Noel, en medio del pueblo."
+],
+"kortti": {
+"myy": "Regalos de auroras boreales, joyas y piezas de asta",
+"tekee": "Sobre todo trabajos de otros",
+"matka": "En la Casa de Regalos de Papá Noel, en medio del pueblo",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"En la misma casa encontrará también todo el surtido tradicional, con puukkos, kuksas, artículos de cuero y cosas ricas para comer. La empresa dice que lleva 40 años fabricando recuerdos, pero no todo lo que hay en los estantes es suyo. Pregunte quién es el fabricante si eso le importa. Como las dos tiendas son vecinas, es fácil comparar precios antes de comprar."
+],
+"kortti": {
+"myy": "Recuerdos, cuchillos, kuksas y artículos de cuero",
+"tekee": "En parte productos propios, en parte de otros",
+"matka": "En la Casa de Regalos de Papá Noel, en medio del pueblo",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "De Papá Noel directo a la tienda",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Las familias con niños suelen pasar por aquí. Ver a Papá Noel es gratis, y en la tienda esperan el reno Viti y el husky Sisu en versión peluche. También encontrará el certificado del Círculo Polar, pieles de reno y artículos del club de fútbol FC Santa Claus. No la confunda con Christmas House Shop, que es más grande y está en el mismo patio."
+],
+"kortti": {
+"myy": "Peluches, pieles de reno y certificados del Círculo Polar",
+"tekee": "Vende productos de otros",
+"matka": "En el Pueblo de Papá Noel, junto a la parada del autobús",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Cerámica de Posio bajo un techo de semillas",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Levante la vista nada más entrar. El techo de la tienda lo cubre Riding the Wind, una obra de Anu Pentik con cientos de semillas de cerámica. La vajilla se hace en la fábrica de Posio, así que la taza viene de Laponia. Los textiles y los artículos de decoración cambian con la estación. La dirección es Joulumaantie 1."
+],
+"kortti": {
+"myy": "Cerámica hecha en Posio y textiles",
+"tekee": "Marca propia, con cerámica hecha en Posio",
+"matka": "En el Pueblo de Papá Noel",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Cómo llegar en autobús",
+"kappaleet": [
+"La línea 8 del autobús urbano y el autobús del aeropuerto paran junto a Christmas House. El autobús del aeropuerto une la estación de tren, el centro, el Pueblo de Papá Noel y el aeropuerto, y no admite pago en efectivo. Si va en coche, puede aparcar gratis delante de Christmas House. Las tiendas del centro están en la [página de compras en Rovaniemi](/es/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "La oficina de Papá Noel, la oficina de correos principal y los demás sitios de interés están reunidos en la [guía del Pueblo de Papá Noel](https://laplandchristmas.com/es/santa-village/).",
+"ankkuri": "guía del Pueblo de Papá Noel",
+"osoite": "https://laplandchristmas.com/es/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué es gratis en el Pueblo de Papá Noel?",
+"vastaus": "Ver a Papá Noel en Christmas House es gratis, pero la foto se paga. Cruzar la línea del Círculo Polar no cuesta nada, aunque el certificado sí es de pago."
+},
+{
+"id": "k2",
+"kysymys": "¿Dónde comprar un recuerdo con el nombre grabado?",
+"vastaus": "Rovaniemi Souvenirs Shop graba el nombre en asta de reno y lo marca a fuego en las kuksas. Marttiini lo graba en la hoja del puukko. Ninguna de las dos tiendas cobra por ello."
+},
+{
+"id": "k3",
+"kysymys": "¿Cómo ir de Rovaniemi al Pueblo de Papá Noel?",
+"vastaus": "En el autobús 8 o en el autobús del aeropuerto. Los dos paran junto a Christmas House."
+}
+]
+}

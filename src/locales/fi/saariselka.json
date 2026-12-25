@@ -1,0 +1,118 @@
+{
+"title": "Saariselän kaupat kylässä ja tunturin laella",
+"kuvaus": "Saariselältä löytyy marjahilloa, tuoretta leipää, Kaunispään laen tuliaistupa ja perhetila, jossa mummu neuloo. Neljä ostospaikkaa ja miten niihin pääsee.",
+"h1": "Saariselän kaupat kylästä tunturiin",
+"johdanto": "Saariselällä ostokset jakautuvat kolmeen suuntaan. Kylän keskustassa on kauppakeskus, tunturin laella tuliaistupa ja E75-tien varrella perhetila sekä Kakslauttasen taidekauppa. Valitse paikka sen mukaan, minne olet muutenkin menossa, sillä jokaisesta saa eri asioita.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Kylän keskustassa syötäviä tuliaisia",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Kuukkelin tuliainen syödään. Talo tekee itse marjahillot, hyytelöt, siirapit ja mehut, ja oma leipomo paistaa joka päivä. Leivonnaisia myydään aamusta niin kauan kuin niitä riittää, joten iltapäivällä hylly voi olla jo tyhjä. Matkamuistot ja tekstiilit tulevat muilta tekijöiltä. Kauppa on kauppakeskus Kuukkelissa osoitteessa Saariseläntie 1."
+],
+"kortti": {
+"myy": "Marjahilloja, leivonnaisia ja matkamuistoja",
+"tekee": "Hillot ja leivonnaiset itse",
+"matka": "Saariselän keskustassa",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "Muut asiat samassa talossa",
+"kappaleet": [
+"Kauppakeskus Kuukkelissa ovat myös Alko, Kesport ja välinevuokraamo, bistro, posti ja lokero, johon Ivalon apteekista tilatut lääkkeet toimitetaan. Laukut saa säilytykseen, mikä auttaa päivänä, jolloin lento lähtee vasta illalla."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "Kaunispään laella",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Huipun Tuliaistupa",
+"kappaleet": [
+"Tänne tullaan maiseman takia, ja lapaset lähtevät mukaan siinä samalla. Tuliaistuvassa on paikallisia käsitöitä, neuleita, nahkaa, puukkoja, hopeakoruja ja suomalaisia jalokiviä. Töitä ei tehdä paikan päällä, joten kysy myyjältä tekijän nimi. Ravintola on samassa rakennuksessa. Osoite on Kaunispääntie 260, tunturin huipulla. Kylmällä ilmalla mukaan kannattaa varata yksi vaatekerros enemmän kuin kylällä."
+],
+"kortti": {
+"myy": "Käsitöitä, koruja, neuleita ja puukkoja",
+"tekee": "Myy muiden töitä",
+"matka": "Kaunispään tunturin laella",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "E75-tien suunnassa",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Villapaidat, sukat ja lapaset neulovat Lilli ja Liisa-mummu. Maalaisputiikki on perhetilalla Ivalon ja Saariselän välissä, ja siellä on myös herkkuja ja luonnontuotteita, joista monet tehdään itse tai lähialueella. Pihassa on huskeja ja kahvila, joten lapsille riittää katsottavaa. Putiikki on auki kahvilan aikaan ja varattujen elämysten yhteydessä. Soita siis ennen kuin käännyt pihaan osoitteessa Rovaniementie 915 a."
+],
+"kortti": {
+"myy": "Villapaitoja, sukkia, lapasia ja herkkuja",
+"tekee": "Osin itse, villavaatteilla on omat neulojat",
+"matka": "E75-tien varrella Ivalon ja Saariselän välissä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttasen Design Shop",
+"kappaleet": [
+"Lomakylän planetaarion yhteydessä on kauppa, jossa myydään koruja, tekstiilejä, keramiikkaa ja taidetta. Monen työn tekijä asuu lähellä, Saariselällä, Ivalossa, Inarissa, Sodankylässä tai Utsjoella. Isonkin esineen voi ostaa, koska henkilökunta järjestää lähetyksen ulkomaille. Lomakylä ei kerro sivuillaan kaupan aikoja eikä sitä, palveleeko se muita kuin omia vieraitaan. Kysy vastaanotosta, jos et yövy siellä."
+],
+"kortti": {
+"myy": "Koruja, tekstiilejä, keramiikkaa ja taidetta",
+"tekee": "Myy lähiseudun tekijöiden töitä",
+"matka": "Lomakylässä Kiilopääntien varrella",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Skibussilla ostoksille",
+"kappaleet": [
+"Talvikaudella skibussi yhdistää Ivalon, Saariselän ja Kiilopään, ja lipun saa kuljettajalta. Muutamana talvilauantaina se ajaa Inariin asti. Jos haluat saamenkäsityötä suoraan tekijältä, lähde [Inariin](/fi/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Jos hillopurkki ei mahdu laukkuun, lakkahilloa ja muita herkkuja voi [tilata kotiin](https://laplandgifts.com/fi/treats/).",
+"ankkuri": "tilata kotiin",
+"osoite": "https://laplandgifts.com/fi/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mitä kauppoja Saariselän kauppakeskuksessa on?",
+"vastaus": "Kuukkelissa ovat Kuukkeli Shop, Alko ja Kesport sekä bistro ja posti."
+},
+{
+"id": "k2",
+"kysymys": "Mistä Saariselältä saa käsitöitä?",
+"vastaus": "Kaunispään Tuliaistuvassa on käsitöitä lapasista hopeakoruihin. Kun haluat tietää neulojan nimen, mene Ilonkan Putiikkiin."
+},
+{
+"id": "k3",
+"kysymys": "Miten Saariselältä pääsee kauppaan Ivaloon ilman autoa?",
+"vastaus": "Talvikaudella skibussi kulkee päivittäin Ivalon ja Saariselän väliä. Aikataulu on [Pohjois-Lapin matkailusivulla](https://laplandnorth.fi/fi/palvelut/ski-bussi/)."
+}
+]
+}

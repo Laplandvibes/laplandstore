@@ -1,0 +1,113 @@
+{
+"title": "Ateliers d’artisans à visiter en Laponie",
+"kuvaus": "Quatre ateliers à Rovaniemi, Inari et Hetta où naissent un couteau ou une broche en argent, et un autre où vous fabriquez vous-même votre souvenir.",
+"h1": "Des ateliers de Laponie qui ouvrent leur porte",
+"johdanto": "Beaucoup de boutiques parlent d’artisanat, mais peu vous laissent regarder derrière le comptoir. Cette page ne cite que des ateliers qui disent eux-mêmes accueillir les visiteurs. Aucun ne promet de démonstration, lisez donc d’abord quand vous avez le plus de chances de trouver quelqu’un au travail.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Couteaux et bois de renne à Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"L’atelier Lauri travaille le bois, le bois de renne, l’argent et le cuir. On y entre les jours ouvrés, venez donc en semaine. La boutique ouvre aussi le samedi, mais l’atelier peut alors être calme. Demandez Jouko, qui travaille ici depuis 1999. La première fabrique de couteaux a été détruite pendant la guerre de Laponie, et la maison en rondins d’aujourd’hui a été déplacée ici en 1968 depuis le village d’Alanampa. L’atelier est sur Pohjolankatu, près du centre."
+],
+"kortti": {
+"myy": "Couteaux, kuksas et bijoux en bois de renne",
+"tekee": "Fabriqué dans son propre atelier",
+"matka": "Près du centre de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Deux ateliers de bijoux dans un même village, Inari",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"L’atelier Samekki est ouvert au public les après-midi de semaine, et Sami Laiti y est souvent dès le matin. Téléphonez avant si vous pensez venir tôt. En plus de l’argent, on y travaille le bois de renne. N’oubliez pas que quelqu’un gagne sa vie ici. Dites bonjour, prenez votre temps et demandez avant de photographier."
+],
+"kortti": {
+"myy": "Broches en argent, bagues et autre duodji",
+"tekee": "Fait à la main dans l’atelier",
+"matka": "Au village d’Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Depuis la boutique, on peut parfois regarder le travail d’orfèvrerie. La visite va bien avec l’exposition de Siida, juste en face. Demandez quelles pièces contiennent de l’or de la Lemmenjoki."
+],
+"kortti": {
+"myy": "Bijoux en argent et en or, certains avec de l’or de la Lemmenjoki",
+"tekee": "Fabriqué dans son atelier d’orfèvrerie",
+"matka": "En face de Siida, à Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "À Hetta, un atelier d’argenterie qui est aussi un musée",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"Les étagères et les murs portent environ 250 outils et objets anciens, dont des rabots faits maison et des fers à repasser forgés par le forgeron du village. L’entrée est gratuite. L’atelier se présente comme le plus ancien atelier d’argenterie d’Enontekiö. Si vous voyagez avec un couteau émoussé, apportez-le, car on y affûte couteaux et haches. Il est au village de Hetta, à Ruijantie 15. Les horaires ne sont pas indiqués en ligne, appelez donc avant un long trajet."
+],
+"kortti": {
+"myy": "Bijoux en argent, pendentifs en bois de renne et tricots locaux",
+"tekee": "Fabrique ses bijoux",
+"matka": "Au village de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Fabriquer son propre souvenir",
+"kappaleet": [
+"Taveämmi, artisane d’Inari, apprend à utiliser les matières naturelles de la région. En deux heures, vous voyez où les matières sont récoltées et comment elles sont préparées, et vous réalisez votre propre objet du début à la fin. Réservez auprès de Visit Inari, car l’atelier n’a lieu que certains soirs de la saison d’hiver. Il est ouvert à partir de dix ans, et les enfants de 10 à 15 ans doivent venir avec un adulte. Apportez vos lunettes de lecture, conseillent les organisateurs."
+]
+},
+{
+"id": "tavat",
+"h2": "Bien se tenir dans un atelier",
+"kappaleet": [
+"Un atelier n’est pas une attraction, c’est le lieu de travail de quelqu’un. Ne touchez pas aux outils ni aux pièces en cours sans demander. Si vous n’achetez rien, remerciez quand même pour le temps accordé. Même un petit achat aide davantage qu’une photo sur les réseaux sociaux."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Pour d’autres sorties culturelles les mêmes jours, voyez [Lapland Activities](https://laplandactivities.fi/fr/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/fr/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Quels ateliers visiter sans réserver ?",
+"vastaus": "Chez Lauri, Samekki et Inarin Hopea, vous pouvez passer pendant les heures d’ouverture. Appelez Hetta Silver avant de venir, et réservez toujours l’atelier de Taveämmi."
+},
+{
+"id": "k2",
+"kysymys": "Est-on sûr de voir quelqu’un travailler ?",
+"vastaus": "Non, personne ne peut le promettre. C’est en semaine que vous avez le plus de chances, et un coup de fil avant le départ peut vous éviter un trajet pour rien."
+}
+]
+}

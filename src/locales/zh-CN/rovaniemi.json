@@ -1,0 +1,175 @@
+{
+"title": "在罗瓦涅米购物，从购物中心到手工坊",
+"kuvaus": "在罗瓦涅米，芬兰小刀可以直接在工坊买，驯鹿皮革包可以向制作者买，织手套的毛线和忘带的冬衣也都有地方买。本页介绍九个购物地点。",
+"h1": "罗瓦涅米的商店与手工艺品店",
+"johdanto": "在罗瓦涅米，一天之内就能逛完制刀工坊、美术馆商店和三家购物中心。本页告诉您哪些店的东西是自己做的，靴子湿透时又该去哪里买冬靴。圣诞老人村的商店有[单独的页面](/cn/santa-claus-village/)，因为去那里要坐公交车。",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "说得出制作者的三家店",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"1924 年，金匠 Johannes Lauri 在 Pohjolankatu 街开了一家制刀厂，如今这条街上仍在做刀。工坊制作芬兰小刀 puukko、折叠刀和驯鹿角首饰，工作日您可以先看手艺，再决定买什么。kuksa 木杯可以刻名字，不另收费。就连手套和袜子也不是批发来的，而是当地一位老奶奶织的。店铺在一个老原木房院子里，地址是 Pohjolankatu 25，离市中心不远。"
+],
+"kortti": {
+"myy": "小刀、kuksa 木杯和驯鹿角首饰",
+"tekee": "在自家工坊制作",
+"matka": "罗瓦涅米市中心附近",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop，Wigel 工厂直营店",
+"kappaleet": [
+"想买经得起天天用的驯鹿皮革，就来这里。Wigel 的包、钱包和配饰由一对母女设计并制作，她们是 Jaana Aikio 和 Taija Aikio。1984 年，Jaana 的母亲 Anna Wigelius 在乌茨约基做起了这一行，有些版型至今还是她留下的。产品带有 Sámi Made 标志，说明制作方是萨米人或萨米人拥有的企业。货架上还有芬兰其他小型制作者的作品。店在市中心，地址是 Valtakatu 24。"
+],
+"kortti": {
+"myy": "驯鹿皮革包和钱包",
+"tekee": "Wigel 自家制作皮具",
+"matka": "罗瓦涅米市中心",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Rinteenkulma 里的 Marttiini",
+"kappaleet": [
+"Marttiini 于 1928 年在罗瓦涅米创立。市中心这家门店不是工坊，但款式很多，购买时可以免费在刀身上刻名字。如果刀是自己用，不必包成礼物，不妨问问有没有二等品。门店在 Rinteenkulma 购物中心里。怎么挑选、怎么携带，[puukko 页面](/cn/puukko/)有更多介绍。"
+],
+"kortti": {
+"myy": "puukko、leuku 和厨刀",
+"tekee": "自有刀具品牌，店内没有工坊",
+"matka": "罗瓦涅米市中心和圣诞老人村",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "看起来不像纪念品的礼物",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"Korundi 文化馆里有一座美术馆，馆内商店出售北方设计师的作品。其中有 Kaima Design、Lila Design 和 Sointu Design 等，送礼时连设计者的名字也能一并告诉对方。先看展览，再去收银台。地址是 Lapinkävijäntie 4，有音乐会的晚上，商店也开门。"
+],
+"kortti": {
+"myy": "北方设计与艺术品",
+"tekee": "销售署名设计师的作品",
+"matka": "罗瓦涅米的 Korundi 文化馆内",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuska 从 1987 年起就为罗瓦涅米人供应礼品。店里有贺卡、婴儿礼物、驯鹿毛皮和拉普兰娃娃，Tiinuska 的另一家店只卖姆明产品。商品都由别人制作，其中一部分是芬兰本国的手工艺品。店铺在中心广场上的 Sampokeskus 一层。"
+],
+"kortti": {
+"myy": "礼品、贺卡、驯鹿毛皮和姆明产品",
+"tekee": "销售其他制作者的产品",
+"matka": "罗瓦涅米中心广场的 Sampokeskus 内",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Taito Lappi 门店",
+"kappaleet": [
+"对爱编织的人来说，毛线比现成的手套更讨喜。手工艺协会 Taito Lappi 出售毛线、材料包和本地区的图样，在罗瓦涅米和佩洛都有自己的织造工坊。门店已经搬到 Salmenperä 2，请别相信地图上的旧标记。出发前先查营业时间，因为它每周只开几天，七月还有一段夏季歇业。"
+],
+"kortti": {
+"myy": "毛线、手工材料包和本地区的图样",
+"tekee": "部分自产，协会有自己的织造工坊",
+"matka": "罗瓦涅米",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "购物中心几乎紧挨着",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"假期里的各种琐事，都可以在这里办好。K-Supermarket、国营酒类商店 Alko、邮局、Partioaitta 和 Intersport 在同一屋檐下，买礼物可以去 Marttiini。店铺超过 30 家。购物中心营业期间，停车楼第一个小时免费。地址是 Koskikatu 25。"
+],
+"kortti": {
+"myy": "超过 30 家店，包括 Marttiini 和 Partioaitta",
+"tekee": "购物中心",
+"matka": "罗瓦涅米市中心",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"行李箱没跟上航班时，就来这里。衣服有 H&M、Lindex、KappAhl 和 Luhta Brand Store，Made In Suomi Shop 则出售在芬兰设计和制造的产品。有暖气的室内停车场可以免费停两小时。Revontuli 就在 Rinteenkulma 隔壁，地址是 Koskikatu 27 B。"
+],
+"kortti": {
+"myy": "连锁服装店和 Made In Suomi Shop",
+"tekee": "购物中心",
+"matka": "罗瓦涅米市中心，Rinteenkulma 旁边",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Sampokeskus 介绍说，商场里多达 40% 的店铺是本地企业。Marimekko 和 Pentik 在这里，Tiinuska 也在。大楼位于中心广场边上，好几条街都有入口。"
+],
+"kortti": {
+"myy": "超过 30 家店铺和餐厅，包括 Marimekko 和 Pentik",
+"tekee": "购物中心",
+"matka": "罗瓦涅米中心广场",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "从市中心去圣诞老人村的 8 路公交，以及机场交通，请看[罗瓦涅米交通指南](https://laplandtransport.com/cn/city/rovaniemi/)。",
+"ankkuri": "罗瓦涅米交通指南",
+"osoite": "https://laplandtransport.com/cn/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "罗瓦涅米有购物中心吗？",
+"vastaus": "有三家，都在市中心。Rinteenkulma 和 Revontuli 在 Koskikatu 街上彼此相邻，Sampokeskus 在中心广场。"
+},
+{
+"id": "k2",
+"kysymys": "在罗瓦涅米买什么好？",
+"vastaus": "买在这座城市里做的东西。Lauri 的芬兰小刀和驯鹿角首饰出自自家工坊，Wigel 的驯鹿皮革包在罗瓦涅米手工制作。"
+},
+{
+"id": "k3",
+"kysymys": "行李丢了，去哪里买冬衣？",
+"vastaus": "Revontuli 有好几家连锁服装店，户外装备可以去 Rinteenkulma 里的 Partioaitta 和 Intersport 买。"
+}
+]
+}

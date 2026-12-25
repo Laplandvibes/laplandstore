@@ -1,0 +1,175 @@
+{
+"title": "Piel de reno y asta de reno, cuidados y dónde comprar",
+"kuvaus": "Por qué una piel de reno suelta pelo, cómo se aspira y dónde comprar en Laponia una piel o una joya de asta de reno directamente al artesano.",
+"h1": "Pieles de reno y asta de reno de Laponia",
+"johdanto": "El pelo del reno es hueco, y por eso la piel abriga, pero también suelta pelo. Si sabe dónde ponerla y cómo aspirarla, le durará años. Hacia el final de la página están quienes trabajan el asta de reno, para un regalo pequeño y ligero.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "De dónde sale la piel",
+"kappaleet": [
+"La piel de reno es un subproducto de la producción de carne. Yle, la radiotelevisión pública finlandesa, ha contado que un otoño decenas de miles de pieles acabaron como residuos porque no encontraron comprador. Los renos, por tanto, no se crían por sus pieles."
+]
+},
+{
+"id": "karva",
+"h2": "Suelta pelo, y es normal",
+"kappaleet": [
+"Pokka, de Rovaniemi, prepara pieles desde 1969 y cuenta lo mismo que nota todo el que tiene una. El pelo hueco se rompe con facilidad, así que una piel nueva suelta pelo durante unos meses. Después el ritmo baja, pero nunca llega a parar del todo. Un pantalón oscuro y una piel en la silla son, por tanto, mala combinación."
+]
+},
+{
+"id": "hoito",
+"h2": "Cómo conservarla bien",
+"luettelo": [
+"Aspírela con la boquilla de cepillo, a la potencia mínima y en el sentido del pelo.",
+"Téngala en un sitio fresco y seco, lejos del sol directo.",
+"No deje muebles pesados encima.",
+"Dele la vuelta de vez en cuando si está en el suelo.",
+"Vigile que el perro o el gato no se pongan a arrancarle el pelo."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"La posición horizontal es la que más conviene a la piel, porque así no soporta tensiones innecesarias. Aun así, mucha gente la cuelga en la pared, y ahí también vale."
+]
+},
+{
+"id": "taljat",
+"h2": "Dónde comprar una piel de reno",
+"kappaleet": [
+"La fábrica de Pokka en Rovaniemi no tiene tienda, así que no merece la pena ir hasta allí. Las pieles se venden en las tiendas de recuerdos."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"Es la dirección más fácil del centro, porque la tienda está en Sampokeskus, junto a la plaza central. Compre la piel al final del día y no tendrá que cargar con el rollo."
+],
+"kortti": {
+"myy": "Regalos, tarjetas, pieles de reno y productos Moomin",
+"tekee": "Vende productos de otros",
+"matka": "En Sampokeskus, en la plaza central de Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Pueblo de Papá Noel",
+"kappaleet": [
+"En el Pueblo de Papá Noel hay pieles en la tienda de Christmas House, al lado de los peluches. La parada del autobús está en la puerta, y eso ayuda con un paquete grande."
+],
+"kortti": {
+"myy": "Peluches, pieles de reno y certificados del Círculo Polar",
+"tekee": "Vende productos de otros",
+"matka": "En el Pueblo de Papá Noel, junto a la parada del autobús",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"En Levi, las pieles están en Wood Jewel, que vende además pequeñas almohadillas de piel de reno para sentarse. Dan un sitio caliente en un refugio del bosque o en una pausa del esquí de fondo, y caben en la mochila."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y piezas de asta de reno",
+"tekee": "Se hace en su propio taller de Kolari",
+"matka": "En la calle peatonal del centro de Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "El asta de reno es un regalo ligero",
+"kappaleet": [
+"Con el asta se hacen botones, colgantes, llaveros y mangos de cuchillo. Si compra a quien la trabaja, puede preguntarle de todo."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Pueblo de Papá Noel",
+"kappaleet": [
+"Entre los llaveros de Markku Valkama hay hasta signos del zodiaco. Si necesita un detalle para ocho compañeros de trabajo, aquí lo resuelve, y cada uno llevará su nombre."
+],
+"kortti": {
+"myy": "Joyas de asta de reno, llaveros y kuksas",
+"tekee": "Hace sus propias piezas de asta",
+"matka": "En el Pueblo de Papá Noel, junto a la línea del Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Lauri hace sus joyas solo con asta de reno de Laponia. Hay también botones, agujas y una púa grabada para quien toca la guitarra."
+],
+"kortti": {
+"myy": "Cuchillos, kuksas y joyas de asta de reno",
+"tekee": "Se hace en su propio taller",
+"matka": "Cerca del centro de Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"En este taller de plata de Hetta, el asta se une a la plata. El taller hace colgantes y pines, y puede pedir que lleven un motivo o un texto propio."
+],
+"kortti": {
+"myy": "Joyas de plata, colgantes de asta y prendas de punto locales",
+"tekee": "Hace sus propias joyas",
+"matka": "En el pueblo de Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"La pieza de asta más grande que encontrará en estas páginas es una lámpara de araña. Cabe mal en la maleta, así que pregunte por el envío antes de enamorarse de ella."
+],
+"kortti": {
+"myy": "Lámparas y portavelas de kelo y asta de reno",
+"tekee": "Se hace a mano en Äkäslompolo",
+"matka": "Expuesto en un café del pueblo de Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "La carne de reno es la razón de que existan estas pieles. La receta del salteado de reno está en [Lapland Food](https://laplandfood.com/es/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/es/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Es ético comprar una piel de reno?",
+"vastaus": "La piel es un subproducto de la producción de carne, y una parte de las pieles se ha quedado sin usar. Comprarla da valor a un material que de otro modo puede acabar como residuo. Si usted no usa ningún producto de origen animal, un subproducto también lo es."
+},
+{
+"id": "k2",
+"kysymys": "¿Cuánto dura una piel de reno?",
+"vastaus": "Según Pokka, una piel bien cuidada puede durar generaciones. Trátela con cuidado, porque el pelo hueco se rompe con facilidad."
+},
+{
+"id": "k3",
+"kysymys": "¿Se puede usar una piel de reno al aire libre?",
+"vastaus": "Como asiento en una excursión, sí. No conviene dejarla fuera, porque la piel debe guardarse en un sitio seco y protegido del sol."
+}
+]
+}

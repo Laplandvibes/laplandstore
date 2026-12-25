@@ -1,0 +1,175 @@
+{
+"title": "ロヴァニエミのお土産と買い物、商業施設から工房まで",
+"kuvaus": "ロヴァニエミで、工房直売のプーッコナイフ、作り手から買うトナカイ革のバッグ、ミトン用の毛糸、忘れてきた冬服はどこで買えるのか。買い物スポット9か所を紹介します。",
+"h1": "ロヴァニエミのお店と手工芸品店",
+"johdanto": "ロヴァニエミでは、ナイフ工房、美術館のショップ、3つのショッピングセンターを1日で回れます。このページを読めば、作り手のいる店はどこか、靴が濡れてしまったときに冬靴をどこで買えるかがわかります。サンタクロース村へはバスで向かうため、村のお店は[別のページ](/ja/santa-claus-village/)にまとめました。",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "作り手の顔が見える3つの店",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"1924年、金細工師のJohannes LauriがPohjolankatuにナイフ工場を開きました。ナイフは今も同じ通りで作られています。工房で生まれるのは、プーッコ（puukko、フィンランドの小型ナイフ）、折りたたみナイフ、トナカイの角のジュエリーです。平日なら、買う前に作業を見ることができます。ククサ（木のカップ）には追加料金なしで名前を入れてもらえます。ミトンと靴下も問屋から仕入れたものではなく、地元のおばあさんの手編みです。店は古い丸太造りの家が立つ敷地にあり、住所はPohjolankatu 25、中心部のすぐ近くです。"
+],
+"kortti": {
+"myy": "ナイフ、ククサ、トナカイの角のジュエリー",
+"tekee": "自社工房で制作",
+"matka": "ロヴァニエミ中心部の近く",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop、Wigelの工場直営店",
+"kappaleet": [
+"長く使える丈夫なトナカイ革の品が見つかる店です。Wigelのバッグ、財布、小物は、Jaana AikioさんとTaija Aikioさんの母娘がデザインし、自分たちの手で作っています。1984年にウツヨキでこの仕事を始めたのは、Jaanaさんの母Anna Wigeliusさんです。型紙の一部は、今もAnnaさんのものを使っています。製品にはSámi Madeのマークが付いています。作り手がサーミの人、またはサーミが所有する会社であることを示すマークです。棚には、フィンランドのほかの小さな作り手の品も並びます。店は中心部のValtakatu 24にあります。"
+],
+"kortti": {
+"myy": "トナカイ革のバッグと財布",
+"tekee": "Wigelの革製品は自社製",
+"matka": "ロヴァニエミ中心部",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "MarttiiniのRinteenkulma店",
+"kappaleet": [
+"Marttiiniは1928年にロヴァニエミで創業しました。中心部のこの店に工房はありませんが、品ぞろえは幅広く、購入時に無料で刃に名前を彫ってもらえます。贈り物ではなく自分で使うプーッコなら、B級品があるかも聞いてみましょう。店はショッピングセンターRinteenkulmaの中にあります。選び方と持ち運び方は[プーッコのページ](/ja/puukko/)で詳しく紹介しています。"
+],
+"kortti": {
+"myy": "プーッコ、レウク、キッチンナイフ",
+"tekee": "自社のナイフブランド、店内に工房なし",
+"matka": "ロヴァニエミ中心部とサンタクロース村",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "お土産っぽくない贈り物",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"文化会館Korundiには美術館があり、そのショップでは北国のデザイナーの作品を販売しています。Kaima Design、Lila Design、Sointu Designなどがそろい、作り手の名前を添えて贈れる品が見つかります。まず展示を見て、買い物は最後にどうぞ。住所はLapinkävijäntie 4で、コンサートのある夜も開いています。"
+],
+"kortti": {
+"myy": "北国のデザインとアート",
+"tekee": "名前のわかるデザイナーの作品を販売",
+"matka": "ロヴァニエミの文化会館Korundi内",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuskaは1987年から、ロヴァニエミの人たちに贈り物を売ってきた店です。カード、赤ちゃんへの贈り物、トナカイの毛皮、ラップランドの人形があり、Tiinuskaのもう一つの店はムーミングッズだけを扱っています。商品は他の作り手によるもので、一部はフィンランド国内の手工芸品です。店は中央広場に面したSampokeskusの1階にあります。"
+],
+"kortti": {
+"myy": "ギフト、カード、トナカイの毛皮、ムーミングッズ",
+"tekee": "他の作り手の商品を販売",
+"matka": "ロヴァニエミ中央広場のSampokeskus内",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Taito Lappiのショップ",
+"kappaleet": [
+"編み物が好きな人には、出来上がったミトンより毛糸のほうが喜ばれます。手工芸協会Taito Lappiは毛糸、手芸キット、この地方の図案を販売し、ロヴァニエミとペッロで織物工房も運営しています。店はSalmenperä 2に移転したので、古い地図の表示は当てにしないでください。営業は週の一部だけで、7月は夏休みに入ります。出かける前に営業時間を確かめましょう。"
+],
+"kortti": {
+"myy": "毛糸、手芸キット、この地方の図案",
+"tekee": "一部は協会で制作、直営の織物工房あり",
+"matka": "ロヴァニエミ市内",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "ショッピングセンターはほぼ隣どうし",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"旅行中の用事は、ここでまとめて済ませましょう。K-Supermarket、国営の酒類販売店Alko、郵便局、PartioaittaとIntersportが一つ屋根の下にあり、お土産ならMarttiiniがあります。店の数は30以上です。駐車場は、センターの営業時間内なら最初の1時間が無料です。住所はKoskikatu 25です。"
+],
+"kortti": {
+"myy": "MarttiiniやPartioaittaなど30店以上",
+"tekee": "ショッピングセンター",
+"matka": "ロヴァニエミ中心部",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"スーツケースが届かなかったときは、ここへ来ましょう。服はH&M、Lindex、KappAhl、Luhta Brand Storeでそろい、Made In Suomi Shopではフィンランドでデザイン、製造された品を売っています。暖房の入った屋内駐車場は2時間無料です。場所はRinteenkulmaの隣、Koskikatu 27 Bです。"
+],
+"kortti": {
+"myy": "衣料品チェーンとMade In Suomi Shop",
+"tekee": "ショッピングセンター",
+"matka": "ロヴァニエミ中心部、Rinteenkulmaの隣",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Sampokeskusによると、入っている店の最大40パーセントが地元の会社だそうです。MarimekkoとPentik、そしてTiinuskaもここにあります。建物は中央広場に面していて、いくつかの通りから入れます。"
+],
+"kortti": {
+"myy": "MarimekkoやPentikなど、店と飲食店が30以上",
+"tekee": "ショッピングセンター",
+"matka": "ロヴァニエミの中央広場",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "中心部からサンタクロース村へ向かう8番バスのルートと空港へのアクセスは、[ロヴァニエミの交通ガイド](https://laplandtransport.com/ja/city/rovaniemi/)で紹介しています。",
+"ankkuri": "ロヴァニエミの交通ガイド",
+"osoite": "https://laplandtransport.com/ja/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "ロヴァニエミにショッピングセンターはありますか？",
+"vastaus": "3つあり、どれも中心部にあります。RinteenkulmaとRevontuliはKoskikatuに並んで立ち、Sampokeskusは中央広場にあります。"
+},
+{
+"id": "k2",
+"kysymys": "ロヴァニエミのお土産は何がおすすめですか？",
+"vastaus": "この町で作られた品がおすすめです。Lauriのプーッコと角のジュエリーは自社の工房で生まれ、Wigelのトナカイ革のバッグはロヴァニエミで手作りされています。"
+},
+{
+"id": "k3",
+"kysymys": "荷物が届かないとき、冬服はどこで買えますか？",
+"vastaus": "Revontuliに衣料品チェーンがいくつか入っています。アウトドア用品はRinteenkulmaのPartioaittaとIntersportで買えます。"
+}
+]
+}

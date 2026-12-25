@@ -1,0 +1,175 @@
+{
+"title": "라플란드 상점과 공예품, 마을별 안내",
+"kuvaus": "핀란드 기념품으로 푸코 나이프, 쿡사, 사미 공예품, 울 스웨터를 찾고 계신가요? 라플란드의 어느 가게가 직접 만들고 어느 가게가 다른 이의 작품을 파는지, 찾아가는 길까지 알려 드립니다.",
+"h1": "라플란드의 상점과 공예품",
+"johdanto": "똑같은 기념품은 라플란드 어디에서나 팔지만, 만든 사람이 직접 운영하는 가게는 모르고 지나치기 쉽습니다. 그래서 로바니에미부터 이나리까지 상점을 모으고, 가게마다 제품을 직접 만드는지 적어 두었습니다. 아래에서 지금 계신 마을이나 찾는 물건을 골라 보세요.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "마을 고르기",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "로바니에미",
+"kappaleet": [
+"쇼핑센터 세 곳과 칼 공방, 순록 가죽 가방을 만드는 사람들이 한 도시에 모여 있습니다. 선물도, 집에 두고 온 겨울 신발도 여기서 해결됩니다."
+],
+"linkki": "/kr/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "산타클로스 마을",
+"kappaleet": [
+"북극권 경계선 가까이에 상점 여섯 곳이 있습니다. 그중 두 곳은 선물에 이름을 무료로 새겨 줍니다."
+],
+"linkki": "/kr/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "레비",
+"kappaleet": [
+"모든 곳이 걸어갈 수 있는 거리에 있습니다. 핀란드 칼 푸코(puukko)와 다운 재킷, 숙소에서 먹을 식료품, 짐 맡길 곳까지 중심가에 다 있습니다."
+],
+"linkki": "/kr/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "윌래스",
+"kappaleet": [
+"마을이 두 곳인데, 쇼핑은 애캐슬롬폴로에서 합니다. 한 길을 따라 수공예품을 파는 곳이 세 군데 있습니다."
+],
+"linkki": "/kr/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "사리셀카",
+"kappaleet": [
+"마을에서는 베리 잼을, 펠(완만한 산) 정상에서는 벙어리장갑을, 가족 농장에서는 울 스웨터를 살 수 있습니다."
+],
+"linkki": "/kr/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "이나리",
+"kappaleet": [
+"북쪽에서 사미 공예품과 장신구를 찾는다면 이나리가 가장 든든합니다. 가게 두 곳은 같은 건물 안에서 장신구를 만듭니다."
+],
+"linkki": "/kr/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "라플란드에서 들를 만한 다른 곳",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik 언덕, 포시오",
+"kappaleet": [
+"포시오의 도자기 공장 옆에는 단종 모델과 시제품, B급 제품을 파는 매장이 있습니다. 오래된 Pentik 식기를 모으는 분이라면 1970년대와 1980년대 컵을 찾을 수 있습니다. 커피잔 박물관은 무료이고, 건물과 건물은 유리 통로로 이어집니다. 찬장이 이미 가득하더라도 포시오까지 차를 몰고 갈 이유로 충분합니다."
+],
+"kortti": {
+"myy": "도자기, 시제품, 빈티지 Pentik 식기",
+"tekee": "바로 옆 공장에서 직접 제작",
+"matka": "포시오, 도자기 공장 옆",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, 에논테키외",
+"kappaleet": [
+"헤타의 은세공 공방에서는 전통적인 라플란드 장신구와 공방이 직접 디자인한 제품을 살 수 있습니다. 들른 김에 장신구를 수리하거나 광을 내고 박물관도 둘러보세요. 박물관 이야기는 [공방 페이지](/kr/workshops/)에 있습니다."
+],
+"kortti": {
+"myy": "은 장신구, 순록 뿔 펜던트, 현지 니트",
+"tekee": "장신구를 직접 제작",
+"matka": "에논테키외의 헤타 마을",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, 에논테키외",
+"kappaleet": [
+"Hetta Silver와 같은 주소에 온 가족을 위한 옷 가게가 있습니다. 기념품점은 아니지만, 오는 길 어딘가에 털모자를 두고 왔다면 여기서 새로 살 수 있습니다. 브랜드로는 Luhta, Nanso, Rukka 등이 있습니다."
+],
+"kortti": {
+"myy": "온 가족을 위한 옷과 패션 소품",
+"tekee": "다른 브랜드 제품 판매",
+"matka": "에논테키외의 헤타 마을",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, 펠로",
+"kappaleet": [
+"로바니에미에서 레비나 윌래스까지 차로 간다면 토르니오강을 따라가는 길을 고를 수 있습니다. 펠로에 있는 이 건물의 매장 네 곳에서는 Pentik과 Marimekko, 낚시 용품, 지역 수공예품을 팔고, 그 안의 Kauppahalli에는 펠로에서 벼린 셰프 나이프가 있습니다. 쇼핑하는 동안 전기차를 충전할 수 있습니다."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, 아웃도어 장비, 수공예품",
+"tekee": "매장 네 곳, 대부분 다른 제작자의 제품",
+"matka": "펠로, 토르니오강 옆",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, 살라",
+"kappaleet": [
+"살라 미술 협회의 자원봉사자들이 꾸려 가는 아트 카페로, 살라 사람들의 작품을 전시하고 판매합니다. 커피 한 잔을 앞에 두고 직접 수공예를 해도 좋습니다. 꼭 사야 하는 것은 아닙니다."
+],
+"kortti": {
+"myy": "살라 지역 작가들의 작품과 수공예품",
+"tekee": "지역 미술 협회 회원들의 작품",
+"matka": "살라 마을",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "물건으로 찾기",
+"kappaleet": [
+"[푸코 나이프](/kr/puukko/)는 사기 전에 손에 쥐어 보는 것이 좋고, 비행기로 가져가는 방법도 그 페이지에 있습니다. 새 [나무 컵 쿡사(kuksa)](/kr/kuksa/)는 커피로 길들입니다. [사미 공예](/kr/sami-handicraft/)의 마크는 따로 설명해 두었고, [순록 털가죽과 순록 뿔](/kr/reindeer-hides-and-antler/) 페이지에는 관리법이 있습니다. 만드는 사람이 일하는 모습을 보고 싶다면 [공방](/kr/workshops/)부터 살펴보세요."
+]
+},
+{
+"id": "valinta",
+"h2": "상점을 고른 기준",
+"kappaleet": [
+"회사 홈페이지나 지역 공식 사이트에서 정보를 확인할 수 있는 상점을 실었습니다. 누가 만들었는지 밝히지 않는 곳은 그 점도 적었습니다. 모든 상점을 직접 가 본 것은 아닙니다. 라플란드의 영업시간은 계절에 따라 바뀌므로, 상점마다 영업시간을 확인할 수 있는 링크를 달았습니다."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "여행이 이미 끝났거나 가방이 꽉 찼다면, 라플란드와 핀란드 다른 지역에서 집으로 주문할 수 있는 물건을 [선물 가이드](https://laplandgifts.com/kr/gift-guides/)에서 찾아보세요.",
+"ankkuri": "선물 가이드",
+"osoite": "https://laplandgifts.com/kr/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "라플란드에서 어떤 기념품을 사 오면 좋을까요?",
+"vastaus": "만든 사람을 알 수 있는 생활용품이 좋습니다. 푸코 나이프나 쿡사, 울 벙어리장갑, 은 장신구는 여러 해 동안 쓸 수 있고, 베리 잼은 받는 사람을 바로 기쁘게 합니다. 어디에서 만들었는지 꼭 물어보세요."
+},
+{
+"id": "k2",
+"kysymys": "라플란드에서 만든 기념품인지 어떻게 알 수 있나요?",
+"vastaus": "만든 사람의 이름과 지역을 물어보세요. 이 사이트에는 상점마다 제품을 직접 만드는지, 다른 이의 작품을 파는지 나와 있습니다."
+},
+{
+"id": "k3",
+"kysymys": "라플란드에서 쇼핑하기 가장 좋은 곳은 어디인가요?",
+"vastaus": "상점은 로바니에미에 가장 많습니다. 만든 사람에게 직접 사려면 이나리가 가장 쉽습니다."
+}
+]
+}

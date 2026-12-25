@@ -1,0 +1,146 @@
+{
+"title": "Winkels in het Kerstmandorp en wat u er kunt kopen",
+"kuvaus": "Welke winkels in het Kerstmandorp graveren gratis een naam, wie maakt zelf en waar krijgt u een poolcirkelcertificaat? Zes winkels en hoe u er komt.",
+"h1": "De winkels in het Kerstmandorp",
+"johdanto": "In de winkels van het Kerstmandorp ziet u steeds weer dezelfde rendieren, messen en knuffels. Daarom is het handig om vooraf te weten welke twee winkels een naam graveren en wie de producten van gewei zelf maakt. Bij elk van de zes winkels is er één goede reden om binnen te lopen, en ze passen allemaal in dezelfde wandeling.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Haal een cadeau met een naam erop",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Begin hier als u een klein cadeau zoekt dat niet uit een fabriek komt. Markku Valkama maakt in de eigen werkplaats in Rovaniemi sleutelhangers, sieraden en flesopeners van rendiergewei en graveert er met de hand een naam in, zonder meerprijs. In een kuksa, een houten beker, wordt de naam gebrand, ook gratis. De meeste kleine artikelen kosten in de webwinkel hooguit zo’n 20 euro. De winkel zit in het Roosevelthuisje naast de poolcirkellijn. Dat huisje stamt uit 1950 en is het oudste gebouw van het dorp."
+],
+"kortti": {
+"myy": "Sieraden van gewei, sleutelhangers en kuksa’s",
+"tekee": "Maakt de producten van gewei zelf",
+"matka": "In het Kerstmandorp, naast de poolcirkellijn",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini op de poolcirkel",
+"kappaleet": [
+"Loop naar Marttiini als het cadeau voor iemand is die vist, jaagt of kookt. Bij aankoop wordt er gratis een naam in het lemmet gegraveerd, en de winkel pakt cadeaus in. Marttiini zit dicht bij het hoofdpostkantoor van de Kerstman. Het merk heeft nog een winkel in het centrum van Rovaniemi, dus u hoeft uw puukko, een Fins mes, niet met koude vingers te kiezen."
+],
+"kortti": {
+"myy": "Puukko’s, leuku’s en keukenmessen",
+"tekee": "Eigen messenmerk, geen werkplaats in de winkel",
+"matka": "In het centrum van Rovaniemi en in het Kerstmandorp",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Twee winkels in het Cadeauhuis",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Het noorderlicht is het thema van deze winkel. U ziet het op het ene product na het andere, naast sieraden, producten van gewei en Laplandse poppen. Het meeste is door anderen gemaakt, een deel is van het bedrijf zelf. De winkel zit sinds 2009 op de poolcirkel, in het Cadeauhuis van de Kerstman midden in het dorp."
+],
+"kortti": {
+"myy": "Noorderlichtcadeaus, sieraden en producten van gewei",
+"tekee": "Vooral werk van anderen",
+"matka": "In het Cadeauhuis van de Kerstman, midden in het dorp",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"In hetzelfde huis vindt u ook het hele traditionele assortiment, met messen, kuksa’s, leerwerk en lekkers. Het bedrijf zegt al 40 jaar souvenirs te maken, maar niet alles in de schappen is eigen werk. Vraag dus wie iets heeft gemaakt als dat voor u belangrijk is. Omdat de winkels buren zijn, vergelijkt u de prijzen makkelijk voordat u koopt."
+],
+"kortti": {
+"myy": "Souvenirs, messen, kuksa’s en leerwerk",
+"tekee": "Deels eigen producten, deels van anderen",
+"matka": "In het Cadeauhuis van de Kerstman, midden in het dorp",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Van de Kerstman zo de winkel in",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Gezinnen met kinderen komen vaak hier terecht. De Kerstman ontmoeten is gratis, en in de winkel wachten rendier Viti en husky Sisu als knuffel. U vindt hier ook het poolcirkelcertificaat, rendierhuiden en fanartikelen van voetbalclub FC Santa Claus. Verwar deze winkel niet met de grotere Christmas House Shop op hetzelfde terrein."
+],
+"kortti": {
+"myy": "Knuffels, rendierhuiden en poolcirkelcertificaten",
+"tekee": "Verkoopt producten van anderen",
+"matka": "In het Kerstmandorp, naast de bushalte",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Keramiek uit Posio onder een plafond vol zaden",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Kijk meteen bij de deur omhoog. Het plafond van de winkel is bedekt met Riding the Wind, een werk van Anu Pentik met honderden keramische zaden. Het servies wordt gemaakt in de fabriek in Posio, dus de mok komt uit Lapland. Textiel en woonaccessoires wisselen met het seizoen. Het adres is Joulumaantie 1."
+],
+"kortti": {
+"myy": "Keramiek uit de fabriek in Posio, en textiel",
+"tekee": "Eigen merk, keramiek gemaakt in Posio",
+"matka": "In het Kerstmandorp",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Met de bus ernaartoe",
+"kappaleet": [
+"Stadsbus 8 en de luchthavenbus stoppen naast Christmas House. De luchthavenbus verbindt het treinstation, het centrum, het Kerstmandorp en het vliegveld, en contant betalen kan er niet. Met de auto parkeert u gratis voor Christmas House. De winkels in het centrum vindt u op onze [pagina over Rovaniemi](/nl/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Het kantoor van de Kerstman, het hoofdpostkantoor en de andere bezienswaardigheden staan in deze [gids voor het Kerstmandorp](https://laplandchristmas.com/nl/santa-village/).",
+"ankkuri": "gids voor het Kerstmandorp",
+"osoite": "https://laplandchristmas.com/nl/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Wat is gratis in het Kerstmandorp?",
+"vastaus": "De Kerstman ontmoeten in Christmas House is gratis, maar de foto kost geld. Over de poolcirkellijn stappen is ook gratis, maar voor het certificaat betaalt u."
+},
+{
+"id": "k2",
+"kysymys": "Waar in het Kerstmandorp koop ik een souvenir met een naam erin?",
+"vastaus": "Rovaniemi Souvenirs Shop graveert in rendiergewei en brandt de naam in een kuksa. Marttiini graveert in het lemmet van een puukko. Geen van beide rekent er iets voor."
+},
+{
+"id": "k3",
+"kysymys": "Hoe kom ik vanuit het centrum van Rovaniemi in het Kerstmandorp?",
+"vastaus": "Met bus 8 of met de luchthavenbus. Beide stoppen naast Christmas House."
+}
+]
+}

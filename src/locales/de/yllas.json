@@ -1,0 +1,126 @@
+{
+"title": "Shops in Ylläs, Äkäslompolo und Ylläsjärvi",
+"kuvaus": "Ylläs hat zwei Dörfer mit eigenen Geschäften. Wo Sie Kunsthandwerk, eine Lampe aus altem Kiefernholz und Lebensmittel finden, ohne das Fjell zu umrunden.",
+"h1": "Einkaufen in Ylläs, Dorf für Dorf",
+"johdanto": "Schauen Sie vor dem Einkaufen nach, in welchem Dorf Sie wohnen. Äkäslompolo und Ylläsjärvi liegen auf verschiedenen Seiten des Fjells, und die meisten Handwerksläden sind in Äkäslompolo. Hier lesen Sie, was es in welchem Dorf gibt und wann sich die Fahrt auf die andere Seite lohnt.",
+"osiot": [
+{
+"id": "tunturintie",
+"h2": "Die Einkaufsstraße ist die Tunturintie in Äkäslompolo",
+"kappaleet": [
+"Drei Adressen liegen an derselben Straße, Hausnummer 6, 16 und 22. Parken Sie einmal und gehen Sie den Rest zu Fuß."
+],
+"paikat": [
+{
+"id": "mailan-putiikki",
+"h3": "Mailan Putiikki, Tunturintie 6",
+"kappaleet": [
+"1970 begann Maila Alatalo im Hof des Elternhauses, jeweils im März und April selbst gemachtes Handwerk, Rentiergeweihe und Felle zu verkaufen. Zwei Jahre später wurde ein Haus dorthin versetzt, und heute führt die zweite Generation das Geschäft. Es bezeichnet sich als das größte seiner Art in Ylläs. Suchen Sie nach Einzelstücken aus Kelo-Holz, Knochen, Geweih und Glas, oder nehmen Sie Fäustlinge und Hausschuhe gleich für den Abend mit. Der Laden steht an der Dorfkreuzung."
+],
+"kortti": {
+"myy": "Handwerk aus Holz, Geweih und Leder, Schmuck und Strickwaren",
+"tekee": "Meist Handwerk anderer Hersteller",
+"matka": "An der Kreuzung in Äkäslompolo",
+"linkki": "https://mailanputiikki.fi",
+"aukiolo_linkki": "https://mailanputiikki.fi/mailanputiikki.php"
+}
+},
+{
+"id": "wood-jewel-akaslompolo",
+"h3": "Wood Jewel, Tunturintie 16",
+"kappaleet": [
+"Ein Messer von hier hat keine lange Reise hinter sich. Es entsteht in der Werkstatt von Wood Jewel in Kolari, der Gemeinde, zu der Äkäslompolo gehört. Das Unternehmen fertigt rund 50.000 Messer im Jahr und graviert kostenlos einen Namen in die Klinge. Wer mit Zug oder Auto über Kolari anreist, findet nahe der Werkstatt an der Jokijalantie einen weiteren Laden."
+],
+"kortti": {
+"myy": "Messer, Kuksas und Geweihprodukte",
+"tekee": "Fertigt in der eigenen Werkstatt in Kolari",
+"matka": "Im Dorf Äkäslompolo",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Tunturintie 22",
+"kappaleet": [
+"Einige der ungewöhnlichsten Handwerksstücke in Ylläs stehen in einem Café. Vesa Kaulanen aus Äkäslompolo fertigt Tischlampen, Wandleuchten und Kerzenhalter aus Rentiergeweih und aus Kelo, also aus Kiefern, die im Stehen getrocknet und grau geworden sind. Manchmal hat ein Biber am Holz mitgearbeitet. Eine Lampe oder ein Namensschild für die Hütte können Sie nach Maß bestellen. Die Verkaufsausstellung ist im Cafe & Kitchen Well. Rufen Sie vor einer längeren Fahrt an, denn dort stehen nur fertige Stücke."
+],
+"kortti": {
+"myy": "Lampen und Kerzenhalter aus Kelo-Holz und Geweih",
+"tekee": "In Äkäslompolo von Hand gefertigt",
+"matka": "Ausgestellt in einem Café im Dorf Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+},
+{
+"id": "ruoka",
+"h2": "Lebensmittel und Alko unter einem Dach",
+"paikat": [
+{
+"id": "jounin-kauppa",
+"h3": "K-Market Jounin Kauppa",
+"kappaleet": [
+"Jounin Kauppa an der Sannanrannantie ist der Mittelpunkt des Dorfes. Neben dem üblichen Sortiment gibt es Lebensmittel kleiner Erzeuger, eine Käsetheke, eine Abteilung mit Produkten aus Lappland und das Kota Bistro mit 25 Plätzen. Alko, das staatliche Geschäft für Wein und Spirituosen, ist im selben Gebäude, und in der Halle gibt es eine Touristeninformation. An vollen An- und Abreisetagen füllen Sie den Korb online und holen ihn nur noch ab."
+],
+"kortti": {
+"myy": "Lebensmittel, Produkte kleiner Erzeuger und Souvenirs",
+"tekee": "Verkauft Produkte anderer Hersteller",
+"matka": "Im Zentrum von Äkäslompolo",
+"linkki": "https://jouninkauppa.com",
+"aukiolo_linkki": "https://jouninkauppa.com"
+}
+}
+]
+},
+{
+"id": "yllasjarvi",
+"h2": "Auf der Seite von Ylläsjärvi",
+"paikat": [
+{
+"id": "yllaspuoti",
+"h3": "Ylläspuoti",
+"kappaleet": [
+"Wer in Ylläsjärvi wohnt, bekommt Mitbringsel, ohne um das Fjell zu fahren. Ylläspuoti verkauft am Seeufer in der Tirroniementie 2 Souvenirs und Handwerk, auch die Lampen von UniKelo. Die Produkte stammen von anderen Herstellern. Lebensmittel gibt es im Dorf bei K-Market Eelin kauppa, und im Skigebiet ist ein kleinerer Lebensmittelladen."
+],
+"kortti": {
+"myy": "Souvenirs und Handwerk",
+"tekee": "Verkauft Arbeiten anderer Hersteller",
+"matka": "Im Dorf Ylläsjärvi",
+"linkki": "https://visitfinland.com/en/product/624140d2-76d5-465f-ba8f-4aca1342b99f/yllaspuoti-souvenirs-and-handicrafts-from-lapland"
+}
+}
+]
+},
+{
+"id": "valimatka",
+"h2": "Ohne Auto von Dorf zu Dorf",
+"kappaleet": [
+"Der Skibus fährt von Äkäslompolo und Ylläsjärvi zum Fjell und weiter auf die andere Seite. Sehen Sie vor dem Einkaufen in den Fahrplan."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Alles zu Skibus, Flughafenbus und dem Bus vom Bahnhof Kolari steht im [Verkehrsratgeber für Ylläs](https://laplandtransport.com/de/city/yllas/).",
+"ankkuri": "Verkehrsratgeber für Ylläs",
+"osoite": "https://laplandtransport.com/de/city/yllas/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Welche Lebensmittelgeschäfte gibt es in Ylläs?",
+"vastaus": "In Äkäslompolo gibt es K-Market Jounin Kauppa und im Dorf Ylläsjärvi K-Market Eelin kauppa. Auch im Skigebiet von Ylläsjärvi ist ein kleinerer Lebensmittelladen."
+},
+{
+"id": "k2",
+"kysymys": "Was verkauft Jounin Kauppa?",
+"vastaus": "Lebensmittel, Käsespezialitäten, Produkte kleiner Erzeuger, Waren aus Lappland, Souvenirs, Kleidung und Haushaltswaren. Im Kota Bistro können Sie auch essen."
+},
+{
+"id": "k3",
+"kysymys": "Gibt es in Ylläs ein Alko?",
+"vastaus": "Ja, in Äkäslompolo, im selben Gebäude wie K-Market Jounin Kauppa."
+}
+]
+}

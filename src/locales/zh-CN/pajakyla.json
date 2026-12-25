@@ -1,0 +1,146 @@
+{
+"title": "圣诞老人村有哪些商店，值得买什么",
+"kuvaus": "圣诞老人村里，哪几家店可以免费刻名字，哪家的东西是自己做的，北极圈证书又在哪里买？本页介绍六家商店，并说明怎么过去。",
+"h1": "圣诞老人村的商店",
+"johdanto": "在圣诞老人村，同样的驯鹿、小刀和毛绒玩具，在一家家店的货架上反复出现。所以不妨先弄清楚，哪两家店会刻名字，哪家的鹿角制品是店主自己做的。这六家店各有一个值得进去的理由，走一圈就能全部逛到。",
+"osiot": [
+{
+"id": "nimi",
+"h2": "买一份带名字的礼物",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"想找一份不是工厂货的小礼物，就从这里开始。Markku Valkama 在罗瓦涅米自己的工坊里，用驯鹿角做钥匙扣、首饰和开瓶器，还会亲手刻上名字，不另收费。kuksa 木杯上的名字是烙上去的，也免费。网店里的小物件，大多在 20 欧元左右或以下。店铺在罗斯福小屋里，就在北极圈标线旁边。小屋建于 1950 年，是村里最老的建筑。"
+],
+"kortti": {
+"myy": "驯鹿角首饰、钥匙扣和 kuksa 木杯",
+"tekee": "自家制作驯鹿角制品",
+"matka": "圣诞老人村，北极圈标线旁边",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini 北极圈店",
+"kappaleet": [
+"如果收礼的人喜欢钓鱼、打猎或下厨，就去 Marttiini 看看。购买时可以免费在刀身上刻名字，店里也提供礼品包装。门店在圣诞老人总邮局附近。这个品牌在罗瓦涅米市中心还有一家店，所以不必冻着手匆忙决定买哪把芬兰小刀 puukko。"
+],
+"kortti": {
+"myy": "puukko、leuku 和厨刀",
+"tekee": "自有刀具品牌，店内没有工坊",
+"matka": "罗瓦涅米市中心和圣诞老人村",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "同在礼品屋里的两家商店",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"这家店的主题是北极光。一件件商品上都有它的身影，旁边还有首饰、驯鹿角制品和拉普兰娃娃。大部分由别人制作，一部分是公司自己的产品。店铺从 2009 年起就开在北极圈，位于村子中央的圣诞老人礼品屋里。"
+],
+"kortti": {
+"myy": "北极光主题礼品、首饰和驯鹿角制品",
+"tekee": "以其他制作者的作品为主",
+"matka": "圣诞老人村中央的圣诞老人礼品屋内",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"同一栋房子里，传统纪念品也很齐全，芬兰小刀、kuksa 木杯、皮具和美食都有。公司说自己做纪念品已有 40 年，但货架上的东西并不都是自家的。如果您在意这一点，就问问是谁做的。两家店紧挨着，买之前很容易比较价格。"
+],
+"kortti": {
+"myy": "纪念品、小刀、kuksa 木杯和皮具",
+"tekee": "一部分自产，一部分来自其他制作者",
+"matka": "圣诞老人村中央的圣诞老人礼品屋内",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "见完圣诞老人，直接进店",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House，Santa’s Gift Shop",
+"kappaleet": [
+"带孩子的家庭常常会走到这里。见圣诞老人是免费的，店里还有驯鹿 Viti 和哈士奇 Sisu 的毛绒玩具在等着。这里能买到北极圈证书、驯鹿毛皮，还有足球俱乐部 FC Santa Claus 的球迷用品。请不要把它和同一个院子里更大的 Christmas House Shop 弄混。"
+],
+"kortti": {
+"myy": "毛绒玩具、驯鹿毛皮和北极圈证书",
+"tekee": "销售其他制作者的产品",
+"matka": "圣诞老人村，公交站旁边",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "波西奥的陶瓷，满天花板的种子",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"一进门就抬头看看。铺满天花板的是 Anu Pentik 的作品 Riding the Wind，由几百颗陶瓷种子组成。餐具在波西奥的工厂制作，所以您买到的马克杯就来自拉普兰。纺织品和家居用品随季节更换。地址是 Joulumaantie 1。"
+],
+"kortti": {
+"myy": "波西奥制作的陶瓷，还有纺织品",
+"tekee": "自有品牌，陶瓷在波西奥制作",
+"matka": "圣诞老人村内",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "坐公交前往",
+"kappaleet": [
+"8 路公交和机场巴士都停在 Christmas House 旁边。机场巴士连接火车站、市中心、圣诞老人村和机场，不收现金。自驾的话，Christmas House 门前有免费停车场。市中心的商店，请看[罗瓦涅米购物页面](/cn/rovaniemi/)。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "圣诞老人办公室、总邮局和其他景点，都收在[圣诞老人村指南](https://laplandchristmas.com/cn/santa-village/)里。",
+"ankkuri": "圣诞老人村指南",
+"osoite": "https://laplandchristmas.com/cn/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "圣诞老人村里哪些是免费的？",
+"vastaus": "在 Christmas House 见圣诞老人免费，照片要收费。跨过北极圈标线不用花钱，但证书要付费。"
+},
+{
+"id": "k2",
+"kysymys": "圣诞老人村哪里能买到刻名字的纪念品？",
+"vastaus": "Rovaniemi Souvenirs Shop 可以在驯鹿角上刻名字，也可以把名字烙在 kuksa 木杯上。Marttiini 在小刀的刀身上刻字。两家都不收费。"
+},
+{
+"id": "k3",
+"kysymys": "从罗瓦涅米市中心怎么去圣诞老人村？",
+"vastaus": "坐 8 路公交或机场巴士。两趟车都停在 Christmas House 旁边。"
+}
+]
+}

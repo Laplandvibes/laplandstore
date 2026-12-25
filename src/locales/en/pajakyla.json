@@ -1,0 +1,146 @@
+{
+"title": "Santa Claus Village shops and what to buy in them",
+"kuvaus": "Which Santa Claus Village shops engrave names for free, who makes their own products and where to get an Arctic Circle certificate. Six shops, one walk.",
+"h1": "The shops at Santa Claus Village",
+"johdanto": "The same reindeer, knives and soft toys turn up on shelf after shelf at Santa Claus Village. It helps to know in advance which two shops engrave names and whose antler work is the seller’s own. Here are six shops with one good reason to visit each, all on the same short walk.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Pick up a gift with a name on it",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Start here if you want something small that did not come from a factory. Markku Valkama makes key rings, jewellery and bottle openers from reindeer antler in a workshop in Rovaniemi, and engraves a name by hand at no extra charge. On a kuksa cup the name is burned into the wood, also for free. Most of the small items cost about 20 euros or less in the online shop. The shop is in the Roosevelt Cottage beside the Arctic Circle line. Built in 1950, it is the oldest building in the village."
+],
+"kortti": {
+"myy": "Antler jewellery, key rings and kuksa cups",
+"tekee": "Makes its own antler products",
+"matka": "In Santa Claus Village, next to the Arctic Circle line",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini at the Arctic Circle",
+"kappaleet": [
+"If the person on your list fishes, hunts or cooks, walk over to Marttiini. A name is engraved on the blade for free when you buy, and the shop does gift wrapping too. It is near Santa’s Main Post Office. The brand has another shop in the centre of Rovaniemi, so you do not have to choose a knife with frozen fingers."
+],
+"kortti": {
+"myy": "Puukko, leuku and kitchen knives",
+"tekee": "Its own knife brand, no workshop in the shop",
+"matka": "Rovaniemi city centre and Santa Claus Village",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Two shops share the Gift House",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"The northern lights are the theme here. They run through the range, next to jewellery, antler items and Lapland dolls. Most of it is made by others, and part is the company’s own. The shop has been at the Arctic Circle since 2009 and sits in Santa’s Gift House in the middle of the village."
+],
+"kortti": {
+"myy": "Northern lights gifts, jewellery and antler items",
+"tekee": "Mostly other makers’ work",
+"matka": "In Santa’s Gift House, in the middle of the village",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"The same building also has the full traditional range, with knives, kuksa cups, leather goods and things to eat. The company says it has made souvenirs for 40 years, but not everything on the shelves is its own. Ask who made it if that matters to you. With the two shops this close, comparing prices takes a minute."
+],
+"kortti": {
+"myy": "Souvenirs, knives, kuksa cups and leather goods",
+"tekee": "Partly its own, partly other makers’ products",
+"matka": "In Santa’s Gift House, in the middle of the village",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "From Santa straight to the shop",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Families often end up here. Meeting Santa is free, and in the shop the reindeer Viti and the husky Sisu wait as soft toys. You can also get an Arctic Circle certificate, a reindeer hide or fan gear of the local football club, FC Santa Claus. Do not confuse it with the larger Christmas House Shop in the same yard."
+],
+"kortti": {
+"myy": "Soft toys, hides and Arctic Circle certificates",
+"tekee": "Sells other makers’ products",
+"matka": "In Santa Claus Village, beside the bus stop",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Ceramics from Posio under a ceiling of seeds",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Look up as soon as you step in. The ceiling is covered by Riding the Wind, a work by Anu Pentik made of hundreds of ceramic seeds. The tableware is made at the factory in Posio, so the mug really does come from Lapland. Textiles and home items change with the season. The address is Joulumaantie 1."
+],
+"kortti": {
+"myy": "Ceramics made in Posio, and textiles",
+"tekee": "Its own brand, ceramics made in Posio",
+"matka": "In Santa Claus Village",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Getting there by bus",
+"kappaleet": [
+"Local bus 8 and the airport bus both stop beside Christmas House. The airport bus links the railway station, the city centre, the village and the airport, and it does not take cash. If you drive, there is free parking in front of Christmas House. For shops in town, see our [Rovaniemi page](/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Santa’s office, the main post office and the other sights are covered in this [guide to Santa Claus Village](https://laplandchristmas.com/santa-village/).",
+"ankkuri": "guide to Santa Claus Village",
+"osoite": "https://laplandchristmas.com/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "What is free in Santa Claus Village?",
+"vastaus": "Meeting Santa at Christmas House is free, while the photo costs money. Crossing the Arctic Circle line is free too, but the certificate is not."
+},
+{
+"id": "k2",
+"kysymys": "Where can I get a souvenir engraved with a name?",
+"vastaus": "Rovaniemi Souvenirs Shop engraves antler and burns names into kuksa cups. Marttiini engraves knife blades. Neither charges for it."
+},
+{
+"id": "k3",
+"kysymys": "How do I get to Santa Claus Village from Rovaniemi?",
+"vastaus": "Take bus 8 or the airport bus. Both stop beside Christmas House."
+}
+]
+}

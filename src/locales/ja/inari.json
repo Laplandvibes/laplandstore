@@ -1,0 +1,120 @@
+{
+"title": "イナリのお店、ジュエリー工房とサーミの手工芸品",
+"kuvaus": "イナリでは、ジュエリーは職人本人から、サーミの手工芸品は作り手をよく知る店から買えます。4つのお店を、おすすめの回り順で紹介します。",
+"h1": "イナリのお店、作り手をたずねて",
+"johdanto": "イナリ村には、誰が作った品なのかをぜひ聞いてみたい店が4軒あります。そのうち2軒では、作り手本人が同じ建物で働いています。回り順は博物館から始まります。展示を見たあとなら、ベルトやrisku（銀のブローチ）を見る目が変わるからです。",
+"osiot": [
+{
+"id": "arki",
+"h2": "出かけるなら平日に",
+"kappaleet": [
+"冬のシーズン中、4軒のうち3軒は平日しか開いていません。土曜日に入れるのはSiida Shopだけで、日曜日はそこも閉まります。夏はSiidaとInarin Hopeaが毎日開くので、もっと回りやすくなります。正確な営業時間は、[Siida](https://siida.fi/en/visitors/)、[Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti)、[Samekki](https://samekki.fi/en/pages/workshop)、[Duodji Shop](https://duodjishop.fi/yhteystiedot/)の各サイトで確認できます。"
+]
+},
+{
+"id": "siida",
+"h2": "まずSiidaへ、それから道の向かいへ",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"サーミ博物館の展示では、現代のサーミの職人やアーティストが、歴史と並んで紹介されています。ロビーのショップでは、展示で見たのと同じ素材を手に取れます。ピューターの糸、角、そしてsisna（なめしたトナカイ革）です。作品はサプミ（Sápmi、サーミの地）の各地から届き、少量しかないものも多くあります。子どもや言葉の好きな人には、イナリ・サーミ語、スコルト・サーミ語、北サーミ語の本が喜ばれます。ここでの販売には付加価値税がかからないので、払い戻しの手続きはいりません。住所はInarintie 46です。"
+],
+"kortti": {
+"myy": "サーミの手工芸品、テキスタイル、食のお土産、本",
+"tekee": "職人の作品と自社製品",
+"matka": "イナリ村のSiida内",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Siidaの向かいでは、金細工師のMatti Qvickさんが自分の工房でジュエリーを作っています。一部の品には、同じ自治体のレンメンヨキで採れた砂金が使われています。イヤリング、ペンダント、指輪、男性向けのジュエリーがあり、時には店から作業の様子も見られます。会社は自社の品を、サーミの手工芸品ではなく「ラップランドのジュエリー」とはっきり呼び分けています。住所はInarintie 61です。"
+],
+"kortti": {
+"myy": "金銀のジュエリー、一部にレンメンヨキの金",
+"tekee": "金細工師が自ら制作",
+"matka": "イナリ、Siidaの向かい",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "古い丸太造りの家にある銀工房",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"銀細工師のSami Laitiさんは、父Petteri Laitiさんの仕事を受け継いでいます。工房があるのは、1945年に完成し、保護建築に指定されている家の中です。ここで探したいのは、銀のrisku、指輪、留め金、ボタンです。riskuのデザインがどの地域のものか、聞いてみてください。サーミの民族衣装に着けるジュエリーの模様は、身に着ける人のことを語るからです。現在はオーダーメイドを受けていないので、できあがっている品から選びましょう。Laitiさんは教える仕事もしているため、午前中に訪ねるときは電話で約束をしておくと安心です。住所はLehtolantie 5です。"
+],
+"kortti": {
+"myy": "銀のrisku（ブローチ）、指輪などのドゥオッジ",
+"tekee": "銀細工師が自ら制作",
+"matka": "イナリ村",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "布、本、サーミの音楽",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"サーミ文化センターSajosにあるこの店では、サーミの職人の作品を販売していて、値段は作り手自身が決めています。店を設立したのは、ドゥオッジ（duodji、サーミの手工芸）の職人たちの協会、Sámi Duodji ryです。ジュエリーやショールのほか、手作り用の厚手のウール地、リボンなどの材料、3つのサーミ語の本、音楽もあります。住所はMenesjärventie 2です。"
+],
+"kortti": {
+"myy": "サーミの手工芸品、ジュエリー、本、音楽",
+"tekee": "サーミの作り手の作品を販売",
+"matka": "イナリ村のSajos内",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "自分で作ってみたい方へ",
+"kappaleet": [
+"Taveämmiさんの工房では、地元の自然素材を使って自分のお土産を作れます。2時間の体験はVisit Inariで申し込み、対象は10歳以上です。見学できるほかの工房は[工房のページ](/ja/workshops/)で、マークの意味は[サーミの手工芸のページ](/ja/sami-handicraft/)で説明しています。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "買い物の合間のランチと短い散歩には、[イナリの紹介ページ](https://laplandvibes.com/ja/destination/inari/)が役に立ちます。",
+"ankkuri": "イナリの紹介ページ",
+"osoite": "https://laplandvibes.com/ja/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "サーミの人が作った手工芸品は、イナリのどこで買えますか？",
+"vastaus": "Duodji Shopではサーミの職人の作品を販売しています。Samekkiの銀細工師は、本人がサーミです。Siida Shopでは、ほかのミュージアムグッズと並んでサーミの手工芸品が買えます。"
+},
+{
+"id": "k2",
+"kysymys": "イナリで銀細工師の仕事を見られますか？",
+"vastaus": "見られることもありますが、約束はされていません。Samekkiの工房は営業時間中に訪ねることができ、Inarin Hopeaでは時々、作業の様子を見られます。"
+},
+{
+"id": "k3",
+"kysymys": "週末に開いているイナリの店はどこですか？",
+"vastaus": "冬は、Siida Shopが土曜日に開いています。日曜日は4軒とも休みです。夏のシーズンは、SiidaとInarin Hopeaが毎日営業します。"
+}
+]
+}

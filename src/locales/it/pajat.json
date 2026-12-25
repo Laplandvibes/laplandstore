@@ -1,0 +1,113 @@
+{
+"title": "Laboratori artigiani da visitare in Lapponia",
+"kuvaus": "Quattro laboratori a Rovaniemi, Inari e Hetta in cui nascono un coltello o una spilla d’argento, e uno in cui il souvenir lo fa Lei.",
+"h1": "Laboratori artigiani della Lapponia a porta aperta",
+"johdanto": "Di artigianato parlano molti negozi, ma pochi lasciano guardare dietro il banco. In questa pagina ci sono solo laboratori che dicono loro stessi di accogliere visitatori. Nessuno promette una dimostrazione, quindi legga prima quando è più probabile trovare qualcuno al lavoro.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Coltelli e corno a Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Nel laboratorio Lauri si lavorano legno, corno, argento e pelle. Le visite sono benvenute nei normali giorni di lavoro, quindi venga in settimana. Il negozio apre anche il sabato, ma il laboratorio può essere silenzioso. Chieda di Jouko, che lavora qui dal 1999. La prima fabbrica di coltelli fu distrutta nella guerra di Lapponia, e la casa di tronchi di oggi fu portata qui nel 1968 dal villaggio di Alanampa. Il laboratorio è in Pohjolankatu, vicino al centro."
+],
+"kortti": {
+"myy": "Coltelli, kuksa e gioielli in corno di renna",
+"tekee": "Produce nel proprio laboratorio",
+"matka": "Vicino al centro di Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Due laboratori di gioielli in un solo paese, Inari",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Il laboratorio Samekki è aperto al pubblico nei pomeriggi feriali, e spesso Sami Laiti c’è già al mattino. Telefoni prima se pensa di arrivare presto. Oltre all’argento si lavora il corno di renna. Ricordi che è il posto di lavoro di una persona. Saluti, si prenda il Suo tempo e chieda prima di fotografare."
+],
+"kortti": {
+"myy": "Spille d’argento, anelli e altro duodji",
+"tekee": "Fatto a mano nel laboratorio",
+"matka": "Nel paese di Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Dal negozio a volte si può guardare il lavoro di oreficeria. La visita si abbina bene alla mostra di Siida, proprio di fronte. Chieda quali pezzi contengono oro del Lemmenjoki."
+],
+"kortti": {
+"myy": "Gioielli d’argento e d’oro, alcuni con oro del Lemmenjoki",
+"tekee": "Fatti nel laboratorio orafo interno",
+"matka": "Di fronte a Siida, a Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "Un laboratorio d’argento a Hetta che è anche museo",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"Su scaffali e pareti ci sono circa 250 vecchi attrezzi e oggetti d’uso, tra cui pialle fatte in casa e ferri da stiro forgiati dal fabbro del paese. L’ingresso è gratuito. Il laboratorio si definisce il più antico laboratorio d’argento di Enontekiö. Se viaggia con un coltello che non taglia più, lo porti, perché qui affilano coltelli e asce. Lo trova nel paese di Hetta, in Ruijantie 15. Online non sono indicati gli orari, quindi telefoni prima di un viaggio lungo."
+],
+"kortti": {
+"myy": "Gioielli d’argento, ciondoli in corno e maglieria locale",
+"tekee": "Fa da sé i gioielli",
+"matka": "Nel paese di Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Il souvenir fatto con le Sue mani",
+"kappaleet": [
+"Taveämmi è un’artigiana di Inari che insegna a usare i materiali naturali della zona. In due ore vede dove si raccolgono i materiali e come si preparano, e realizza un pezzo Suo dall’inizio alla fine. Prenoti tramite Visit Inari, perché il laboratorio si tiene solo in alcune sere della stagione invernale. È adatto dai dieci anni in su, e i ragazzi da 10 a 15 anni devono venire con un adulto. Porti gli occhiali da lettura, consigliano gli organizzatori."
+]
+},
+{
+"id": "tavat",
+"h2": "Le buone maniere in laboratorio",
+"kappaleet": [
+"Un laboratorio non è un’attrazione, è il posto di lavoro di qualcuno. Non tocchi attrezzi o pezzi non finiti senza chiedere. Se non compra nulla, ringrazi comunque per il tempo dedicato. Anche un piccolo acquisto aiuta più di una foto sui social."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Per altre attività culturali negli stessi giorni c’è [Lapland Activities](https://laplandactivities.fi/it/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/it/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Quali laboratori si visitano senza prenotare?",
+"vastaus": "Da Lauri, Samekki e Inarin Hopea può passare durante l’orario di apertura. Telefoni prima a Hetta Silver, e prenoti sempre il laboratorio di Taveämmi."
+},
+{
+"id": "k2",
+"kysymys": "Vedrò di sicuro qualcuno al lavoro?",
+"vastaus": "No, non lo può promettere nessuno. Nei giorni feriali ha più possibilità, e una telefonata prima di partire può evitarLe un viaggio a vuoto."
+}
+]
+}

@@ -1,0 +1,175 @@
+{
+"title": "Rendierhuid en rendiergewei, onderhoud en winkels",
+"kuvaus": "Waarom een rendierhuid haren verliest, hoe u hem stofzuigt en waar u in Lapland een rendiervel of een sieraad van gewei direct bij de maker koopt.",
+"h1": "Rendierhuiden en rendiergewei uit Lapland",
+"johdanto": "Rendierhaar is hol. Daarom houdt een rendierhuid warm, maar daarom verliest hij ook haren. Als u weet op welke plek een huid past en hoe u hem stofzuigt, gaat hij jaren mee. Verderop op de pagina vindt u de makers die met rendiergewei werken, voor een klein en licht cadeau.",
+"osiot": [
+{
+"id": "alkupera",
+"h2": "Waar de huid vandaan komt",
+"kappaleet": [
+"Een rendierhuid is een bijproduct van de vleesproductie. De Finse omroep Yle heeft bericht dat er in een bepaald najaar tienduizenden huiden bij het afval zijn beland, omdat er geen koper voor was. Rendieren worden dus niet gehouden om hun huid."
+]
+},
+{
+"id": "karva",
+"h2": "Er komen haren af, en dat is normaal",
+"kappaleet": [
+"Pokka uit Rovaniemi bewerkt al sinds 1969 rendierhuiden en vertelt wat elke eigenaar zelf ook merkt. Holle haren breken makkelijk, dus een nieuwe huid verliest een paar maanden lang haren. Daarna wordt het minder, maar helemaal ophouden doet het nooit. Een huid op de stoel en een donkere broek gaan dus slecht samen."
+]
+},
+{
+"id": "hoito",
+"h2": "Rendierhuid onderhouden",
+"luettelo": [
+"Stofzuig met een borstelmondstuk op de laagste stand, met de haren mee.",
+"Houd de huid koel en droog, uit de directe zon.",
+"Laat er geen zware meubels op staan.",
+"Draai de huid af en toe als hij op de vloer ligt.",
+"Let op dat uw hond of kat er geen haren uit plukt."
+],
+"luettelo_tyyppi": "pallot",
+"kappaleet_luettelon_jalkeen": [
+"Plat liggen is voor een rendierhuid het best, omdat er dan geen onnodige spanning op het vel komt. Toch hangen veel mensen de huid aan de muur, en ook dat kan."
+]
+},
+{
+"id": "taljat",
+"h2": "Waar u een rendierhuid koopt",
+"kappaleet": [
+"De fabriek van Pokka in Rovaniemi heeft geen winkel, dus daar hoeft u niet naartoe te rijden. Rendierhuiden zijn te koop in souvenirwinkels."
+],
+"paikat": [
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska, Rovaniemi",
+"kappaleet": [
+"Het makkelijkste adres in het centrum, want de winkel zit in Sampokeskus aan het centrale plein. Koop de huid als laatste van de dag, dan hoeft u niet met de rol rond te sjouwen."
+],
+"kortti": {
+"myy": "Cadeaus, kaarten, rendierhuiden en Moominproducten",
+"tekee": "Verkoopt producten van anderen",
+"matka": "In Sampokeskus, aan het centrale plein van Rovaniemi",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Kerstmandorp",
+"kappaleet": [
+"In het Kerstmandorp liggen de rendierhuiden in de winkel van Christmas House, naast de knuffels. De bushalte is voor de deur, en dat is handig met een groot pakket."
+],
+"kortti": {
+"myy": "Knuffels, rendierhuiden en poolcirkelcertificaten",
+"tekee": "Verkoopt producten van anderen",
+"matka": "In het Kerstmandorp, naast de bushalte",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Levi",
+"kappaleet": [
+"In Levi koopt u rendierhuiden bij Wood Jewel, dat ook kleine zitmatjes van rendierhuid verkoopt. Daarop zit u warm in een schuilhut of tijdens een pauze op de loipe, en zo’n matje past in uw rugzak."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en producten van gewei",
+"tekee": "Zelf gemaakt in de werkplaats in Kolari",
+"matka": "Aan de voetgangersstraat in het centrum van Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+}
+]
+},
+{
+"id": "sarvi",
+"h2": "Rendiergewei is een licht souvenir",
+"kappaleet": [
+"Van gewei worden knopen, hangers, sleutelhangers en mesheften gemaakt. Koopt u bij de maker, dan kunt u alles vragen."
+],
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop, Kerstmandorp",
+"kappaleet": [
+"Bij de sleutelhangers van Markku Valkama zitten zelfs sterrenbeelden. Zoekt u een klein cadeau voor acht collega’s, dan bent u hier zo klaar, en op elk cadeau komt een eigen naam."
+],
+"kortti": {
+"myy": "Sieraden van gewei, sleutelhangers en kuksa’s",
+"tekee": "Maakt de producten van gewei zelf",
+"matka": "In het Kerstmandorp, naast de poolcirkellijn",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"De sieraden van Lauri worden alleen van rendiergewei uit Lapland gemaakt. Er zijn ook knopen, naalden en een gegraveerd plectrum voor wie gitaar speelt."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en sieraden van rendiergewei",
+"tekee": "Zelf gemaakt in de eigen werkplaats",
+"matka": "Vlak bij het centrum van Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"In de zilverwerkplaats in Hetta komen gewei en zilver samen. De werkplaats maakt hangers en pins, en u kunt om een eigen motief of tekst vragen."
+],
+"kortti": {
+"myy": "Zilveren sieraden, hangers van gewei en lokaal breiwerk",
+"tekee": "Maakt de sieraden zelf",
+"matka": "In het dorp Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "unikelo",
+"h3": "UniKelo, Äkäslompolo",
+"kappaleet": [
+"Het grootste werk van gewei dat u op deze pagina’s vindt, is een kroonluchter. Die past slecht in een koffer, dus vraag naar de verzending voordat u er verliefd op wordt."
+],
+"kortti": {
+"myy": "Lampen en kandelaars van verweerd dennenhout en gewei",
+"tekee": "Zelf gemaakt in Äkäslompolo",
+"matka": "Te zien in een café in het dorp Äkäslompolo",
+"linkki": "https://unikelo.fi/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Rendiervlees is de reden dat er rendierhuiden zijn. Het recept voor käristys, dun gesneden rendiervlees uit de pan, staat op [Lapland Food](https://laplandfood.com/nl/poronkaristys/).",
+"ankkuri": "Lapland Food",
+"osoite": "https://laplandfood.com/nl/poronkaristys/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Is het ethisch om een rendierhuid te kopen?",
+"vastaus": "Een rendierhuid is een bijproduct van de vleesproductie, en een deel van de huiden is helemaal niet gebruikt. Met een aankoop geeft u waarde aan materiaal dat anders bij het afval kan belanden. Gebruikt u helemaal geen dierlijke producten, dan is ook een bijproduct een dierlijk product."
+},
+{
+"id": "k2",
+"kysymys": "Hoelang gaat een rendierhuid mee?",
+"vastaus": "Volgens Pokka kan een goed verzorgde huid generaties meegaan. Ga er voorzichtig mee om, want de holle haren breken makkelijk."
+},
+{
+"id": "k3",
+"kysymys": "Kan ik een rendierhuid buiten gebruiken?",
+"vastaus": "Als zitmatje op een tocht wel. Laat de huid niet buiten liggen, want hij moet droog en uit de zon worden bewaard."
+}
+]
+}

@@ -1,0 +1,118 @@
+{
+"title": "Tiendas de Saariselkä, en el pueblo y en lo alto del fell",
+"kuvaus": "Mermelada de bayas, pan recién hecho, una tienda de regalos en la cima de Kaunispää y una granja donde teje la abuela. Cuatro tiendas y cómo llegar.",
+"h1": "Tiendas de Saariselkä, del pueblo a la cima",
+"johdanto": "En Saariselkä las compras van en tres direcciones. En el centro del pueblo hay un centro comercial, en la cima del fell (el monte bajo y redondeado de Laponia), una tienda de regalos y, junto a la carretera E75, una granja familiar y la tienda de arte de Kakslauttanen. Elija la que le quede de camino, porque en cada una encontrará cosas distintas.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Regalos para comer en el centro del pueblo",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"El recuerdo de Kuukkeli se come. La casa hace sus propias mermeladas de bayas, jaleas, siropes y zumos, y su obrador hornea todos los días. La bollería se vende desde la mañana hasta que se acaba, así que por la tarde el estante puede estar ya vacío. Los recuerdos y los textiles son de otros fabricantes. La tienda está en el centro comercial Kuukkeli, en Saariseläntie 1."
+],
+"kortti": {
+"myy": "Mermeladas de bayas, bollería y recuerdos",
+"tekee": "Hace sus propias mermeladas y su bollería",
+"matka": "En el centro de Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "Qué más hay en el mismo edificio",
+"kappaleet": [
+"En el centro comercial Kuukkeli están también Alko (la tienda estatal de bebidas alcohólicas), la tienda de deportes Kesport con alquiler de equipo, un bistró, un punto de correos y una taquilla donde se dejan los medicamentos encargados a la farmacia de Ivalo. Además hay consigna de equipaje, que viene bien el día en que el vuelo no sale hasta la noche."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "En la cima de Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Tuliaistupa (Huippu), tienda de regalos",
+"kappaleet": [
+"Aquí se sube por el paisaje y, de paso, se baja con unas manoplas. En Tuliaistupa hay artesanía local, prendas de punto, cuero, puukkos (cuchillos finlandeses), joyas de plata y gemas finlandesas. No se fabrica nada allí mismo, así que pregunte al vendedor el nombre del artesano. El restaurante está en el mismo edificio. La dirección es Kaunispääntie 260, en la cumbre del fell. Si hace frío, conviene llevar una capa de ropa más que en el pueblo."
+],
+"kortti": {
+"myy": "Artesanía, joyas, prendas de punto y cuchillos",
+"tekee": "Vende trabajos de otros",
+"matka": "En la cima del fell Kaunispää",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "Por la carretera E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Los jerséis de lana, los calcetines y las manoplas los tejen Lilli y la abuela Liisa. La tienda rural está en una granja familiar entre Ivalo y Saariselkä, y vende también delicias y productos de la naturaleza, muchos de ellos hechos en la granja o en los alrededores. En el patio hay huskies y una cafetería, así que los niños tienen mucho que mirar. La tienda abre con el horario de la cafetería y durante las actividades reservadas. Por eso, llame antes de desviarse hacia la granja, en Rovaniementie 915 a."
+],
+"kortti": {
+"myy": "Jerséis de lana, calcetines, manoplas y delicias",
+"tekee": "En parte, con tejedoras propias para la lana",
+"matka": "En la E75, entre Ivalo y Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"Junto al planetario del complejo turístico hay una tienda de joyas, textiles, cerámica y arte. Muchos de los autores viven cerca, en Saariselkä, Ivalo, Inari, Sodankylä o Utsjoki. Puede comprar incluso una pieza grande, porque el personal organiza el envío al extranjero. El complejo no indica en su web el horario de la tienda ni si atiende a quienes no se alojan allí. Si no es huésped, pregunte en recepción."
+],
+"kortti": {
+"myy": "Joyas, textiles, cerámica y arte",
+"tekee": "Vende trabajos de artesanos de la zona",
+"matka": "En el complejo turístico, en Kiilopääntie",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "De compras en esquibús",
+"kappaleet": [
+"En la temporada de invierno, el esquibús une Ivalo, Saariselkä y Kiilopää, y el billete se compra al conductor. Algunos sábados de invierno llega hasta Inari. Si quiere comprar artesanía sami directamente al artesano, vaya a [Inari](/es/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si el tarro de mermelada no cabe en la maleta, puede [pedir a casa mermelada de mora ártica y otras delicias](https://laplandgifts.com/es/treats/).",
+"ankkuri": "pedir a casa mermelada de mora ártica y otras delicias",
+"osoite": "https://laplandgifts.com/es/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "¿Qué tiendas hay en el centro comercial de Saariselkä?",
+"vastaus": "En Kuukkeli están Kuukkeli Shop, Alko y Kesport, además de un bistró y un punto de correos."
+},
+{
+"id": "k2",
+"kysymys": "¿Dónde comprar artesanía en Saariselkä?",
+"vastaus": "En Tuliaistupa, en la cima de Kaunispää, hay artesanía, desde manoplas hasta joyas de plata. Si quiere saber el nombre de quien ha tejido la prenda, vaya a Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "¿Cómo ir de compras de Saariselkä a Ivalo sin coche?",
+"vastaus": "En la temporada de invierno, el esquibús circula a diario entre Ivalo y Saariselkä. El horario está en la [web de turismo del norte de Laponia](https://laplandnorth.fi/en/ski-bus/)."
+}
+]
+}

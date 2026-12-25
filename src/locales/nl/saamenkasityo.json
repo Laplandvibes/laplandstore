@@ -1,0 +1,115 @@
+{
+"title": "Sámi-ambacht (duodji), keurmerken en waar u het koopt",
+"kuvaus": "Wat de keurmerken Sámi Duodji en Sámi Made betekenen, wat u de verkoper vraagt en waar in Lapland u ambacht en sieraden koopt die door Sámi zijn gemaakt.",
+"h1": "Sámi-ambacht en Sámi-sieraden in Lapland",
+"johdanto": "Duodji is een voorwerp dat een Sámi met de hand heeft gemaakt, in een vorm die door generaties van gebruik is verfijnd. Op deze pagina leest u wat de twee keurmerken beloven, wat het betekent als een keurmerk ontbreekt en in welke winkels de maker bekend is. Ook sieraden komen aan bod, omdat u zich daarbij het makkelijkst vergist.",
+"osiot": [
+{
+"id": "merkit",
+"h2": "Twee keurmerken, twee verschillende beloften",
+"kappaleet": [
+"Sámi Duodji geeft aan dat een voorwerp handwerk van een Sámi-maker is en traditionele materialen, technieken en vormen volgt. Sámi Made geeft aan dat de maker Sámi is of een bedrijf in Sámi-handen. Dat keurmerk kan ook op andere producten dan handwerk staan, zelfs op digitale. Beide keurmerken zijn eigendom van het Sámi-volk en worden beheerd door de Samiraad (Saami Council). In Finland behandelt Sámi Duodji ry in Inari de zaken rond het keurmerk Sámi Duodji."
+]
+},
+{
+"id": "ilman",
+"h2": "Als er geen keurmerk op staat",
+"kappaleet": [
+"Dat een keurmerk ontbreekt, bewijst nog niets. Duodji Shop zegt dat voorwerpen die alleen als souvenir zijn gemaakt geen keurmerk krijgen, en niet elke Sámi-maker noemt het keurmerk op de eigen website. Dan helpen drie vragen. Wie heeft dit gemaakt, waar is het gemaakt en waarvan? Antwoordt de verkoper met een naam, dan bent u al een heel eind. Blijft het antwoord vaag, koop het voorwerp dan omdat u het mooi vindt, niet als Sámi-ambacht."
+]
+},
+{
+"id": "korut",
+"h2": "Sieraden en de risku",
+"kappaleet": [
+"Een risku is een zilveren broche en hoort bij de Sámi-klederdracht. Zilversmid Sami Laiti uit Inari schrijft dat veel Sámi een risku ook los dragen, als teken van hun identiteit. Anderen kunnen de drager dus ook voor Sámi aanzien. Oorbellen hebben niet dezelfde lading. Een gezamenlijk afgesproken richtlijn over wat anderen kunnen dragen, is er volgens Laiti niet. Wie werk van een Sámi-maker koopt, draagt wel bij aan het levensonderhoud van die maker. In Lapland zijn ook mooie sieraden te koop die geen Sámi-ambacht zijn. Inarin Hopea zegt bijvoorbeeld Laplandse sieraden te maken, en dat is iets anders."
+]
+},
+{
+"id": "ostopaikat",
+"h2": "Waar u het koopt",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop, Inari",
+"kappaleet": [
+"Dit is de zekerste plek om te beginnen, want de winkel zegt alleen producten te verkopen die door Sámi zijn gemaakt. Erachter staat dezelfde vereniging die in Finland het keurmerk Sámi Duodji behandelt. De winkel zit in het gebouw Sajos in het dorp Inari en verstuurt bestellingen naar veel landen."
+],
+"kortti": {
+"myy": "Sámi-ambacht, sieraden, boeken en muziek",
+"tekee": "Verkoopt werk van Sámi-makers",
+"matka": "In het gebouw Sajos in het dorp Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+},
+{
+"id": "samekki",
+"h3": "Samekki, Inari",
+"kappaleet": [
+"Koop uw sieraad hier als u de maker ervan wilt ontmoeten. Sami Laiti maakt de sieraden stuk voor stuk of in kleine series en controleert ze allemaal persoonlijk. Laiti noemt het eigen werk duodji, maar op de website staat niets over het keurmerk. Aan het stempel ziet u dat het sieraad uit deze werkplaats komt."
+],
+"kortti": {
+"myy": "Zilveren broches, ringen en andere duodji",
+"tekee": "Gemaakt door de zilversmid zelf",
+"matka": "In het dorp Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "siida-shop",
+"h3": "Siida Shop, Inari",
+"kappaleet": [
+"In de museumwinkel is duodji één afdeling naast andere. De winkel past bij u als u eerst de tentoonstelling wilt zien en daarna pas wilt kiezen. Vraag bij elk stuk wie het heeft gemaakt, want er liggen ook cadeaus van kleine ondernemers."
+],
+"kortti": {
+"myy": "Sámi-ambacht, textiel, lekkers en boeken",
+"tekee": "Werk van ambachtslieden en eigen producten",
+"matka": "In Siida, in het dorp Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Rovaniemi",
+"kappaleet": [
+"Komt u op uw reis niet tot in Inari, dan zijn de tassen van rendierleer van Wigel een goede keuze in Rovaniemi. Ze dragen het keurmerk Sámi Made, en de makers zijn Jaana en Taija Aikio."
+],
+"kortti": {
+"myy": "Tassen en portemonnees van rendierleer",
+"tekee": "Wigel maakt zijn leerwerk zelf",
+"matka": "In het centrum van Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "De nationale dag van de Sámi is op 6 februari, en over het programma is er [een apart artikel](https://laplandvibes.com/nl/blog/sami-national-day-6-february/).",
+"ankkuri": "een apart artikel",
+"osoite": "https://laplandvibes.com/nl/blog/sami-national-day-6-february/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Hoe herken ik Sámi-ambacht?",
+"vastaus": "Zoek naar het keurmerk Sámi Duodji of vraag naar de naam en de woonplaats van de maker. Alleen een kleurig lint of een stuk rendiergewei maakt van een voorwerp nog geen Sámi-ambacht."
+},
+{
+"id": "k2",
+"kysymys": "Mag ik een Sámi-sieraad dragen als ik geen Sámi ben?",
+"vastaus": "Een gezamenlijk afgesproken richtlijn is er niet, vertelt zilversmid Sami Laiti. Een risku is wel een sterk symbool, en het is goed om dat te weten als u er een draagt. Oorbellen hebben niet dezelfde betekenis."
+},
+{
+"id": "k3",
+"kysymys": "Waar kan ik Sámi-sieraden kopen?",
+"vastaus": "Bij de zilversmid van Samekki en bij Duodji Shop, allebei in Inari. Siida Shop heeft sieraden van meerdere makers."
+}
+]
+}

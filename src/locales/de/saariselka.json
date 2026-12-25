@@ -1,0 +1,118 @@
+{
+"title": "Shops in Saariselkä, im Dorf und auf dem Fjell",
+"kuvaus": "Beerenmarmelade, frisches Brot, ein Geschenkladen auf dem Kaunispää und ein Familienhof, auf dem Oma strickt. Vier Adressen und wie Sie hinkommen.",
+"h1": "Einkaufen in Saariselkä, vom Dorf bis zum Gipfel",
+"johdanto": "In Saariselkä kauft man in drei Richtungen ein. Im Dorf gibt es ein kleines Einkaufszentrum, auf dem Gipfel einen Geschenkladen, und an der E75 liegen ein Familienhof und der Kunstladen von Kakslauttanen. Nehmen Sie, was am Weg liegt, denn überall gibt es etwas anderes.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Essbare Mitbringsel im Dorf",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Das Souvenir kommt hier aufs Brot. Das Haus macht Beerenmarmeladen, Gelees, Sirup und Säfte selbst, und die eigene Bäckerei backt jeden Tag. Gebäck gibt es ab dem Morgen, solange der Vorrat reicht, am Nachmittag kann das Regal also leer sein. Souvenirs und Textilien kommen von anderen Herstellern. Der Laden ist im Einkaufszentrum Kuukkeli, Saariseläntie 1."
+],
+"kortti": {
+"myy": "Beerenmarmeladen, Backwaren und Souvenirs",
+"tekee": "Macht Marmeladen und Backwaren selbst",
+"matka": "Im Zentrum von Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "Was es unter demselben Dach noch gibt",
+"kappaleet": [
+"Im Kuukkeli-Center finden Sie auch Alko für Wein und Spirituosen, ein Kesport-Sportgeschäft mit Verleih, ein Bistro, eine Poststelle und ein Schließfach für Medikamente, die in der Apotheke in Ivalo bestellt wurden. Sie können Ihr Gepäck abgeben, was praktisch ist, wenn der Flug erst spät geht."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "Oben auf dem Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Geschenkladen Huippu, Tuliaistupa",
+"kappaleet": [
+"Man kommt wegen der Aussicht und fährt mit Fäustlingen nach Hause. In der Tuliaistupa gibt es Handwerk aus der Region, Strickwaren, Leder, Messer, Silberschmuck und finnische Edelsteine. Vor Ort wird nichts hergestellt, fragen Sie also beim Personal, von wem ein Stück ist. Das Restaurant ist im selben Gebäude. Die Adresse ist Kaunispääntie 260, ganz oben auf dem Fjell. Ziehen Sie bei Frost eine Schicht mehr an als im Dorf."
+],
+"kortti": {
+"myy": "Handwerk, Schmuck, Strickwaren und Messer",
+"tekee": "Verkauft Arbeiten anderer Hersteller",
+"matka": "Oben auf dem Kaunispää",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "An der E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Pullover, Socken und Fäustlinge stricken Lilli und Oma Liisa. Der Hofladen gehört zu einem Familienhof zwischen Ivalo und Saariselkä und verkauft auch Leckereien und Naturprodukte, viele davon vom Hof selbst oder aus der Nähe. Auf dem Hof leben Huskys, und es gibt ein Café, Kindern wird also nicht langweilig. Der Laden öffnet zusammen mit dem Café und bei gebuchten Aktivitäten. Rufen Sie an, bevor Sie zur Rovaniementie 915 a abbiegen."
+],
+"kortti": {
+"myy": "Wollpullover, Socken, Fäustlinge und Leckereien",
+"tekee": "Teilweise, die Wollsachen strickt man hier selbst",
+"matka": "An der E75 zwischen Ivalo und Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"Neben dem Planetarium des Resorts liegt ein Laden mit Schmuck, Textilien, Keramik und Kunst. Viele der Stücke entstehen in der Nähe, in Saariselkä, Ivalo, Inari, Sodankylä oder Utsjoki. Auch ein großes Stück ist kein Problem für den Koffer, denn das Personal organisiert den Versand ins Ausland. Öffnungszeiten nennt das Resort nicht, und auch nicht, ob der Laden für Besucher von außerhalb offen ist. Wenn Sie dort nicht wohnen, fragen Sie an der Rezeption."
+],
+"kortti": {
+"myy": "Schmuck, Textilien, Keramik und Kunst",
+"tekee": "Verkauft Arbeiten aus der Region",
+"matka": "Im Resort an der Kiilopääntie",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Mit dem Skibus zum Einkaufen",
+"kappaleet": [
+"Im Winter verbindet ein Skibus Ivalo, Saariselkä und Kiilopää, die Fahrkarte kaufen Sie beim Fahrer. An manchen Samstagen im Winter fährt er bis nach Inari. Wenn Sie samisches Handwerk direkt aus der Werkstatt möchten, fahren Sie nach [Inari](/de/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Passt das Marmeladenglas nicht mehr in die Tasche, können Sie [Moltebeermarmelade und andere finnische Leckereien bestellen](https://laplandgifts.com/de/treats/).",
+"ankkuri": "Moltebeermarmelade und andere finnische Leckereien bestellen",
+"osoite": "https://laplandgifts.com/de/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Welche Geschäfte gibt es im Einkaufszentrum von Saariselkä?",
+"vastaus": "Im Kuukkeli finden Sie den Kuukkeli Shop, Alko und Kesport, dazu ein Bistro und eine Poststelle."
+},
+{
+"id": "k2",
+"kysymys": "Wo kann man in Saariselkä Handwerk kaufen?",
+"vastaus": "In der Tuliaistupa auf dem Kaunispää gibt es Handwerk von Fäustlingen bis Silberschmuck. Wenn Sie wissen möchten, wer gestrickt hat, fahren Sie zu Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "Wie komme ich ohne Auto von Saariselkä nach Ivalo?",
+"vastaus": "In der Wintersaison fährt der Skibus täglich zwischen Ivalo und Saariselkä. Der Fahrplan steht auf der [Website von Lapland North](https://laplandnorth.fi/en/ski-bus/) auf Englisch."
+}
+]
+}

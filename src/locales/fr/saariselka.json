@@ -1,0 +1,118 @@
+{
+"title": "Boutiques à Saariselkä, au village et au sommet",
+"kuvaus": "Confiture de baies, pain frais, une boutique au sommet du Kaunispää et une ferme où la grand-mère tricote. Quatre adresses et comment s’y rendre.",
+"h1": "Boutiques à Saariselkä, du village au sommet",
+"johdanto": "À Saariselkä, les achats se font dans trois directions. Le village a un petit centre commercial, le sommet une boutique de cadeaux, et le long de l’E75 se trouvent une ferme familiale et la boutique d’art de Kakslauttanen. Choisissez celle qui est sur votre route, car chacune vend autre chose.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "Des souvenirs qui se mangent, au village",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Ici, le souvenir se mange. La maison fait ses confitures de baies, ses gelées, ses sirops et ses jus, et sa boulangerie cuit tous les jours. Le pain et les gâteaux se vendent dès le matin, tant qu’il y en a, et l’après-midi le rayon peut être vide. Les souvenirs et les textiles viennent d’autres fabricants. La boutique est dans le centre commercial Kuukkeli, à Saariseläntie 1."
+],
+"kortti": {
+"myy": "Confitures de baies, boulangerie et souvenirs",
+"tekee": "Fait ses confitures et sa boulangerie",
+"matka": "Au centre de Saariselkä",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "Ce qu’il y a d’autre sous le même toit",
+"kappaleet": [
+"Le centre Kuukkeli a aussi un Alko pour le vin et les spiritueux, un magasin Kesport avec location de matériel, un bistrot, un point poste et un casier pour les médicaments commandés à la pharmacie d’Ivalo. Vous pouvez y laisser vos bagages, ce qui aide les jours où l’avion part tard."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "Au sommet du Kaunispää",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "Boutique Huippu, Tuliaistupa",
+"kappaleet": [
+"On monte pour la vue et on repart avec des moufles. Tuliaistupa propose de l’artisanat local, des tricots, du cuir, des couteaux, des bijoux en argent et des pierres fines de Finlande. Rien n’est fabriqué sur place, demandez donc au personnel de qui vient l’objet. Le restaurant est dans le même bâtiment. L’adresse est Kaunispääntie 260, tout en haut du mont. Par grand froid, mettez une couche de plus qu’au village."
+],
+"kortti": {
+"myy": "Artisanat, bijoux, tricots et couteaux",
+"tekee": "Vend le travail d’autres fabricants",
+"matka": "Au sommet du Kaunispää",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "Le long de l’E75",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"Les pulls, les chaussettes et les moufles sont tricotés par Lilli et la grand-mère Liisa. Cette boutique de campagne est dans une ferme familiale entre Ivalo et Saariselkä, et vend aussi des gourmandises et des produits de la nature, souvent faits à la ferme ou tout près. Il y a des huskies dans la cour et un café, les enfants ne s’ennuient donc pas. La boutique ouvre en même temps que le café et lors des activités réservées. Appelez avant de tourner au 915 a Rovaniementie."
+],
+"kortti": {
+"myy": "Pulls en laine, chaussettes, moufles et gourmandises",
+"tekee": "En partie, les lainages sont tricotés maison",
+"matka": "Sur l’E75, entre Ivalo et Saariselkä",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"À côté du planétarium du complexe, une boutique réunit bijoux, textiles, céramiques et objets d’art. Beaucoup de pièces sont faites dans les environs, à Saariselkä, Ivalo, Inari, Sodankylä ou Utsjoki. Vous pouvez acheter une grande pièce sans penser à la valise, car le personnel organise l’envoi à l’étranger. Le complexe n’indique ni les horaires de la boutique, ni si elle est ouverte aux personnes qui logent ailleurs. Demandez à la réception si vous n’y dormez pas."
+],
+"kortti": {
+"myy": "Bijoux, textiles, céramique et art",
+"tekee": "Vend des créations de la région",
+"matka": "Dans le complexe, sur Kiilopääntie",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "Faire ses achats en ski-bus",
+"kappaleet": [
+"L’hiver, un ski-bus relie Ivalo, Saariselkä et Kiilopää, et le billet s’achète à bord. Certains samedis d’hiver, il va jusqu’à Inari. Si vous voulez de l’artisanat sâme acheté à l’atelier, allez à [Inari](/fr/inari/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Si le pot de confiture n’entre plus dans le sac, vous pouvez [commander en ligne de la confiture de plaquebières et d’autres douceurs finlandaises](https://laplandgifts.com/fr/treats/).",
+"ankkuri": "commander en ligne de la confiture de plaquebières et d’autres douceurs finlandaises",
+"osoite": "https://laplandgifts.com/fr/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Quelles boutiques y a-t-il au centre commercial de Saariselkä ?",
+"vastaus": "Kuukkeli réunit Kuukkeli Shop, Alko et Kesport, avec un bistrot et un point poste."
+},
+{
+"id": "k2",
+"kysymys": "Où acheter de l’artisanat à Saariselkä ?",
+"vastaus": "Tuliaistupa, au sommet du Kaunispää, vend de l’artisanat, des moufles aux bijoux en argent. Si vous voulez savoir qui a tricoté, allez à Ilonkan Putiikki."
+},
+{
+"id": "k3",
+"kysymys": "Comment aller de Saariselkä à Ivalo sans voiture ?",
+"vastaus": "En saison d’hiver, le ski-bus circule tous les jours entre Ivalo et Saariselkä. Les horaires sont sur le [site de Lapland North](https://laplandnorth.fi/en/ski-bus/), en anglais."
+}
+]
+}

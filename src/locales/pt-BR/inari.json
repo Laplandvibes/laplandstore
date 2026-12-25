@@ -1,0 +1,120 @@
+{
+"title": "Lojas em Inari, oficinas de joias e artesanato sami",
+"kuvaus": "Em Inari, você compra joias direto do ourives e artesanato sami em lojas que conhecem seus artesãos. Quatro lugares, na ordem em que vale a pena visitar.",
+"h1": "Lojas em Inari, no rastro de quem faz",
+"johdanto": "A vila de Inari tem quatro lojas em que vale a pena perguntar quem fez a peça. Em duas delas, o artesão trabalha ali mesmo. O roteiro começa pelo museu, porque depois da exposição você olha com outros olhos para um cinto ou um risku, o broche de prata.",
+"osiot": [
+{
+"id": "arki",
+"h2": "Vá em dia útil",
+"kappaleet": [
+"Na temporada de inverno, três das quatro lojas só abrem em dias úteis. No sábado, só a Siida Shop abre a porta, e no domingo nem ela. No verão é mais fácil, porque o Siida e a Inarin Hopea abrem todos os dias. O horário exato está no site de cada um, [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop) e [Duodji Shop](https://duodjishop.fi/yhteystiedot/)."
+]
+},
+{
+"id": "siida",
+"h2": "Primeiro o Siida, depois o outro lado da rua",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"Na exposição do Museu Sami, artesãos e artistas sami de hoje aparecem lado a lado com a história. Na loja do saguão, você tem nas mãos os mesmos materiais, fio de estanho, chifre e sisna, o couro de rena curtido. As peças vêm de várias partes de Sápmi, a terra dos sami, e muitas existem só em pequenas quantidades. Para uma criança ou para quem gosta de idiomas, há livros em sami de Inari, sami skolt e sami do norte. As vendas são isentas de IVA, o imposto sobre o consumo, então não há nada para pedir de volta. O endereço é Inarintie 46."
+],
+"kortti": {
+"myy": "Artesanato sami, têxteis, quitutes e livros",
+"tekee": "Peças de artesãos e produção própria",
+"matka": "No Siida, na vila de Inari",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Em frente ao Siida, Matti Qvick, ourives, faz as joias na própria oficina. Algumas levam ouro de Lemmenjoki, garimpado neste mesmo município. Há brincos, pingentes, anéis e joias masculinas, e às vezes dá para acompanhar o trabalho de dentro da loja. A empresa chama seus produtos de joias da Lapônia, não de artesanato sami, e deixa isso claro. O endereço é Inarintie 61."
+],
+"kortti": {
+"myy": "Joias de prata e ouro, algumas com ouro de Lemmenjoki",
+"tekee": "Ourives que faz as próprias peças",
+"matka": "Em frente ao Siida, em Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "Oficina de prata em uma antiga casa de troncos",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Sami Laiti, ourives de prata, dá continuidade ao trabalho do pai, Petteri Laiti, em uma oficina que fica em uma casa tombada como patrimônio, concluída em 1945. É aqui que se compram riskus de prata, anéis, fechos e botões. Pergunte de que região vem o modelo do risku, porque nas joias do traje sami os desenhos contam algo sobre quem as usa. No momento não são aceitas encomendas, então escolha entre as peças prontas. Laiti também dá aulas, por isso é bom combinar por telefone uma visita pela manhã. O endereço é Lehtolantie 5."
+],
+"kortti": {
+"myy": "Riskus (broches de prata), anéis e outras peças duodji",
+"tekee": "Ourives de prata que faz as próprias peças",
+"matka": "Na vila de Inari",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "Tecidos, livros e música sami",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"A loja funciona no Sajos, o centro cultural sami, e vende peças de artesãos sami, que definem os próprios preços. Ela foi fundada pela associação dos próprios artesãos, a Sámi Duodji ry. Além de joias e xales, há tecido de lã, fitas e outros materiais para o seu próprio trabalho, livros em três línguas sami e música. O endereço é Menesjärventie 2."
+],
+"kortti": {
+"myy": "Artesanato sami, joias, livros e música",
+"tekee": "Vende peças de artesãos sami",
+"matka": "No centro cultural Sajos, na vila de Inari",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "Para fazer com as próprias mãos",
+"kappaleet": [
+"Na oficina de Taveämmi, você faz a sua lembrança com materiais naturais da região. As vagas da oficina de duas horas são vendidas pela Visit Inari, e a idade mínima é de dez anos. As outras oficinas abertas a visitas estão na [página das oficinas](/br/workshops/), e o significado dos selos é explicado na [página do artesanato sami](/br/sami-handicraft/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Para achar um lugar para almoçar e fazer uma caminhada curta entre as compras, veja a [página de Inari](https://laplandvibes.com/br/destination/inari/).",
+"ankkuri": "página de Inari",
+"osoite": "https://laplandvibes.com/br/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Onde comprar artesanato feito pelos sami em Inari?",
+"vastaus": "A Duodji Shop vende peças de artesãos sami, e na Samekki quem trabalha a prata é sami. A Siida Shop tem artesanato sami ao lado dos outros produtos da loja do museu."
+},
+{
+"id": "k2",
+"kysymys": "Dá para ver um ourives de prata trabalhando em Inari?",
+"vastaus": "Às vezes sim, mas ninguém promete. Na Samekki, você pode visitar a oficina no horário de funcionamento, e na Inarin Hopea dá para acompanhar o trabalho de vez em quando."
+},
+{
+"id": "k3",
+"kysymys": "Que lojas de Inari abrem no fim de semana?",
+"vastaus": "No inverno, a Siida Shop abre aos sábados. Aos domingos, as quatro lojas ficam fechadas. No verão, o Siida e a Inarin Hopea abrem todos os dias."
+}
+]
+}

@@ -1,0 +1,175 @@
+{
+"title": "Winkels en ambacht in Lapland, plaats voor plaats",
+"kuvaus": "Waar in Lapland koopt u een puukkomes, een kuksa, Sámi-ambacht of een wollen trui? Lees wie zelf maakt, wie werk van anderen verkoopt en hoe u er komt.",
+"h1": "Winkels en ambacht in Lapland",
+"johdanto": "Hetzelfde souvenir wordt in heel Lapland verkocht, maar de winkel van de maker zelf ziet u makkelijk over het hoofd. We hebben winkels van Rovaniemi tot Inari verzameld en vertellen bij elke winkel of die zijn producten zelf maakt. Kies hieronder de plaats waar u bent of het voorwerp dat u zoekt.",
+"osiot": [
+{
+"id": "paikat",
+"h2": "Kies een plaats",
+"paikat": [
+{
+"id": "/rovaniemi/",
+"h3": "Rovaniemi",
+"kappaleet": [
+"Drie winkelcentra, een messenwerkplaats en de makers van tassen van rendierleer, allemaal in dezelfde stad. Hier slaagt u voor cadeaus en voor de winterschoenen die nog thuis staan."
+],
+"linkki": "/nl/rovaniemi/"
+},
+{
+"id": "/santa-claus-village/",
+"h3": "Kerstmandorp",
+"kappaleet": [
+"Zes winkels vlak bij de poolcirkel. Twee ervan zetten zonder meerprijs een naam op uw cadeau."
+],
+"linkki": "/nl/santa-claus-village/"
+},
+{
+"id": "/levi/",
+"h3": "Levi",
+"kappaleet": [
+"Alles ligt op loopafstand. Messen, donsjacks, boodschappen voor het huisje en een plek voor uw koffers vindt u in het centrum."
+],
+"linkki": "/nl/levi/"
+},
+{
+"id": "/yllas/",
+"h3": "Ylläs",
+"kappaleet": [
+"Twee dorpen, en om te winkelen gaat u naar Äkäslompolo. Aan één weg liggen daar drie adressen waar handwerk te koop is."
+],
+"linkki": "/nl/yllas/"
+},
+{
+"id": "/saariselka/",
+"h3": "Saariselkä",
+"kappaleet": [
+"Bessenjam uit het dorp, wanten van de bergtop en een wollen trui van een familieboerderij."
+],
+"linkki": "/nl/saariselka/"
+},
+{
+"id": "/inari/",
+"h3": "Inari",
+"kappaleet": [
+"De sterkste plek in het noorden voor Sámi-ambacht en sieraden. Bij twee winkels worden de sieraden in hetzelfde gebouw gemaakt."
+],
+"linkki": "/nl/inari/"
+}
+]
+},
+{
+"id": "muualla",
+"h2": "Elders in Lapland een stop waard",
+"paikat": [
+{
+"id": "pentik-posio",
+"h3": "Pentik-heuvel, Posio",
+"kappaleet": [
+"Naast de keramiekfabriek in Posio staat een winkel met modellen die uit de collectie gaan, proefstukken en tweede keus. Verzamelaars van oud Pentik-servies vinden er kopjes uit de jaren 1970 en 1980. Het koffiekopjesmuseum is gratis, en door glazen gangen loopt u van het ene gebouw naar het andere. Dat is reden genoeg om naar Posio te rijden, ook als uw servieskast al vol staat."
+],
+"kortti": {
+"myy": "Keramiek, proefstukken en vintage Pentik-servies",
+"tekee": "Zelf gemaakt in de fabriek ernaast",
+"matka": "In Posio, naast de keramiekfabriek",
+"linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala",
+"aukiolo_linkki": "https://www.pentik.com/pages/posio-tehtaanmyymala"
+},
+"kuva": "kuvat/kortti-pentik-maki.jpg"
+},
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver, Enontekiö",
+"kappaleet": [
+"De zilverwerkplaats in Hetta verkoopt traditionele Laplandse sieraden en een eigen collectie. U kunt er ook een sieraad laten repareren of polijsten en het museum bekijken. Meer daarover leest u op onze [pagina over werkplaatsen](/nl/workshops/)."
+],
+"kortti": {
+"myy": "Zilveren sieraden, hangers van gewei en lokaal breiwerk",
+"tekee": "Maakt de sieraden zelf",
+"matka": "In het dorp Hetta, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+},
+{
+"id": "mariellen-vaatehuone",
+"h3": "Mariellen Vaatehuone, Enontekiö",
+"kappaleet": [
+"Op hetzelfde adres als Hetta Silver zit een kledingwinkel voor het hele gezin. Het is geen souvenirwinkel, maar als u onderweg uw muts bent kwijtgeraakt, vindt u hier een nieuwe. Er hangen onder meer Luhta, Nanso en Rukka."
+],
+"kortti": {
+"myy": "Kleding en accessoires voor het hele gezin",
+"tekee": "Verkoopt andere merken",
+"matka": "In het dorp Hetta, Enontekiö",
+"linkki": "https://www.mariellenvaatehuone.fi",
+"aukiolo_linkki": "https://www.mariellenvaatehuone.fi/contact/"
+}
+},
+{
+"id": "vihrea-pysakki",
+"h3": "Vihreä Pysäkki, Pello",
+"kappaleet": [
+"Wie van Rovaniemi naar Levi of Ylläs rijdt, kan de route langs de rivier Tornionjoki nemen. In Pello staat een pand met vier winkels, waar u Pentik, Marimekko, visspullen en lokaal handwerk vindt. De Kauppahalli verkoopt koksmessen die in Pello zijn gesmeed. Tijdens het winkelen kunt u uw auto opladen."
+],
+"kortti": {
+"myy": "Pentik, Marimekko, outdoorspullen en handwerk",
+"tekee": "Vier winkels, vooral werk van anderen",
+"matka": "In Pello, aan de rivier Tornionjoki",
+"linkki": "https://vihreapysakki.fi",
+"aukiolo_linkki": "https://vihreapysakki.fi"
+}
+},
+{
+"id": "lyylin-salonki",
+"h3": "Lyylin Salonki, Salla",
+"kappaleet": [
+"Vrijwilligers van de kunstvereniging van Salla runnen een kunstcafé waar werk van makers uit Salla te zien en te koop is. Bij een kop koffie mag u er ook zelf handwerken. U hoeft niets te kopen."
+],
+"kortti": {
+"myy": "Kunst en handwerk van makers uit Salla",
+"tekee": "Eigen werk van leden van de kunstvereniging",
+"matka": "In het dorp Salla",
+"linkki": "https://www.sallantaideseura.fi/lyylin-salonki",
+"aukiolo_linkki": "https://www.sallantaideseura.fi/lyylin-salonki"
+}
+}
+]
+},
+{
+"id": "esineet",
+"h2": "Zoek op voorwerp",
+"kappaleet": [
+"Neem een [puukko, een Fins mes](/nl/puukko/), in de hand voordat u hem koopt. Op die pagina leest u ook hoe u het mes inpakt voor de vlucht. Een nieuwe [kuksa, een houten beker](/nl/kuksa/), neemt u in gebruik met koffie. De keurmerken op [Sámi-ambacht](/nl/sami-handicraft/) worden op een eigen pagina uitgelegd, en op de pagina over [rendierhuiden en gewei](/nl/reindeer-hides-and-antler/) staan tips voor het onderhoud. Wilt u een maker aan het werk zien, begin dan bij de [werkplaatsen](/nl/workshops/)."
+]
+},
+{
+"id": "valinta",
+"h2": "Hoe we de winkels hebben gekozen",
+"kappaleet": [
+"We noemen winkels waarvan we de gegevens konden controleren op de eigen website van het bedrijf of op de officiële website van de plaats. Vertelt een winkel niet wie de producten maakt, dan zeggen we dat ook. We zijn niet in elke winkel zelf geweest. De openingstijden wisselen in Lapland met het seizoen. Daarom staat bij elke winkel een link naar de tijden van de winkel zelf."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Is uw reis al voorbij of zit uw koffer vol? In deze [cadeaugidsen](https://laplandgifts.com/nl/gift-guides/) ziet u wat u uit Lapland en de rest van Finland kunt bestellen.",
+"ankkuri": "cadeaugidsen",
+"osoite": "https://laplandgifts.com/nl/gift-guides/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Welke souvenirs uit Lapland zijn de moeite waard?",
+"vastaus": "Een gebruiksvoorwerp met een maker erachter. Een puukkomes, een kuksa, een paar wollen wanten of een zilveren sieraad gaat jaren mee, en met bessenjam maakt u iemand meteen blij. Vraag altijd waar iets gemaakt is."
+},
+{
+"id": "k2",
+"kysymys": "Hoe weet ik of een souvenir in Lapland is gemaakt?",
+"vastaus": "Vraag naar de naam van de maker en de plaats. Op deze site ziet u bij elke winkel of die zelf maakt of werk van anderen verkoopt."
+},
+{
+"id": "k3",
+"kysymys": "Waar in Lapland kunt u het best winkelen?",
+"vastaus": "De meeste winkels vindt u in Rovaniemi. Rechtstreeks bij de maker koopt u het makkelijkst in Inari."
+}
+]
+}

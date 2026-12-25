@@ -1,0 +1,120 @@
+{
+"title": "이나리 상점, 장신구 공방과 사미 공예품",
+"kuvaus": "이나리에서는 장신구를 세공사에게 직접 사고, 만든 사람을 아는 가게에서 사미 공예품을 살 수 있습니다. 들를 만한 네 곳을 돌아보기 좋은 순서로 소개합니다.",
+"h1": "이나리의 상점, 만든 사람을 찾아서",
+"johdanto": "이나리 마을에는 누가 만들었는지 물어볼 만한 상점이 네 곳 있습니다. 그중 두 곳은 만드는 사람이 같은 건물에서 일합니다. 돌아보는 순서는 박물관부터입니다. 전시를 보고 나면 허리띠와 은 브로치 리스쿠(risku)가 달리 보이기 때문입니다.",
+"osiot": [
+{
+"id": "arki",
+"h2": "평일에 나서세요",
+"kappaleet": [
+"겨울철에는 네 곳 가운데 세 곳이 평일에만 문을 엽니다. 토요일에는 Siida Shop만 열고, 일요일에는 그곳도 닫습니다. 여름에는 사정이 나아서 Siida와 Inarin Hopea가 매일 문을 엽니다. 정확한 시간은 각 상점의 홈페이지인 [Siida](https://siida.fi/en/visitors/), [Inarin Hopea](https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti), [Samekki](https://samekki.fi/en/pages/workshop), [Duodji Shop](https://duodjishop.fi/yhteystiedot/)에서 확인하세요."
+]
+},
+{
+"id": "siida",
+"h2": "먼저 Siida, 그다음 길 건너편",
+"paikat": [
+{
+"id": "siida-shop",
+"h3": "Siida Shop",
+"kappaleet": [
+"사미 박물관의 전시에서는 역사와 나란히 오늘날의 사미 공예가와 예술가도 만날 수 있습니다. 로비의 상점에서는 같은 재료를 손에 쥐어 볼 수 있습니다. 주석실과 뿔, 그리고 무두질한 순록 가죽인 시스나(sisna)입니다. 작품은 사미인의 땅 사프미(Sápmi) 곳곳에서 오고, 소량만 나오는 것이 많습니다. 아이나 언어를 좋아하는 사람에게는 이나리 사미어, 스콜트 사미어, 북부 사미어로 된 책이 좋습니다. 부가가치세 없이 판매하므로 나중에 환급받을 것도 없습니다. 주소는 Inarintie 46번지입니다."
+],
+"kortti": {
+"myy": "사미 공예품, 패브릭 제품, 먹거리, 책",
+"tekee": "공예가들의 작품과 자체 제품",
+"matka": "이나리 마을의 Siida 안",
+"linkki": "https://siida.fi/vierailijalle/siida-shop/",
+"aukiolo_linkki": "https://siida.fi/vierailijalle/"
+},
+"kuva": "kuvat/kortti-siida-shop.jpg"
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Siida 맞은편에서는 금세공사 Matti Qvick이 자기 공방에서 장신구를 만듭니다. 일부에는 바로 이 지자체 안에서 일어 낸 렘멘요키의 사금이 들어 있습니다. 귀걸이와 펜던트, 반지, 남성용 장신구가 있고, 가끔은 매장에서 세공사가 일하는 모습을 볼 수 있습니다. 회사는 자사 제품을 사미 공예품이 아니라 라플란드 장신구라고 부르며, 그 점을 분명히 밝힙니다. 주소는 Inarintie 61번지입니다."
+],
+"kortti": {
+"myy": "은과 금 장신구, 일부는 렘멘요키의 금 사용",
+"tekee": "금세공사가 직접 제작",
+"matka": "이나리, Siida 맞은편",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "paja",
+"h2": "오래된 통나무집의 은세공 공방",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"은세공사 Sami Laiti는 아버지 Petteri Laiti의 일을 이어받아, 1945년에 완공된 보호 건축물의 공방에서 일합니다. 이곳에서는 은으로 만든 리스쿠와 반지, 걸쇠, 단추를 살 수 있습니다. 리스쿠의 디자인이 어느 지역에서 왔는지 물어보세요. 사미 전통 의상에 다는 장신구의 무늬는 착용한 사람에 대해 말해 주기 때문입니다. 지금은 주문 제작을 받지 않으니 완성된 것 중에서 고르세요. Laiti는 가르치는 일도 하므로, 아침에 들르려면 미리 전화로 약속하는 것이 좋습니다. 주소는 Lehtolantie 5번지입니다."
+],
+"kortti": {
+"myy": "은 브로치 리스쿠, 반지, 그 밖의 두오지",
+"tekee": "은세공사가 직접 제작",
+"matka": "이나리 마을",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+}
+]
+},
+{
+"id": "sajos",
+"h2": "옷감과 책, 사미 음악",
+"paikat": [
+{
+"id": "duodji-shop",
+"h3": "Duodji Shop",
+"kappaleet": [
+"사미 문화센터 Sajos에 있는 이 상점은 사미 공예가들의 작품을 팔며, 가격은 만든 사람이 직접 정합니다. 사미 공예가들의 협회인 Sámi Duodji ry가 세운 가게입니다. 장신구와 숄 외에도 직접 만들 때 쓸 모직 천과 띠 같은 재료, 세 가지 사미어로 된 책, 음악을 살 수 있습니다. 주소는 Menesjärventie 2번지입니다."
+],
+"kortti": {
+"myy": "사미 공예품, 장신구, 책, 음악",
+"tekee": "사미 제작자들의 작품 판매",
+"matka": "이나리 마을의 Sajos 건물 안",
+"linkki": "https://duodjishop.fi",
+"aukiolo_linkki": "https://duodjishop.fi/yhteystiedot/"
+},
+"kuva": "kuvat/kortti-duodji-shop.jpg"
+}
+]
+},
+{
+"id": "itse",
+"h2": "직접 만들어 보고 싶다면",
+"kappaleet": [
+"Taveämmi의 공방에서는 지역의 자연 재료로 나만의 기념품을 만듭니다. 두 시간짜리 체험 자리는 Visit Inari에서 판매하며, 열 살부터 참여할 수 있습니다. 방문할 수 있는 다른 공방은 [공방 페이지](/kr/workshops/)에, 마크의 의미는 [사미 공예 페이지](/kr/sami-handicraft/)에 나와 있습니다."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "쇼핑 사이에 들를 점심 식당과 짧은 산책 코스는 [이나리 여행지 페이지](https://laplandvibes.com/kr/destination/inari/)에서 찾아보세요.",
+"ankkuri": "이나리 여행지 페이지",
+"osoite": "https://laplandvibes.com/kr/destination/inari/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "이나리에서 사미인이 만든 공예품은 어디에서 살 수 있나요?",
+"vastaus": "Duodji Shop은 사미 공예가들의 작품을 팔고, Samekki는 은세공사 본인이 사미인입니다. Siida Shop에는 다른 박물관 상품과 함께 사미 공예품이 있습니다."
+},
+{
+"id": "k2",
+"kysymys": "이나리에서 은세공사가 일하는 모습을 볼 수 있나요?",
+"vastaus": "가끔 볼 수 있지만 약속된 것은 아닙니다. Samekki는 영업시간에 공방을 둘러볼 수 있고, Inarin Hopea에서는 때때로 작업을 지켜볼 수 있습니다."
+},
+{
+"id": "k3",
+"kysymys": "주말에 문을 여는 이나리 상점은 어디인가요?",
+"vastaus": "겨울에는 Siida Shop이 토요일에 문을 엽니다. 일요일에는 네 곳 모두 닫습니다. 여름철에는 Siida와 Inarin Hopea가 매일 문을 엽니다."
+}
+]
+}

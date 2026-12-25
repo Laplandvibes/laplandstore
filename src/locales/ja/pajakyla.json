@@ -1,0 +1,146 @@
+{
+"title": "サンタクロース村のお土産、どの店で何を買うか",
+"kuvaus": "無料で名前を彫ってくれる店、商品を自ら作る店、北極圏到達証明書を買える店はどこか。サンタクロース村のお店6軒と、村への行き方をご案内します。",
+"h1": "サンタクロース村のお店",
+"johdanto": "サンタクロース村では、どの店の棚にも同じようなトナカイ、ナイフ、ぬいぐるみが並びます。だからこそ、名前を彫ってくれる2軒と、角細工を自分で作っている店を先に知っておくと便利です。ここでは6軒について、立ち寄りたい理由を一つずつ挙げました。どの店も一度の散歩で回れます。",
+"osiot": [
+{
+"id": "nimi",
+"h2": "名前入りの贈り物を買う",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"工場製ではない小さなお土産を探しているなら、まずここへ。Markku Valkamaさんはロヴァニエミの自分の工房で、トナカイの角からキーホルダー、ジュエリー、栓抜きを作り、追加料金なしで名前を手彫りしてくれます。木のカップ、ククサには名前を焼き付けます。こちらも無料です。小物の多くは、オンラインショップで高くても20ユーロほどです。店は北極圏の境界線の隣、ルーズベルトコテージの中にあります。1950年に建てられた、村でいちばん古い建物です。"
+],
+"kortti": {
+"myy": "トナカイの角のジュエリー、キーホルダー、ククサ",
+"tekee": "角細工を自ら制作",
+"matka": "サンタクロース村、北極圏の境界線の隣",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "北極圏のMarttiini",
+"kappaleet": [
+"贈る相手が釣りや狩り、料理をする人なら、Marttiiniへ行ってみましょう。購入時に無料で刃に名前を彫ってもらえ、ギフト包装もしてくれます。店はサンタクロース中央郵便局の近くです。同じブランドの店がロヴァニエミ中心部にもあるので、寒さに震えながらナイフを決める必要はありません。"
+],
+"kortti": {
+"myy": "プーッコ、レウク、キッチンナイフ",
+"tekee": "自社のナイフブランド、店内に工房なし",
+"matka": "ロヴァニエミ中心部とサンタクロース村",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "ギフトハウスには店が2軒",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"この店のテーマはオーロラです。オーロラをあしらった品が次々に現れ、ジュエリー、角細工、ラップランドの人形も並びます。大部分は他社製で、一部は自社の商品です。店は2009年から北極圏で営業していて、村の中央にあるサンタクロースのギフトハウスに入っています。"
+],
+"kortti": {
+"myy": "オーロラ柄のギフト、ジュエリー、トナカイの角細工",
+"tekee": "主に他の作り手の品",
+"matka": "村の中央、サンタクロースのギフトハウス内",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"同じ建物には、ナイフ、ククサ、革製品、食べ物といった定番のお土産がひととおりそろう店もあります。会社の説明では、お土産を作って40年になるそうです。ただし、店頭の品がすべて自社製というわけではありません。気になる方は、誰が作ったものか聞いてみてください。2軒は隣どうしなので、買う前に値段を比べるのも簡単です。"
+],
+"kortti": {
+"myy": "お土産、ナイフ、ククサ、革製品",
+"tekee": "一部は自社製、一部は他の作り手の品",
+"matka": "村の中央、サンタクロースのギフトハウス内",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "サンタクロースに会ったら、そのままお店へ",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House、Santa’s Gift Shop",
+"kappaleet": [
+"子ども連れの家族がよく立ち寄る場所です。サンタクロースに会うのは無料で、ショップではトナカイのVitiとハスキー犬のSisuがぬいぐるみになって待っています。北極圏到達証明書、トナカイの毛皮、サッカークラブFC Santa Clausの応援グッズもここで買えます。同じ敷地には、もっと大きなChristmas House Shopもあります。間違えないようにしましょう。"
+],
+"kortti": {
+"myy": "ぬいぐるみ、トナカイの毛皮、北極圏到達証明書",
+"tekee": "他の作り手の商品を販売",
+"matka": "サンタクロース村、バス停の隣",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "天井いっぱいの種と、ポシオの陶器",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"店に入ったら、まず上を見てください。天井を覆っているのは、何百もの陶製の種でできたAnu Pentikの作品「Riding the Wind」です。食器はポシオの工場で作られているので、マグカップはラップランド生まれです。テキスタイルとインテリア用品は季節ごとに入れ替わります。住所はJoulumaantie 1です。"
+],
+"kortti": {
+"myy": "ポシオ製の陶器、テキスタイル",
+"tekee": "自社ブランド、陶器はポシオ製",
+"matka": "サンタクロース村",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "バスで行くには",
+"kappaleet": [
+"路線バスの8番と空港バスは、どちらもChristmas Houseのそばに停まります。空港バスは鉄道駅、中心部、サンタクロース村、空港を結び、現金は使えません。車なら、Christmas Houseの前に無料の駐車場があります。中心部のお店は[ロヴァニエミのページ](/ja/rovaniemi/)で紹介しています。"
+]
+}
+],
+"verkostolinkki": {
+"teksti": "サンタクロースのオフィス、中央郵便局などの見どころは、[サンタクロース村ガイド](https://laplandchristmas.com/ja/santa-village/)にまとめてあります。",
+"ankkuri": "サンタクロース村ガイド",
+"osoite": "https://laplandchristmas.com/ja/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "サンタクロース村では何が無料ですか？",
+"vastaus": "Christmas Houseでサンタクロースに会うのは無料で、写真は有料です。北極圏の境界線を越えるのも無料ですが、証明書は有料です。"
+},
+{
+"id": "k2",
+"kysymys": "名前を入れてもらえるお土産は、村のどこで買えますか？",
+"vastaus": "Rovaniemi Souvenirs Shopは、トナカイの角に名前を彫り、ククサには焼き付けてくれます。Marttiiniはナイフの刃に彫ってくれます。どちらも無料です。"
+},
+{
+"id": "k3",
+"kysymys": "ロヴァニエミ中心部からサンタクロース村へは、どう行けばいいですか？",
+"vastaus": "8番バスか空港バスを利用します。どちらもバス停はChristmas Houseのそばです。"
+}
+]
+}

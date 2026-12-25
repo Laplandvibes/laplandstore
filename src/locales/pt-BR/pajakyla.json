@@ -1,0 +1,146 @@
+{
+"title": "Lojas da Vila do Papai Noel e o que comprar em cada uma",
+"kuvaus": "Quais lojas da Vila do Papai Noel gravam nomes de graça, quem faz as próprias peças e onde pegar o certificado do Círculo Polar. Seis lojas e como chegar.",
+"h1": "As lojas da Vila do Papai Noel",
+"johdanto": "As mesmas renas, facas e pelúcias se repetem nas prateleiras da Vila do Papai Noel. Por isso é bom saber de antemão quais são as duas lojas que gravam nomes e em qual loja as peças de chifre são feitas por quem vende. Cada uma das seis lojas tem um motivo para você entrar, e todas cabem no mesmo passeio a pé.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Leve um presente com nome gravado",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Comece aqui se você procura uma lembrança pequena que não seja de fábrica. Markku Valkama faz chaveiros, joias e abridores de garrafa de chifre de rena na própria oficina, em Rovaniemi, e grava o nome à mão sem cobrar a mais. Na kuksa, a caneca de madeira, o nome é gravado a fogo, também de graça. Na loja online, a maioria das peças pequenas custa uns 20 euros ou menos. A loja fica na Cabana Roosevelt, ao lado da linha do Círculo Polar. A cabana é de 1950 e é a construção mais antiga da vila."
+],
+"kortti": {
+"myy": "Joias de chifre de rena, chaveiros e kuksas",
+"tekee": "Faz as próprias peças de chifre",
+"matka": "Na Vila do Papai Noel, junto à linha do Círculo Polar",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini no Círculo Polar Ártico",
+"kappaleet": [
+"Se o presente é para alguém que pesca, caça ou cozinha, vá até a Marttiini. O nome é gravado na lâmina de graça na hora da compra, e a loja também embrulha para presente. Ela fica perto do Correio Principal do Papai Noel. A marca tem outra loja no centro de Rovaniemi, então você não precisa escolher o puukko, a faca finlandesa, passando frio."
+],
+"kortti": {
+"myy": "Puukkos, leukus e facas de cozinha",
+"tekee": "Marca própria de facas, sem oficina na loja",
+"matka": "No centro de Rovaniemi e na Vila do Papai Noel",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Duas lojas na mesma Casa de Presentes",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"A aurora boreal é o tema desta loja. Ela aparece em um produto atrás do outro, ao lado de joias, peças de chifre de rena e bonecas da Lapônia. A maior parte dos produtos é de outros fabricantes, e uma parte é da própria empresa. A loja está no Círculo Polar desde 2009 e fica na Casa de Presentes do Papai Noel, no meio da vila."
+],
+"kortti": {
+"myy": "Presentes com a aurora boreal, joias e peças de chifre de rena",
+"tekee": "Principalmente peças de outros fabricantes",
+"matka": "Na Casa de Presentes do Papai Noel, no meio da vila",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"Na mesma casa você encontra também toda a linha tradicional, com facas, kuksas, artigos de couro e quitutes. A empresa diz que fabrica lembranças há 40 anos, mas nem tudo nas prateleiras é dela. Pergunte quem fabricou, se isso for importante para você. Como as lojas são vizinhas, é fácil comparar os preços antes de comprar."
+],
+"kortti": {
+"myy": "Lembranças, facas, kuksas e artigos de couro",
+"tekee": "Parte é própria, parte é de outros fabricantes",
+"matka": "Na Casa de Presentes do Papai Noel, no meio da vila",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Do Papai Noel direto para a loja",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"O passeio das famílias com crianças costuma passar por aqui. O encontro com o Papai Noel é gratuito, e na loja a rena Viti e o husky Sisu esperam em versão de pelúcia. Aqui você consegue também o certificado do Círculo Polar, peles de rena e produtos do time de futebol FC Santa Claus. Não confunda esta loja com a Christmas House Shop, que é maior e fica no mesmo pátio."
+],
+"kortti": {
+"myy": "Bichos de pelúcia, peles de rena e certificados do Círculo Polar",
+"tekee": "Vende produtos de outros fabricantes",
+"matka": "Na Vila do Papai Noel, ao lado do ponto de ônibus",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Cerâmica de Posio e um teto cheio de sementes",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Olhe para cima assim que entrar. O teto da loja é coberto por Riding the Wind, obra de Anu Pentik com centenas de sementes de cerâmica. A louça é feita na fábrica de Posio, então a caneca vem da Lapônia. Os têxteis e os objetos de decoração mudam conforme a estação. O endereço é Joulumaantie 1."
+],
+"kortti": {
+"myy": "Cerâmica feita em Posio, além de têxteis",
+"tekee": "Marca própria, cerâmica feita em Posio",
+"matka": "Na Vila do Papai Noel",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Como chegar de ônibus",
+"kappaleet": [
+"O ônibus local da linha 8 e o ônibus do aeroporto param ao lado da Christmas House. O do aeroporto liga a estação de trem, o centro, a Vila do Papai Noel e o aeroporto, e não aceita dinheiro em espécie. Quem vai de carro tem estacionamento gratuito em frente à Christmas House. As lojas do centro estão na [página de compras em Rovaniemi](/br/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "O escritório do Papai Noel, o correio principal e as outras atrações estão neste [guia da Vila do Papai Noel](https://laplandchristmas.com/br/santa-village/).",
+"ankkuri": "guia da Vila do Papai Noel",
+"osoite": "https://laplandchristmas.com/br/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "O que é de graça na Vila do Papai Noel?",
+"vastaus": "O encontro com o Papai Noel na Christmas House é gratuito, mas a foto é paga. Cruzar a linha do Círculo Polar também não custa nada, só o certificado é cobrado."
+},
+{
+"id": "k2",
+"kysymys": "Onde comprar uma lembrança com nome gravado?",
+"vastaus": "A Rovaniemi Souvenirs Shop grava nomes no chifre de rena e, a fogo, na kuksa. A Marttiini grava na lâmina da faca. Nenhuma das duas cobra por isso."
+},
+{
+"id": "k3",
+"kysymys": "Como ir do centro de Rovaniemi à Vila do Papai Noel?",
+"vastaus": "Com o ônibus 8 ou o ônibus do aeroporto. Os dois param ao lado da Christmas House."
+}
+]
+}

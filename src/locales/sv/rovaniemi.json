@@ -1,0 +1,175 @@
+{
+"title": "Shopping i Rovaniemi, från köpcentrum till verkstäder",
+"kuvaus": "Köp en kniv direkt från verkstaden, en renlädersväska av hantverkaren, garn till vantar eller vinterkläderna du glömde. Nio ställen för shopping i Rovaniemi.",
+"h1": "Butiker och hantverk i Rovaniemi",
+"johdanto": "I Rovaniemi hinner du med en knivverkstad, ett konstmuseums butik och tre köpcentrum på samma dag. Här ser du i vilka butiker det finns en egen tillverkare bakom varorna och var du köper vinterskor när dina egna har blivit blöta. Butikerna i Santa Claus Village har [en egen sida](/sv/santa-claus-village/), eftersom du tar bussen dit.",
+"osiot": [
+{
+"id": "tekijat",
+"h2": "Tre butiker där du vet vem som tillverkar",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Guldsmeden Johannes Lauri grundade en knivfabrik på Pohjolankatu 1924, och på samma gata görs det fortfarande knivar. I verkstaden tillverkas finska puukkoknivar, fällknivar och smycken av renhorn, och på vardagar kan du se på arbetet innan du köper. På en kuksa, en kåsa i trä, får du ditt namn utan extra kostnad. Vantarna och sockorna stickas av en mormor i trakten, så inte heller de kommer från någon grossist. Butiken ligger på en gammal gård med timmerhus på Pohjolankatu 25, nära centrum."
+],
+"kortti": {
+"myy": "Knivar, kuksor och smycken av renhorn",
+"tekee": "Tillverkar själv i egen verkstad",
+"matka": "Nära centrum i Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "arctic-design-shop",
+"h3": "Arctic Design Shop, Wigels fabriksbutik",
+"kappaleet": [
+"Hit går du för renläder som tål att användas. Wigels väskor, plånböcker och accessoarer formges och tillverkas av mor och dotter, Jaana och Taija Aikio. Det var Jaanas mor Anna Wigelius som började i Utsjoki 1984, och en del av mönstren är fortfarande hennes. Produkterna har märket Sámi Made, som visar att tillverkaren är same eller ett samiskägt företag. På hyllorna finns också arbeten av andra små finska tillverkare. Butiken ligger i centrum, på Valtakatu 24."
+],
+"kortti": {
+"myy": "Väskor och plånböcker av renläder",
+"tekee": "Wigel tillverkar sina egna lädervaror",
+"matka": "I centrala Rovaniemi",
+"linkki": "https://www.wigel.fi",
+"aukiolo_linkki": "https://www.wigel.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini i Rinteenkulma",
+"kappaleet": [
+"Marttiini grundades i Rovaniemi 1928. Butiken i centrum är ingen verkstad, men urvalet är stort och du får ett namn graverat på bladet gratis när du köper. Fråga också efter andrasortering om kniven är till dig själv och inte ska slås in i presentpapper. Butiken ligger i köpcentret Rinteenkulma. Mer om hur du väljer kniv och får med den hem läser du på [puukkosidan](/sv/puukko/)."
+],
+"kortti": {
+"myy": "Puukko-, leuku- och köksknivar",
+"tekee": "Eget knivmärke, ingen verkstad i butiken",
+"matka": "I centrala Rovaniemi och i Santa Claus Village",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjat",
+"h2": "Presenter som inte ser ut som souvenirer",
+"paikat": [
+{
+"id": "korundi-shop",
+"h3": "Korundi Shop",
+"kappaleet": [
+"I kulturhuset Korundi finns ett konstmuseum, och museibutiken säljer arbeten av formgivare från norr. Bland dem finns Kaima Design, Lila Design och Sointu Design, så med presenten följer också namnet på den som har gjort den. Se utställningen först och gå till kassan sedan. Adressen är Lapinkävijäntie 4, och butiken har öppet även på konsertkvällar."
+],
+"kortti": {
+"myy": "Design och konst från norr",
+"tekee": "Säljer arbeten av namngivna formgivare",
+"matka": "I konsthuset Korundi i Rovaniemi",
+"linkki": "https://korundi.fi/fi/kavijalle/korundi-shop",
+"aukiolo_linkki": "https://korundi.fi/fi/korundista/aukioloajat"
+}
+},
+{
+"id": "lahjapuoti-tiinuska",
+"h3": "Lahjapuoti Tiinuska",
+"kappaleet": [
+"Tiinuska har sålt presenter till Rovaniemiborna sedan 1987. Här finns kort, babypresenter, renskinn och Lapplandsdockor, och Tiinuskas andra butik säljer bara Mumin. Varorna är gjorda av andra, en del av dem är finskt hantverk. Butiken ligger på bottenvåningen i Sampokeskus vid det centrala torget."
+],
+"kortti": {
+"myy": "Presenter, kort, renskinn och Muminprodukter",
+"tekee": "Säljer andra tillverkares produkter",
+"matka": "I Sampokeskus vid Rovaniemis centrala torg",
+"linkki": "https://www.tiinuska.fi",
+"aukiolo_linkki": "https://www.tiinuska.fi/pages.php?page=yhteystiedot"
+}
+},
+{
+"id": "taito-lappi",
+"h3": "Butiken Taito Lappi",
+"kappaleet": [
+"Den som stickar blir gladare av garn än av färdiga vantar. Hantverksföreningen Taito Lappi säljer garn, materialsatser och mönster från trakten och har egna vävstugor i Rovaniemi och Pello. Butiken har flyttat till Salmenperä 2, så lita inte på gamla kartmarkeringar. Kontrollera öppettiderna innan du går dit, för butiken har bara öppet en del av veckan och är sommarstängd i juli."
+],
+"kortti": {
+"myy": "Garn, materialsatser och mönster från trakten",
+"tekee": "Delvis, föreningen har egna vävstugor",
+"matka": "I Rovaniemi",
+"linkki": "https://www.taitolappi.fi",
+"aukiolo_linkki": "https://www.taitolappi.fi/pages/taito-lapin-myymala-etusivu"
+}
+}
+]
+},
+{
+"id": "kauppakeskukset",
+"h2": "Köpcentrumen ligger nästan vägg i vägg",
+"paikat": [
+{
+"id": "rinteenkulma",
+"h3": "Rinteenkulma",
+"kappaleet": [
+"Här klarar du av semesterveckans praktiska ärenden. Under samma tak ligger K-Supermarket, den statliga alkoholbutiken Alko, posten, Partioaitta och Intersport, och för presenterna finns Marttiini. Sammanlagt finns här över 30 butiker. I parkeringshuset är första timmen gratis när köpcentret har öppet. Adressen är Koskikatu 25."
+],
+"kortti": {
+"myy": "Över 30 butiker, bland andra Marttiini och Partioaitta",
+"tekee": "Köpcentrum",
+"matka": "I centrala Rovaniemi",
+"linkki": "https://rinteenkulma.fi",
+"aukiolo_linkki": "https://rinteenkulma.fi/info/"
+}
+},
+{
+"id": "revontuli",
+"h3": "Revontuli",
+"kappaleet": [
+"Hit går du om resväskan inte kom fram. H&M, Lindex, KappAhl och Luhta Brand Store står för kläderna, och Made In Suomi Shop säljer sådant som är formgivet och tillverkat i Finland. I det uppvärmda garaget parkerar du gratis i två timmar. Revontuli ligger granne med Rinteenkulma, på Koskikatu 27 B."
+],
+"kortti": {
+"myy": "Klädkedjor och Made In Suomi Shop",
+"tekee": "Köpcentrum",
+"matka": "I centrala Rovaniemi, intill Rinteenkulma",
+"linkki": "https://www.kauppakeskusrevontuli.fi",
+"aukiolo_linkki": "https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/"
+}
+},
+{
+"id": "sampokeskus",
+"h3": "Sampokeskus",
+"kappaleet": [
+"Sampokeskus uppger att upp till 40 procent av butikerna är lokala företag. Här finns Marimekko och Pentik, och även Tiinuska. Huset ligger vid det centrala torget och har ingångar från flera gator."
+],
+"kortti": {
+"myy": "Över 30 butiker och restauranger, bland andra Marimekko och Pentik",
+"tekee": "Köpcentrum",
+"matka": "Vid Rovaniemis centrala torg",
+"linkki": "https://sampokeskus.fi",
+"aukiolo_linkki": "https://sampokeskus.fi/info/aukioloajat/"
+}
+}
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Hur buss 8 går från centrum till Santa Claus Village och hur du tar dig till flygplatsen ser du i [transportguiden för Rovaniemi](https://laplandtransport.com/sv/city/rovaniemi/).",
+"ankkuri": "transportguiden för Rovaniemi",
+"osoite": "https://laplandtransport.com/sv/city/rovaniemi/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Finns det något köpcentrum i Rovaniemi?",
+"vastaus": "Det finns tre, och alla ligger i centrum. Rinteenkulma och Revontuli ligger bredvid varandra på Koskikatu, och Sampokeskus vid det centrala torget."
+},
+{
+"id": "k2",
+"kysymys": "Vad ska jag köpa i Rovaniemi?",
+"vastaus": "Köp något som tillverkas i staden. Lauris knivar och hornsmycken görs i den egna verkstaden, och Wigels renlädersväskor görs för hand i Rovaniemi."
+},
+{
+"id": "k3",
+"kysymys": "Var hittar jag vinterkläder om bagaget kommer bort?",
+"vastaus": "I Revontuli finns flera klädkedjor, och friluftsutrustning hittar du hos Partioaitta och Intersport i Rinteenkulma."
+}
+]
+}

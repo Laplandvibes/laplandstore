@@ -1,0 +1,106 @@
+{
+"title": "Puukkomes uit Lapland, waar u het koopt en hoe u kiest",
+"kuvaus": "Het verschil tussen puukko en leuku, gratis een naam laten graveren, drie messenmakers in Lapland en waar een Fins mes hoort als u gaat vliegen.",
+"h1": "Puukkomes uit Lapland als cadeau en gereedschap",
+"johdanto": "Een goede puukko, een Fins mes, is een cadeau dat over tien jaar nog wordt gebruikt. We leggen uit wanneer u een puukko nodig hebt en wanneer een leuku, waar er gratis een naam in het lemmet komt en hoe het mes mee naar huis reist. Als verkopers kozen we drie messenmerken uit Lapland.",
+"osiot": [
+{
+"id": "ero",
+"h2": "Puukko of leuku",
+"kappaleet": [
+"Met een puukko snijdt u hout. Het mes is klein, dun en precies, en u maakt er aanmaakkrullen mee, maar ook een stok om een worst op te roosteren. De leuku is het grote mes van de rendierherders in Lapland en lijkt in gebruik meer op een hakmes, want u hakt er takken mee af en snijdt er vlees mee in stukken. De snijhoek is steiler, dus voor fijn snijwerk is een leuku niet geschikt. Daarom droegen rendierherders van oudsher beide messen aan hun riem. De kleine souvenirleuku valt ertussenin, want die is te licht om mee te hakken en te breed om mee te snijden. Koopt u één mes en woont u niet in het bos, neem dan een puukko."
+]
+},
+{
+"id": "valinta",
+"h2": "Eerst in de hand, dan kiezen",
+"kappaleet": [
+"Pak het handvat vast alsof u aan het werk gaat. Al uw vingers moeten erop passen. Trek de puukko uit de schede en duw hem weer terug, want hij moet er stevig in zitten. De zilversmid van Samekki vertelt dat een Sámi-puukko zo wordt gemaakt dat hij in de schede klikt, omdat een verloren puukko in de wildernis een groot verlies zou zijn. In Lapland ziet u handvatten van maserberkenhout en rendiergewei, en elk stuk ziet er anders uit."
+]
+},
+{
+"id": "tekijat",
+"h2": "Drie makers in Lapland",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts, Rovaniemi",
+"kappaleet": [
+"Ga hierheen als u wilt zien waar uw mes ontstaat. De puukko’s en zakmessen worden gemaakt in de eigen werkplaats, die u op werkdagen kunt bezoeken. Een zakmes is het makkelijkste cadeau, want het past in een broekzak. De gegraveerde meesterpuukko’s kosten in de webwinkel zo’n 700 euro en zijn meer iets voor verzamelaars dan voor vissers."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en sieraden van rendiergewei",
+"tekee": "Zelf gemaakt in de eigen werkplaats",
+"matka": "Vlak bij het centrum van Rovaniemi",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+},
+{
+"id": "wood-jewel-levi",
+"h3": "Wood Jewel, Kolari, Äkäslompolo en Levi",
+"kappaleet": [
+"Een gebruiksmes voor een redelijke prijs is de kracht van Wood Jewel. Het bedrijf zegt zijn puukko’s in de eerste plaats voor gebruik te ontwerpen, en maakt van het belangrijkste product zo’n 50.000 stuks per jaar. Een naam in het lemmet kost niets extra. De werkplaats zelf vindt u in Kolari, maar de winkels in [Levi](/nl/levi/) en [Äkäslompolo](/nl/yllas/) zijn voor de meeste mensen dichterbij."
+],
+"kortti": {
+"myy": "Messen, kuksa’s en producten van gewei",
+"tekee": "Zelf gemaakt in de werkplaats in Kolari",
+"matka": "Aan de voetgangersstraat in het centrum van Levi",
+"linkki": "https://woodjewel.fi",
+"aukiolo_linkki": "https://woodjewel.fi/pages/yhteystiedot"
+},
+"kuva": "kuvat/kortti-wood-jewel.jpg"
+},
+{
+"id": "marttiini",
+"h3": "Marttiini, Rovaniemi en de poolcirkel",
+"kappaleet": [
+"Bij Marttiini vindt u puukko’s, leuku’s, fileermessen en messenslijpers onder één dak. De winkels hebben ook tweede keus, dus vraag daarnaar en beoordeel het foutje zelf. In alle eigen winkels van het merk is graveren bij de prijs inbegrepen."
+],
+"kortti": {
+"myy": "Puukko’s, leuku’s en keukenmessen",
+"tekee": "Eigen messenmerk, geen werkplaats in de winkel",
+"matka": "In het centrum van Rovaniemi en in het Kerstmandorp",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lento",
+"h2": "In het vliegtuig hoort een puukko in het ruim",
+"kappaleet": [
+"Finavia, de beheerder van de Finse luchthavens, adviseert om alle messen in de ruimbagage in te pakken. Vliegt u alleen met handbagage, dan mag u dus geen puukko meenemen. Vraag de winkel dan om het mes op te sturen. Alle drie de makers versturen bestellingen naar landen buiten Finland, maar de landen en de kosten verschillen. Controleer ook de regels van uw eigen land voor het dragen van een mes voordat u het thuis in uw zak steekt."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Modellen van Marttiini kunt u vóór uw reis ook rustig vergelijken op [Lapland Gifts](https://laplandgifts.com/nl/brand/marttiini/).",
+"ankkuri": "Lapland Gifts",
+"osoite": "https://laplandgifts.com/nl/brand/marttiini/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Waarvoor gebruikt u een puukko?",
+"vastaus": "Voor houtsnijden, eten klaarmaken in de buitenlucht, vis schoonmaken en alle kleine klusjes waarvoor u een kort en scherp lemmet nodig hebt."
+},
+{
+"id": "k2",
+"kysymys": "Wat is het verschil tussen een puukko en een leuku?",
+"vastaus": "Het formaat en het werk. Een puukko is een klein mes om hout mee te snijden. Een leuku is groot en breed, en daarmee hakt u takken en snijdt u vlees in stukken."
+},
+{
+"id": "k3",
+"kysymys": "Mag een puukko mee in het vliegtuig?",
+"vastaus": "Niet in de cabine. Doe hem in de schede en pak hem in uw ruimbagage in."
+},
+{
+"id": "k4",
+"kysymys": "Waar koop ik een puukko met mijn naam erop?",
+"vastaus": "Wood Jewel en Marttiini graveren de naam gratis in het lemmet als u het mes bij hen koopt. Trek er wat tijd voor uit als het druk is in de winkel."
+}
+]
+}

@@ -1,0 +1,146 @@
+{
+"title": "Butikerna i Santa Claus Village och vad du ska köpa där",
+"kuvaus": "Vilka butiker i Santa Claus Village som graverar namn gratis, vem som tillverkar själv och var du får ett polcirkelcertifikat. Sex butiker och vägen dit.",
+"h1": "Butikerna i Santa Claus Village",
+"johdanto": "På hyllorna i Santa Claus Village återkommer samma renar, knivar och gosedjur. Därför är det bra att veta i förväg vilka två butiker som graverar namn och var hornslöjden är säljarens egen. Här är sex butiker med varsitt gott skäl att titta in, och alla ryms på samma promenad.",
+"osiot": [
+{
+"id": "nimi",
+"h2": "Hämta en present med namn på",
+"paikat": [
+{
+"id": "rovaniemi-souvenirs-shop",
+"h3": "Rovaniemi Souvenirs Shop",
+"kappaleet": [
+"Börja här om du letar efter en liten present som inte är fabriksgjord. Markku Valkama gör nyckelringar, smycken och flasköppnare av renhorn i sin egen verkstad i Rovaniemi och graverar in namn för hand utan extra kostnad. På en kuksa, en kåsa i trä, bränns namnet in, också det gratis. De flesta småsaker kostar högst omkring 20 euro i webbutiken. Butiken ligger i Rooseveltstugan intill polcirkelns linje. Stugan är från 1950 och är byns äldsta byggnad."
+],
+"kortti": {
+"myy": "Smycken av renhorn, nyckelringar och kuksor",
+"tekee": "Tillverkar sin egen hornslöjd",
+"matka": "I Santa Claus Village, intill polcirkelns linje",
+"linkki": "https://www.rovaniemisouvenirsshop.fi",
+"aukiolo_linkki": "https://www.rovaniemisouvenirsshop.fi"
+}
+},
+{
+"id": "marttiini",
+"h3": "Marttiini vid polcirkeln",
+"kappaleet": [
+"Är presenten till någon som fiskar, jagar eller lagar mat går du till Marttiini. Namnet graveras på bladet gratis när du köper, och butiken slår in presenter. Den ligger nära jultomtens huvudpostkontor. Märket har en butik till i centrala Rovaniemi, så du behöver inte välja kniv med frusna fingrar."
+],
+"kortti": {
+"myy": "Puukko-, leuku- och köksknivar",
+"tekee": "Eget knivmärke, ingen verkstad i butiken",
+"matka": "I centrala Rovaniemi och i Santa Claus Village",
+"linkki": "https://www.marttiini.fi",
+"aukiolo_linkki": "https://www.marttiini.fi/Stores"
+},
+"kuva": "kuvat/kortti-marttiini.jpg"
+}
+]
+},
+{
+"id": "lahjatalo",
+"h2": "Två butiker delar på presenthuset",
+"paikat": [
+{
+"id": "piece-of-lapland",
+"h3": "Piece of Lapland",
+"kappaleet": [
+"Norrskenet är temat här. Det återkommer på produkt efter produkt, och intill finns smycken, hornslöjd och Lapplandsdockor. Det mesta är tillverkat av andra, en del är företagets egna produkter. Butiken har funnits vid polcirkeln sedan 2009 och ligger i Jultomtens presenthus mitt i byn."
+],
+"kortti": {
+"myy": "Presenter med norrskenstema, smycken och hornslöjd",
+"tekee": "Mest av andra tillverkare",
+"matka": "I Jultomtens presenthus, mitt i byn",
+"linkki": "https://pieceoflapland.fi",
+"aukiolo_linkki": "https://pieceoflapland.fi/contact-piece-of-lapland/"
+}
+},
+{
+"id": "lappi-shop-napapiiri",
+"h3": "Lappi Shop",
+"kappaleet": [
+"I samma hus finns också hela det traditionella utbudet, med knivar, kuksor, lädervaror och godsaker. Företaget uppger att det har tillverkat souvenirer i 40 år, men allt på hyllorna är inte dess eget. Fråga alltså vem som har gjort saken om det är viktigt för dig. Eftersom butikerna är grannar är det lätt att jämföra priserna innan du köper."
+],
+"kortti": {
+"myy": "Souvenirer, knivar, kuksor och lädervaror",
+"tekee": "Delvis egna, delvis andras produkter",
+"matka": "I Jultomtens presenthus, mitt i byn",
+"linkki": "https://www.lappituote.fi",
+"aukiolo_linkki": "https://santaclausvillage.info/shops/lappi-shop/"
+}
+}
+]
+},
+{
+"id": "pukki",
+"h2": "Från jultomten rakt in i butiken",
+"paikat": [
+{
+"id": "christmas-house-shop",
+"h3": "Christmas House, Santa’s Gift Shop",
+"kappaleet": [
+"Barnfamiljer hamnar ofta här. Att träffa jultomten är gratis, och i butiken väntar renen Viti och huskyn Sisu som gosedjur. Här finns också polcirkelcertifikat, renskinn och supporterprylar från fotbollsklubben FC Santa Claus. Blanda inte ihop butiken med den större Christmas House Shop på samma gård."
+],
+"kortti": {
+"myy": "Gosedjur, renskinn och polcirkelcertifikat",
+"tekee": "Säljer andra tillverkares produkter",
+"matka": "I Santa Claus Village, vid busshållplatsen",
+"linkki": "https://christmashousesanta.fi",
+"aukiolo_linkki": "https://christmashousesanta.fi/opening-hours-christmas-house-santa-in-santa-claus-village-rovaniemi/"
+}
+}
+]
+},
+{
+"id": "keramiikka",
+"h2": "Keramik från Posio och ett tak fullt av frön",
+"paikat": [
+{
+"id": "pentik-napapiiri",
+"h3": "Pentik Arctic Circle",
+"kappaleet": [
+"Titta upp redan i dörren. Taket täcks av Anu Pentiks verk Riding the Wind, med hundratals frön i keramik. Serviserna tillverkas i fabriken i Posio, så muggen kommer från Lappland. Textilier och inredning växlar med årstiderna. Adressen är Joulumaantie 1."
+],
+"kortti": {
+"myy": "Keramik tillverkad i Posio och textilier",
+"tekee": "Eget märke, keramiken tillverkas i Posio",
+"matka": "I Santa Claus Village",
+"linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri",
+"aukiolo_linkki": "https://www.pentik.com/pages/rovaniemi-napapiiri"
+}
+}
+]
+},
+{
+"id": "perille",
+"h2": "Ta bussen hit",
+"kappaleet": [
+"Lokalbuss 8 och flygbussen stannar båda intill Christmas House. Flygbussen går mellan järnvägsstationen, centrum, Santa Claus Village och flygplatsen, och ombord kan du inte betala kontant. Kommer du med egen bil finns det gratis parkering framför Christmas House. Butikerna i centrum hittar du på [shoppingsidan för Rovaniemi](/sv/rovaniemi/)."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Jultomtens kontor, huvudpostkontoret och de andra besöksmålen finns samlade i [guiden till Santa Claus Village](https://laplandchristmas.com/sv/santa-village/).",
+"ankkuri": "guiden till Santa Claus Village",
+"osoite": "https://laplandchristmas.com/sv/santa-village/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Vad är gratis i Santa Claus Village?",
+"vastaus": "Det är gratis att träffa jultomten i Christmas House, men fotot kostar. Det kostar inget att gå över polcirkelns linje, men certifikatet får du betala för."
+},
+{
+"id": "k2",
+"kysymys": "Var i Santa Claus Village får jag namn på en present?",
+"vastaus": "Rovaniemi Souvenirs Shop graverar i renhorn och bränner in namnet i kuksor. Marttiini graverar på knivblad. Ingen av dem tar betalt för det."
+},
+{
+"id": "k3",
+"kysymys": "Hur tar jag mig till Santa Claus Village från Rovaniemi?",
+"vastaus": "Med buss 8 eller flygbussen. Båda stannar intill Christmas House."
+}
+]
+}

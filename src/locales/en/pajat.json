@@ -1,0 +1,113 @@
+{
+"title": "Craft workshops in Lapland you can visit",
+"kuvaus": "Four workshops in Rovaniemi, Inari and Hetta where you can see where a knife or a silver brooch is made, and one where you make the souvenir yourself.",
+"h1": "Lapland craft workshops with an open door",
+"johdanto": "Plenty of shops talk about handicrafts, but few let you look behind the counter. This page includes only workshops that say themselves that they welcome visitors. None of them promises a demonstration, so read first when you are most likely to meet the maker.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Knives and antler in Rovaniemi",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"The Lauri workshop works with wood, antler, silver and leather. Visitors are welcome on regular working days, so come on a weekday. The shop is open on Saturdays too, but the workshop side may then be quiet. Ask for Jouko, who has worked here since 1999. The original knife factory was destroyed in the Lapland War, and the log house you see today was moved here from the village of Alanampa in 1968. The workshop is on Pohjolankatu, close to the centre."
+],
+"kortti": {
+"myy": "Knives, kuksa cups and reindeer antler jewellery",
+"tekee": "Made in its own workshop",
+"matka": "Close to Rovaniemi city centre",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Two smiths in one village in Inari",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"The Samekki workshop is open to the public on weekday afternoons, and Sami Laiti is often there in the morning too. Phone first if you plan to come early. Besides silver, the workshop uses reindeer antler. Remember that this is one person’s place of work. Say hello, take your time and ask before you take photos."
+],
+"kortti": {
+"myy": "Silver brooches, rings and other duodji",
+"tekee": "Handmade by the silversmith",
+"matka": "In Inari village",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"At times you can watch the goldsmith at work from the shop. A visit goes well with the exhibition at Siida, just across the road. Ask which pieces contain Lemmenjoki gold."
+],
+"kortti": {
+"myy": "Silver and gold jewellery, some with Lemmenjoki gold",
+"tekee": "Made by the goldsmith",
+"matka": "Opposite Siida in Inari",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "A silver workshop in Hetta that is also a museum",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"The shelves and walls hold about 250 old tools and household objects, among them home-made planes and irons forged by the village blacksmith. There is no entrance fee. The workshop calls itself the oldest silver workshop in Enontekiö. If you travel with a blunt knife, bring it along, because they sharpen knives and axes. You will find it in Hetta village at Ruijantie 15. No opening hours are given online, so call before a long drive."
+],
+"kortti": {
+"myy": "Silver jewellery, antler pendants and local knitwear",
+"tekee": "Makes its own jewellery",
+"matka": "In Hetta village, Enontekiö",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Make your own souvenir",
+"kappaleet": [
+"Taveämmi is a craftswoman from Inari who teaches people to use local natural materials. In two hours you see where the materials are gathered and how they are prepared, and you make a piece of your own from start to finish. Book through Visit Inari, because the workshop runs only on certain evenings in the winter season. It is for ages ten and up, and children aged 10 to 15 need an adult with them. Bring your reading glasses, the organisers advise."
+]
+},
+{
+"id": "tavat",
+"h2": "Good manners in a workshop",
+"kappaleet": [
+"A workshop is not an attraction but somebody’s workroom. Do not touch tools or unfinished pieces without asking. If you buy nothing, say thank you for the time all the same. Even a small purchase helps the maker more than a picture on social media."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "For other cultural activities on the same days, see [Lapland Activities](https://laplandactivities.fi/categories/culture/).",
+"ankkuri": "Lapland Activities",
+"osoite": "https://laplandactivities.fi/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Which workshops can I visit without booking?",
+"vastaus": "You can drop in at Lauri, Samekki and Inarin Hopea during opening hours. Call Hetta Silver first, and always book Taveämmi’s workshop."
+},
+{
+"id": "k2",
+"kysymys": "Will I definitely see someone at work?",
+"vastaus": "No, nobody can promise that. A weekday gives you the best chance, and a phone call before you set off can save a wasted trip."
+}
+]
+}

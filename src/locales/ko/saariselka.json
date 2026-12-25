@@ -1,0 +1,118 @@
+{
+"title": "사리셀카 상점, 마을과 펠 정상의 쇼핑",
+"kuvaus": "사리셀카에는 베리 잼과 갓 구운 빵, 카우니스패 정상의 기념품점, 할머니가 뜨개질하는 가족 농장이 있습니다. 쇼핑할 만한 네 곳과 가는 방법을 소개합니다.",
+"h1": "사리셀카의 상점, 마을에서 펠까지",
+"johdanto": "사리셀카의 쇼핑은 세 방향으로 나뉩니다. 마을 중심에는 쇼핑센터가, 펠(완만한 산) 정상에는 기념품점이, E75 도로변에는 가족 농장과 Kakslauttanen의 아트숍이 있습니다. 파는 물건이 저마다 다르니, 어차피 가려던 방향에 맞춰 고르세요.",
+"osiot": [
+{
+"id": "kyla",
+"h2": "마을 중심에서 사는 먹거리 기념품",
+"paikat": [
+{
+"id": "kuukkeli-shop",
+"h3": "Kuukkeli Shop",
+"kappaleet": [
+"Kuukkeli의 기념품은 먹는 것입니다. 베리 잼과 젤리, 시럽, 주스를 직접 만들고, 자체 빵집에서 매일 빵을 굽습니다. 빵과 과자는 아침부터 다 팔릴 때까지만 팔기 때문에 오후에는 선반이 비어 있을 수 있습니다. 기념품과 패브릭 제품은 다른 제작자의 것입니다. 가게는 Saariseläntie 1번지의 쇼핑센터 Kuukkeli 안에 있습니다."
+],
+"kortti": {
+"myy": "베리 잼, 빵과 과자, 기념품",
+"tekee": "잼과 빵, 과자를 직접 제조",
+"matka": "사리셀카 중심가",
+"linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/",
+"aukiolo_linkki": "https://majoituskuukkeli.fi/kuukkeli-shop/"
+}
+},
+{
+"id": "kauppakeskus",
+"h3": "같은 건물에 있는 다른 시설",
+"kappaleet": [
+"쇼핑센터 Kuukkeli에는 국영 주류 판매점 Alko, 장비도 빌려주는 스포츠용품점 Kesport, 비스트로, 우편 창구가 있고, 이발로 약국에 주문한 약을 넣어 주는 보관함도 있습니다. 짐도 맡길 수 있어서 비행기가 저녁에야 떠나는 날에 도움이 됩니다."
+]
+}
+]
+},
+{
+"id": "kaunispaa",
+"h2": "카우니스패 정상",
+"paikat": [
+{
+"id": "tuliaistupa-kaunispaa",
+"h3": "기념품점 Tuliaistupa (Huippu)",
+"kappaleet": [
+"경치를 보러 올라왔다가 벙어리장갑까지 사서 내려가는 곳입니다. Tuliaistupa에는 지역 수공예품과 니트, 가죽 제품, 핀란드 칼 푸코(puukko), 은 장신구, 핀란드 보석이 있습니다. 현장에서 만드는 것은 아니니 만든 사람의 이름은 점원에게 물어보세요. 레스토랑이 같은 건물에 있습니다. 주소는 펠 꼭대기의 Kaunispääntie 260번지입니다. 추운 날에는 마을에서보다 한 겹 더 입는 것이 좋습니다."
+],
+"kortti": {
+"myy": "수공예품, 장신구, 니트, 푸코 나이프",
+"tekee": "다른 제작자의 작품 판매",
+"matka": "카우니스패 펠 정상",
+"linkki": "https://kaunispaanhuippu.fi/tuliaistupa/",
+"aukiolo_linkki": "https://kaunispaanhuippu.fi/tuliaistupa/"
+}
+}
+]
+},
+{
+"id": "e75",
+"h2": "E75 도로를 따라",
+"paikat": [
+{
+"id": "ilonkan-putiikki",
+"h3": "Ilonkan Putiikki",
+"kappaleet": [
+"울 스웨터와 양말, 벙어리장갑은 Lilli와 Liisa 할머니가 뜹니다. 이 시골 가게는 이발로와 사리셀카 사이의 가족 농장에 있고, 먹거리와 자연에서 얻은 제품도 파는데 상당수는 직접 만들거나 인근에서 만든 것입니다. 마당에는 허스키가 있고 카페도 있어서 아이들에게 볼거리가 많습니다. 가게는 카페 영업시간과 예약된 체험이 있을 때 문을 엽니다. 그러니 Rovaniementie 915 a의 마당으로 들어서기 전에 전화하세요."
+],
+"kortti": {
+"myy": "울 스웨터, 양말, 벙어리장갑, 먹거리",
+"tekee": "일부 직접 제작, 울 의류는 이곳 식구들이 뜨개질",
+"matka": "이발로와 사리셀카 사이 E75 도로변",
+"linkki": "https://ilonka.fi/www/",
+"aukiolo_linkki": "https://ilonka.fi/www/"
+}
+},
+{
+"id": "kakslauttanen-design-shop",
+"h3": "Kakslauttanen Design Shop",
+"kappaleet": [
+"리조트의 플라네타륨 옆에 장신구와 패브릭 제품, 도자기, 미술품을 파는 상점이 있습니다. 만든 사람 상당수는 사리셀카나 이발로, 이나리, 소단퀼래, 우츠요키처럼 가까운 곳에 삽니다. 직원이 해외 배송을 준비해 주므로 큰 물건도 살 수 있습니다. 리조트 홈페이지에는 상점 영업시간도, 투숙객이 아닌 손님을 받는지도 나와 있지 않습니다. 그곳에 묵지 않는다면 프런트에 물어보세요."
+],
+"kortti": {
+"myy": "장신구, 패브릭 제품, 도자기, 미술품",
+"tekee": "인근 지역 제작자들의 작품 판매",
+"matka": "Kiilopääntie 도로변의 리조트 안",
+"linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop",
+"aukiolo_linkki": "https://www.kakslauttanen.fi/planetarium-craft-and-art-centre/design-shop"
+}
+}
+]
+},
+{
+"id": "bussi",
+"h2": "스키 버스로 쇼핑하기",
+"kappaleet": [
+"겨울철에는 스키 버스가 이발로와 사리셀카, 킬로파를 잇고, 표는 운전기사에게 삽니다. 겨울의 몇몇 토요일에는 이나리까지 갑니다. 사미 공예품을 만든 사람에게 직접 사고 싶다면 [이나리](/kr/inari/)로 가세요."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "잼 병이 가방에 들어가지 않는다면 [클라우드베리 잼과 다른 핀란드 먹거리를 집으로 주문](https://laplandgifts.com/kr/treats/)할 수 있습니다.",
+"ankkuri": "클라우드베리 잼과 다른 핀란드 먹거리를 집으로 주문",
+"osoite": "https://laplandgifts.com/kr/treats/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "사리셀카 쇼핑센터에는 어떤 상점이 있나요?",
+"vastaus": "Kuukkeli에는 Kuukkeli Shop, Alko, Kesport와 함께 비스트로와 우편 창구가 있습니다."
+},
+{
+"id": "k2",
+"kysymys": "사리셀카에서 수공예품은 어디에서 살 수 있나요?",
+"vastaus": "카우니스패의 Tuliaistupa에 벙어리장갑부터 은 장신구까지 수공예품이 있습니다. 뜨개질한 사람의 이름까지 알고 싶다면 Ilonkan Putiikki로 가세요."
+},
+{
+"id": "k3",
+"kysymys": "차 없이 사리셀카에서 이발로까지 어떻게 장을 보러 가나요?",
+"vastaus": "겨울철에는 스키 버스가 이발로와 사리셀카 사이를 매일 다닙니다. 시간표는 [라플란드 북부 관광 홈페이지](https://laplandnorth.fi/en/ski-bus/)에 있습니다."
+}
+]
+}

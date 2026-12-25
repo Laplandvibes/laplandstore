@@ -1,0 +1,113 @@
+{
+"title": "Lapin käsityöpajat, joihin saa tulla käymään",
+"kuvaus": "Neljä pajaa Rovaniemellä, Inarissa ja Hetassa, joissa näet missä puukko tai hopeakoru syntyy, ja yksi, jossa teet matkamuiston itse.",
+"h1": "Lapin käsityöpajat, joissa ovi on auki",
+"johdanto": "Moni liike puhuu käsityöstä, mutta harva päästää katsomaan. Tälle sivulle on otettu vain ne pajat, jotka kertovat itse ottavansa kävijöitä. Työnäytöstä yksikään ei lupaa, joten lue ensin, milloin tekijän tapaa todennäköisimmin.",
+"osiot": [
+{
+"id": "rovaniemi",
+"h2": "Rovaniemellä veitsiä ja sarvea",
+"paikat": [
+{
+"id": "lauri-handicrafts",
+"h3": "Lauri Handicrafts",
+"kappaleet": [
+"Laurin pajassa työstetään puuta, sarvea, hopeaa ja nahkaa. Kävijät ovat tervetulleita tavallisina työpäivinä, joten tule arkena. Kauppa on auki lauantainakin, mutta silloin pajan puolella voi olla hiljaista. Kysy Joukosta, joka on tehnyt täällä töitä vuodesta 1999. Alkuperäinen veitsitehdas tuhoutui Lapin sodassa, ja nykyinen hirsitalo siirrettiin pihaan Alanammalta vuonna 1968. Paja on keskustan tuntumassa Pohjolankadulla."
+],
+"kortti": {
+"myy": "Puukkoja, kuksia ja poronsarvikoruja",
+"tekee": "Tekee itse omassa pajassa",
+"matka": "Rovaniemen keskustan tuntumassa",
+"linkki": "https://www.laurihouse.com",
+"aukiolo_linkki": "https://www.laurihouse.com/shop"
+}
+}
+]
+},
+{
+"id": "inari",
+"h2": "Inarissa kaksi seppää samassa kylässä",
+"paikat": [
+{
+"id": "samekki",
+"h3": "Samekki",
+"kappaleet": [
+"Samekin paja on auki yleisölle arki-iltapäivisin, ja usein Sami Laiti on paikalla jo aamulla. Soita, jos tulet aikaisin. Hopean lisäksi hän käyttää poronsarvea. Pajassa on hyvä muistaa, että se on yhden ihmisen työpaikka. Tervehdi, katso rauhassa ja kysy ennen kuin kuvaat."
+],
+"kortti": {
+"myy": "Hopeariskuja, sormuksia ja muuta duodjia",
+"tekee": "Hopeaseppä tekee itse",
+"matka": "Inarin kirkonkylällä",
+"linkki": "https://samekki.fi",
+"aukiolo_linkki": "https://samekki.fi/pages/paja"
+}
+},
+{
+"id": "inarin-hopea",
+"h3": "Inarin Hopea",
+"kappaleet": [
+"Kultasepän työtä voi seurata ajoittain myymälän puolelta. Käynti sopii samaan reissuun kuin Siidan näyttely, joka on tien toisella puolella. Kysy, missä korussa on Lemmenjoen kultaa."
+],
+"kortti": {
+"myy": "Hopea- ja kultakoruja, osassa Lemmenjoen kultaa",
+"tekee": "Kultaseppä tekee itse",
+"matka": "Vastapäätä Siidaa Inarissa",
+"linkki": "https://www.inarinhopea.fi",
+"aukiolo_linkki": "https://www.inarinhopea.fi/page/10/yhteystiedot--sijainti"
+}
+}
+]
+},
+{
+"id": "hetta",
+"h2": "Hetassa hopeapaja, joka on myös museo",
+"paikat": [
+{
+"id": "hetta-silver",
+"h3": "Hetta Silver",
+"kappaleet": [
+"Pajan hyllyillä ja seinillä on noin 250 vanhaa työkalua ja käyttöesinettä, joukossa itse tehtyjä höyliä ja kyläsepän takomia rautoja. Näyttelyyn ei ole pääsymaksua. Paja kutsuu itseään Enontekiön vanhimmaksi hopeapajaksi. Ota tylsä puukko mukaan, sillä täällä teroitetaan puukot ja kirveet. Paja on Hetan kylällä osoitteessa Ruijantie 15. Aukioloa ei kerrota verkossa, joten soita ennen pitkää ajoa."
+],
+"kortti": {
+"myy": "Hopeakoruja, sarviriipuksia ja paikallisia neuleita",
+"tekee": "Tekee korut itse",
+"matka": "Hetan kylällä Enontekiöllä",
+"linkki": "https://hettasilver.com",
+"aukiolo_linkki": "https://hettasilver.com/yhteystiedot/"
+}
+}
+]
+},
+{
+"id": "itse",
+"h2": "Tee matkamuisto itse",
+"kappaleet": [
+"Taveämmi on inarilainen käsityöntekijä, joka opettaa käyttämään paikallisia luonnonmateriaaleja. Kahden tunnin aikana näet, mistä aineet kerätään ja miten ne valmistellaan, ja teet oman työn alusta loppuun. Paikka varataan Visit Inarilta, sillä paja järjestetään vain tiettyinä iltoina talvikaudella. Mukaan pääsevät kymmenen vuotta täyttäneet, ja alle 16-vuotias tarvitsee aikuisen seurakseen. Ota lukulasit mukaan, neuvoo järjestäjä."
+]
+},
+{
+"id": "tavat",
+"h2": "Hyviä tapoja pajassa",
+"kappaleet": [
+"Paja ei ole nähtävyys vaan jonkun työhuone. Älä koske työkaluihin tai keskeneräisiin töihin lupaa kysymättä. Jos et osta mitään, kiitä silti ajasta. Pienikin ostos auttaa tekijää enemmän kuin kuva somessa."
+]
+}
+],
+"verkostolinkki": {
+"teksti": "Muuta kulttuuriohjelmaa samoille päiville löydät [laplandactivitiesistä](https://laplandactivities.fi/fi/categories/culture/).",
+"ankkuri": "laplandactivitiesistä",
+"osoite": "https://laplandactivities.fi/fi/categories/culture/"
+},
+"kysymykset": [
+{
+"id": "k1",
+"kysymys": "Mihin käsityöpajaan pääsee ilman varausta?",
+"vastaus": "Laurille, Samekkiin ja Inarin Hopeaan voi tulla aukioloaikana. Hetta Silveriin kannattaa soittaa ensin, ja Taveämmin paja on aina varattava."
+},
+{
+"id": "k2",
+"kysymys": "Näkeekö pajassa varmasti käsityöntekijän työssä?",
+"vastaus": "Ei varmasti. Paras mahdollisuus on arkena, ja puhelinsoitto ennen lähtöä säästää turhan matkan."
+}
+]
+}
