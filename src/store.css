@@ -551,3 +551,8 @@ html:lang(ja) .sk-levy h1, html:lang(ko) .sk-levy h1, html:lang(zh-CN) .sk-levy 
 .sk-ehdot-kortti > :is(div, main) > div { max-width: none !important; margin: 0 !important; padding: 0 !important; }
 .sk-ehdot-kortti :is(h1, h2, h3, p, li) { hyphens: auto; hyphenate-limit-chars: 12 4 4; }
 .sk-ehdot-kortti :is(p, li) { max-width: 88ch; }
+
+/* Lakisivu leveällä näytöllä: sama sisäreuna kuin muu sivu (kavija 1920 px, /terms/) */
+@media (min-width: 1900px) {
+  .sk-ehdot-kortti { padding-left: 24px; padding-right: 24px; }
+}
