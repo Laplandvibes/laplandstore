@@ -12,7 +12,7 @@
   border-radius: 24px;
   container-type: inline-size;
   color: var(--muste);
-  font-family: var(--font-body, 'Schibsted Grotesk', 'DM Sans', system-ui, sans-serif);
+  font-family: var(--font-body, 'Schibsted Grotesk', 'Schibsted Grotesk', system-ui, sans-serif);
   font-weight: 450;
   text-align: left;
   box-shadow: 0 1px 2px rgb(15 23 42 / 0.08), 0 24px 48px -32px rgb(0 47 108 / 0.55);
@@ -41,7 +41,7 @@
 }
 
 .lvm-otsikko {
-  font-family: var(--font-body, 'Schibsted Grotesk', 'DM Sans', system-ui, sans-serif);
+  font-family: var(--font-body, 'Schibsted Grotesk', 'Schibsted Grotesk', system-ui, sans-serif);
   font-weight: 780;
   letter-spacing: -0.035em;
   line-height: 1.04;

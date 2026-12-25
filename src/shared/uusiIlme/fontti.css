@@ -16,7 +16,7 @@ body { font-weight: 450; }
    kerrokseton sääntö voittaa ne. */
 .font-heading:not(.notranslate, .notranslate *) { letter-spacing: -.02em; text-transform: none; }
 :is(:lang(ja), :lang(zh), :lang(ko)) .font-heading:not(.notranslate, .notranslate *) { letter-spacing: 0; }
-.notranslate.font-heading, [data-lv-sanamerkki].font-heading { font-family: "Bebas Neue", Impact, sans-serif; }
+.notranslate.font-heading, [data-lv-sanamerkki].font-heading { font-family: var(--font-heading), "Schibsted Grotesk", sans-serif; }
 /* Yläpalkin Verkosto-nappi ei ole logo: sama fontti kuin valikossa, leveys kuten ennen. */
 .lv-eco-btn { font-family: var(--font-body) !important; font-size: 12px !important; font-weight: 700; letter-spacing: .06em !important; }
 .lv-eco-btn .lv-eco-lbl { transform: none !important; }

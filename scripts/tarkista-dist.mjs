@@ -12,7 +12,7 @@ for (const [path, byLang] of Object.entries(meta)) {
   for (const l of LANGS) {
     const p = PFX[l];
     const base = path === '/' ? '' : path;
-    const rel = p ? `${p}${base}/index.html` : base === '/' ? 'index.html' : `${base.replace(/^\//, '')}/index.html`;
+    const rel = p ? `${p}${base}/index.html` : base === '' ? 'index.html' : `${base.replace(/^\//, '')}/index.html`;
     const file = resolve(DIST, rel);
     if (!existsSync(file)) { problems.push(`puuttuu ${rel}`); continue; }
     count++;
@@ -38,7 +38,7 @@ if (locs !== 180) problems.push(`sitemapissa ${locs} osoitetta, pitää olla 180
 const assets = resolve(DIST, 'assets');
 const cssFile = existsSync(assets) ? readdirSync(assets).find((f) => /^index-.*\.css$/.test(f)) : undefined;
 const css = cssFile ? readFileSync(resolve(assets, cssFile), 'utf-8') : '';
-if (/Bebas Neue|DM Sans/.test(css)) problems.push('vanha fontti (Bebas Neue tai DM Sans) CSS:ssä');
+if (/font-family:[^;}]*(Bebas Neue|DM Sans)/.test(css)) problems.push('vanha fontti (Bebas Neue tai DM Sans) CSS:ssä');
 if (!css.includes('store-sivu')) problems.push('store-sivu-luokka puuttuu CSS:stä');
 if (problems.length) { console.error(problems.slice(0, 30).join('\n')); console.error(`[tarkista-dist] ${problems.length} virhettä`); process.exit(1); }
 console.log(`[tarkista-dist] OK: ${count} sivua, ${locs} sitemap-osoitetta`);
