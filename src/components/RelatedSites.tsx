@@ -1,5 +1,6 @@
 import { Gift, TreePine, MapPin, ArrowUpRight } from 'lucide-react';
 import { useLang, type Lang } from '../lang';
+import { sisterHref } from '../lib/sisterHref';
 
 /**
  * Contextual sibling links into the LaplandVibes network. External links use
@@ -146,7 +147,7 @@ export default function RelatedSites() {
             return (
               <a
                 key={card.href}
-                href={card.href}
+                href={sisterHref(card.href, lang)}
                 target="_blank"
                 rel="noopener"
                 className="group bg-cream rounded-2xl p-6 border border-amber/10 hover:border-amber/40 hover:shadow-md transition-all duration-300 flex flex-col min-h-[44px]"
