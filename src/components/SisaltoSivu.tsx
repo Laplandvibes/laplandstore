@@ -24,7 +24,7 @@ function Paikkakortti({
   const ui = UI[lang];
   const base = p.kuva ? p.kuva.split('/').pop() ?? '' : '';
   const skipImg = pageKey === 'puukko' && p.id === 'marttiini';
-  const img = base && !skipImg ? page.cardImgs[base] : undefined;
+  const img = base && !skipImg ? SIVUT[pageKey].cardImgs[base] : undefined;
   const k = p.kortti;
   const cls = `ev-kortti store-kortti${wide ? ' store-kortti--levea' : ''}${img ? ' store-kortti--kuvalla' : ''}`;
   return (

@@ -4,10 +4,10 @@ import { UI } from '../data/uiCopy';
 export interface Credit {
   caption?: Partial<Record<Lang, string>>;
   alt?: Partial<Record<Lang, string>>;
-  tekija?: string;
-  lisenssi?: string;
-  lisenssin_osoite?: string;
-  lahde?: string;
+  tekija?: string | null;
+  lisenssi?: string | null;
+  lisenssin_osoite?: string | null;
+  lahde?: string | null;
 }
 
 const CROPPED: Record<Lang, string> = {
@@ -17,7 +17,7 @@ const CROPPED: Record<Lang, string> = {
 
 export default function KuvienTekijat({ credits }: { credits: Credit[] }) {
   const lang = useLang();
-  const rows: { key: string; text: string; tekija: string; lisenssi: string; licUrl?: string; source?: string }[] = [];
+  const rows: { key: string; text: string; tekija: string; lisenssi: string; licUrl?: string | null; source?: string | null }[] = [];
   const seen = new Set<string>();
   for (const c of credits) {
     if (!c || !c.tekija) continue;

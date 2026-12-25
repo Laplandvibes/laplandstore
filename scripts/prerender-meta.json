@@ -1,52 +1,52 @@
 {
   "/": {
     "en": {
-      "title": "Lapland Shops and Crafts from Rovaniemi to Inari",
-      "description": "A curated directory of Lapland boutiques from Rovaniemi to Inari, with crafts, jewellery, reindeer antler, ceramics and Lapland delicacies. Some ship to you."
+      "title": "Lapland shops and crafts, town by town",
+      "description": "Where in Lapland to buy a knife, a kuksa, Sámi handicrafts or a wool jumper. We tell you who makes their own, who sells for others and how to get there."
     },
     "fi": {
-      "title": "Lapin putiikit ja käsityöt Rovaniemeltä Inariin",
-      "description": "Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin."
+      "title": "Lapin putiikit ja käsityöt paikkakunnittain",
+      "description": "Mistä Lapista kannattaa ostaa puukko, kuksa, saamenkäsityö tai villapaita. Kerromme, kuka tekee itse, kuka myy muiden töitä ja miten perille pääsee."
     },
     "de": {
-      "title": "Boutiquen und Handwerk in Lappland, von Rovaniemi bis Inari",
-      "description": "Kuratiertes Verzeichnis lappländischer Boutiquen von Rovaniemi bis Inari mit Handwerk, Schmuck, Rentiergeweih, Keramik und Delikatessen. Manche versenden auch."
+      "title": "Boutiquen und Handwerk in Lappland, Ort für Ort",
+      "description": "Wo Sie in Lappland ein Messer, eine Kuksa, samisches Handwerk oder einen Wollpullover kaufen, wer selbst herstellt und wie Sie zum Laden kommen."
     },
     "ja": {
-      "title": "ラップランドのお店と工芸品、ロヴァニエミからイナリまで",
-      "description": "ロヴァニエミからイナリまで、ラップランドのブティックを厳選したディレクトリ。工芸品、ジュエリー、トナカイの角、陶器、ラップランドの味覚。発送に対応する店もあります。"
+      "title": "ラップランドのお店と工芸品、町ごとの案内",
+      "description": "プーッコナイフ、ククサ、サーミの手工芸品、ウールのセーターは、ラップランドのどこで買えるのか。自ら作る店、他の作り手の品を売る店、そして行き方をご案内します。"
     },
     "es": {
-      "title": "Tiendas y artesanía de Laponia, de Rovaniemi a Inari",
-      "description": "Selección de boutiques de Laponia, de Rovaniemi a Inari, con artesanía, joyas, asta de reno, cerámica y delicias locales. Algunas hacen envíos."
+      "title": "Tiendas y artesanía de Laponia, pueblo a pueblo",
+      "description": "Dónde comprar en Laponia un cuchillo, una kuksa, artesanía sami o un jersey de lana. Le decimos quién fabrica lo suyo, quién vende lo de otros y cómo llegar."
     },
     "pt-BR": {
-      "title": "Lojas e artesanato da Lapônia, de Rovaniemi a Inari",
-      "description": "Seleção de boutiques da Lapônia, de Rovaniemi a Inari, com artesanato, joias, chifre de rena, cerâmica e iguarias. Algumas fazem entregas."
+      "title": "Lojas e artesanato da Lapônia, cidade por cidade",
+      "description": "Onde comprar faca, kuksa, artesanato sami ou suéter de lã na Lapônia. Contamos quem faz as próprias peças, quem vende as de outros e como chegar."
     },
     "zh-CN": {
-      "title": "拉普兰精品店与手工艺品，从罗瓦涅米到伊纳里",
-      "description": "精选拉普兰精品店名录，从罗瓦涅米到伊纳里，涵盖手工艺品、饰品、驯鹿角、陶器与拉普兰美味。部分商店可寄送。"
+      "title": "拉普兰精品店与手工艺品，按地点查找",
+      "description": "去拉普兰，芬兰小刀、kuksa 木杯、萨米手工艺品和毛衣该在哪里买？我们告诉您哪家店自己动手做，哪家代卖别人的作品，以及怎么过去。"
     },
     "ko": {
-      "title": "라플란드 상점과 공예품, 로바니에미에서 이나리까지",
-      "description": "로바니에미에서 이나리까지, 라플란드 부티크를 엄선한 디렉터리입니다. 공예품, 장신구, 순록 뿔, 도자기, 라플란드 먹거리를 소개합니다. 일부 매장은 배송도 합니다."
+      "title": "라플란드 상점과 공예품, 마을별 안내",
+      "description": "핀란드 기념품으로 푸코 나이프, 쿡사, 사미 공예품, 울 스웨터를 찾고 계신가요? 라플란드의 어느 가게가 직접 만들고 어느 가게가 다른 이의 작품을 파는지, 찾아가는 길까지 알려 드립니다."
     },
     "fr": {
-      "title": "Boutiques et artisanat de Laponie, de Rovaniemi à Inari",
-      "description": "Sélection de boutiques de Laponie, de Rovaniemi à Inari, avec artisanat, bijoux, bois de renne, céramique et spécialités. Certaines expédient aussi."
+      "title": "Boutiques et artisanat de Laponie, ville par ville",
+      "description": "Où acheter en Laponie un couteau, une kuksa, de l’artisanat sâme ou un pull en laine. Qui fabrique, qui revend et comment s’y rendre."
     },
     "it": {
-      "title": "Botteghe e artigianato della Lapponia, da Rovaniemi a Inari",
-      "description": "Selezione di boutique della Lapponia, da Rovaniemi a Inari, con artigianato, gioielli, corno di renna, ceramica e specialità. Alcune spediscono a casa."
+      "title": "Botteghe e artigianato della Lapponia, città per città",
+      "description": "Dove comprare in Lapponia un coltello, una kuksa, artigianato sami o un maglione di lana. Chi produce, chi rivende e come arrivare al negozio."
     },
     "nl": {
-      "title": "Winkels en ambacht in Lapland, van Rovaniemi tot Inari",
-      "description": "Selectie van boetieks in Lapland, van Rovaniemi tot Inari, met ambachtswerk, sieraden, rendiergewei, keramiek en lekkernijen. Sommige verzenden ook."
+      "title": "Winkels en ambacht in Lapland, plaats voor plaats",
+      "description": "Waar in Lapland koopt u een puukkomes, een kuksa, Sámi-ambacht of een wollen trui? Lees wie zelf maakt, wie werk van anderen verkoopt en hoe u er komt."
     },
     "sv": {
-      "title": "Butiker och hantverk i Lappland, från Rovaniemi till Inari",
-      "description": "Handplockade butiker i Lappland, från Rovaniemi till Inari, med hantverk, smycken, renhorn, keramik och delikatesser. Vissa skickar hem till dig."
+      "title": "Butiker och hantverk i Lappland, ort för ort",
+      "description": "Köp finsk kniv, kuksa, samiskt hantverk eller ylletröja i Lappland. Vi berättar vem som tillverkar själv, vem som säljer andras varor och hur du hittar dit."
     }
   },
   "/rovaniemi/": {

@@ -20,11 +20,11 @@ export interface SivuTeksti {
 }
 export interface KuvaTieto {
   src: string; mob: string; alt: Record<Lang, string>; caption: Record<Lang, string>;
-  tekija?: string; lisenssi?: string; lisenssin_osoite?: string; lahde?: string;
+  tekija?: string | null; lisenssi?: string | null; lisenssin_osoite?: string | null; lahde?: string | null;
 }
 export interface KorttiKuva {
   src: string; alt: Record<Lang, string>; caption: Record<Lang, string>;
-  tekija?: string; lisenssi?: string; lisenssin_osoite?: string; lahde?: string;
+  tekija?: string | null; lisenssi?: string | null; lisenssin_osoite?: string | null; lahde?: string | null;
 }
 export interface SivuData {
   key: string; slug: string; path: string;
