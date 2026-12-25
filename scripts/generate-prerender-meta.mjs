@@ -14,7 +14,7 @@ const routes = JSON.parse(readFileSync(resolve(DIR, 'routes.json'), 'utf-8'));
 const meta = {};
 const problems = [];
 for (const r of routes) {
-  if (laki[r.path]) { meta[r.path] = laki[r.path]; }
+  if (laki[r.path] && r.path !== '/') { meta[r.path] = laki[r.path]; }
   else {
     const page = Object.values(data).find((p) => p.path === r.path);
     if (!page) { problems.push(`${r.path}: sivua ei löydy sisalto/laplandstore.json:sta`); continue; }
