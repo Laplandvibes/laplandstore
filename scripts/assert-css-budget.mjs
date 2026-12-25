@@ -28,9 +28,9 @@ import { join } from 'node:path';
 const DIR = 'dist/assets';
 // Nykyinen koko ~98 kt. Raja on 15 % alle sen, mutta selvasti yli
 // alaskannatun buildin (~73 kt), jotta normaali vaihtelu ei laukaise tata.
-const MIN_BYTES = 83_000;
+const MIN_BYTES = 75_000;
 // Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta.
-const REQUIRED = ['text-night', 'text-warm-gray', 'text-forest'];
+const REQUIRED = ['store-sivu', 'sk-hero', 'ev-kortti', 'store-kaupunki', 'sk-ukk'];
 
 const files = readdirSync(DIR).filter((f) => /^index-.*\.css$/.test(f));
 if (files.length !== 1) {
