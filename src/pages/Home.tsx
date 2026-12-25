@@ -168,7 +168,7 @@ export default function Home() {
 
       <FAQ />
       <RelatedSites />
-      <div className="bg-cream">
+      <div className="bg-cream pb-20">
         <PageCredits images={PHOTOS} />
       </div>
       <Newsletter />
