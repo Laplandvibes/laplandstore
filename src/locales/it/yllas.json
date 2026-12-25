@@ -62,7 +62,7 @@
 "id": "jounin-kauppa",
 "h3": "K-Market Jounin Kauppa",
 "kappaleet": [
-"Jounin Kauppa, in Sannanrannantie, è il cuore del villaggio. Oltre alla spesa di tutti i giorni ha prodotti di piccoli produttori, un banco dei formaggi, un reparto di prodotti lapponi e il Kota Bistro da 25 posti. Alko, il negozio statale di vino e superalcolici, è nello stesso edificio, e nell’atrio c’è un punto di informazioni turistiche. Nei giorni affollati di arrivi e partenze può riempire il carrello online e passare solo a ritirarlo."
+"Jounin Kauppa, in Sannanrannantie, è il cuore del villaggio. Oltre alla spesa di tutti i giorni ha prodotti di piccoli produttori, un banco dei formaggi, un reparto di prodotti della Lapponia e il Kota Bistro da 25 posti. Alko, il negozio statale di vino e superalcolici, è nello stesso edificio, e nell’atrio c’è un punto di informazioni turistiche. Nei giorni affollati di arrivi e partenze può riempire il carrello online e passare solo a ritirarlo."
 ],
 "kortti": {
 "myy": "Alimentari, prodotti di piccoli produttori e souvenir",
@@ -115,7 +115,7 @@
 {
 "id": "k2",
 "kysymys": "Che cosa vende Jounin Kauppa?",
-"vastaus": "Alimentari, formaggi particolari, prodotti di piccoli produttori, specialità lapponi, souvenir, abbigliamento e articoli per la casa. Al Kota Bistro si può anche mangiare."
+"vastaus": "Alimentari, formaggi particolari, prodotti di piccoli produttori, specialità della Lapponia, souvenir, abbigliamento e articoli per la casa. Al Kota Bistro si può anche mangiare."
 },
 {
 "id": "k3",
