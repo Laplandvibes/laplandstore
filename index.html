@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"LaplandStore: Authentic Lapland gifts, crafts & souvenirs","fi":"LaplandStore: Aitoja Lapin lahjoja, käsitöitä ja matkamuistoja","de":"LaplandStore: Echte Lappland-Geschenke, Kunsthandwerk & Souvenirs","ja":"LaplandStore：本物のラップランド土産・工芸品・ギフト","es":"LaplandStore: Regalos, artesanía y souvenirs auténticos de Laponia","pt-br":"LaplandStore: Presentes, artesanato e souvenirs autênticos da Lapônia","zh-cn":"LaplandStore：正宗拉普兰礼物、手工艺与纪念品","kr":"LaplandStore: 라플란드 정통 선물·공예품·기념품 매장","fr":"LaplandStore: Cadeaux, artisanat et souvenirs authentiques de Laponie","it":"LaplandStore: Regali, artigianato e souvenir autentici della Lapponia","nl":"LaplandStore: Authentieke geschenken, ambacht en souvenirs uit Lapland","sv":"LaplandStore: Äkta presenter, hantverk och souvenirer från Lappland"};
+          var T = {"en":"Lapland Shops and Crafts from Rovaniemi to Inari","fi":"Lapin putiikit ja käsityöt Rovaniemeltä Inariin","de":"Boutiquen und Handwerk in Lappland, von Rovaniemi bis Inari","ja":"ラップランドのお店と工芸品、ロヴァニエミからイナリまで","es":"Tiendas y artesanía de Laponia, de Rovaniemi a Inari","pt-br":"Lojas e artesanato da Lapônia, de Rovaniemi a Inari","zh-cn":"拉普兰精品店与手工艺品，从罗瓦涅米到伊纳里","kr":"라플란드 상점과 공예품, 로바니에미에서 이나리까지","fr":"Boutiques et artisanat de Laponie, de Rovaniemi à Inari","it":"Botteghe e artigianato della Lapponia, da Rovaniemi a Inari","nl":"Winkels en ambacht in Lapland, van Rovaniemi tot Inari","sv":"Butiker och hantverk i Lappland, från Rovaniemi till Inari"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "LaplandStore.fi: Lapin aitoja tuotteita";
+          var oletus = "Lapin putiikit ja käsityöt Rovaniemeltä Inariin";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -84,17 +84,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
-    <title>LaplandStore.fi: Lapin aitoja tuotteita</title>
+    <title>Lapin putiikit ja käsityöt Rovaniemeltä Inariin</title>
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandStore.fi" />
-    <meta property="og:title" content="LaplandStore.fi: Lapin aitoja tuotteita" />
+    <meta property="og:title" content="Lapin putiikit ja käsityöt Rovaniemeltä Inariin" />
     <meta property="og:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
     <meta property="og:url" content="https://laplandstore.fi/" />
     <meta property="og:locale" content="fi_FI" />
     <link rel="canonical" href="https://laplandstore.fi/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="twitter:title" content="LaplandStore.fi: Lapin aitoja tuotteita" />
+    <meta name="twitter:title" content="Lapin putiikit ja käsityöt Rovaniemeltä Inariin" />
     <meta name="twitter:description" content="Kuratoitu hakemisto lappilaisista putiikeista Rovaniemeltä Inariin. Käsityötä, koruja, poronsarvea, keramiikkaa ja Lapin herkkuja. Osa toimittaa kotiin." />
     <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
          ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->

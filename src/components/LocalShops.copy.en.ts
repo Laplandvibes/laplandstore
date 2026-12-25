@@ -3,7 +3,7 @@ const copy = {
   eyebrow: 'Local entrepreneurs',
   heading: 'Lapland boutiques',
   sub: '%kaikki% hand-picked Lapland shops and boutiques. The full directory, with descriptions, lives on LaplandGifts.',
-  onlineHeading: 'They ship to you',
+  onlineHeading: 'Also online',
   physicalHeading: 'Visit in person',
   physicalSub: 'These you visit in person. If you want something posted home, ask the shop directly.',
   directoryCta: 'See the full boutique directory',

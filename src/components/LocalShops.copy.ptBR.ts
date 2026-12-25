@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: 'Empresas locais',
   heading: 'Boutiques da Lapônia',
   sub: '%kaikki% lojas e boutiques da Lapônia escolhidas a dedo. A lista completa, com descrições, está no LaplandGifts.',
-  onlineHeading: 'Enviam para você',
+  onlineHeading: 'Com loja online',
   physicalHeading: 'Visitar pessoalmente',
   physicalSub: 'Estas você visita pessoalmente. Se quiser receber algo pelo correio, pergunte direto na loja.',
   directoryCta: 'Ver o diretório completo de boutiques',

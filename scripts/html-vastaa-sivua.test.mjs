@@ -1,11 +1,13 @@
 // node --test scripts/html-vastaa-sivua.test.mjs
 import assert from 'node:assert/strict'
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { test } from 'node:test'
 import { puuttuvatVirkkeet, sivunTiedostot, tekstilohko, vieraatTiedostot } from './html-vastaa-sivua.mjs'
+import { PAGE_META } from '../src/data/pageMeta.mjs'
 import { paivays, putiikkilistaTieto, taytaLuvut } from '../src/data/putiikkilista.mjs'
+import { osiolinkkienVirheet } from './lib/osiolinkit.mjs'
 import { KIELET, putiikkidata } from './lib/putiikkidata.mjs'
 import { EI_LISTALLA } from './putiikkipoikkeukset.mjs'
 
@@ -17,6 +19,7 @@ function sivusto(t, harvestFiles, koti = "import A from '../A'\nexport default A
   kirjoita('src/pages/Koti.tsx', koti)
   kirjoita('src/A.tsx', "import type { T } from './Poistettu'\n// import B from './Poistettu'\nexport default 1")
   kirjoita('src/Poistettu.tsx', 'export default 2')
+  kirjoita('src/lib/osiot.ts', "export const OSIOT = ['putiikit'] as const\nexport const osioon = (o: string) => `#${o}`")
   kirjoita('scripts/routes.json', JSON.stringify([{ path: '/', harvestFiles }]))
   return juuri
 }
@@ -59,4 +62,47 @@ test('luvut ja päivä tulevat listasta kaikilla kielillä', async () => {
   assert.equal(tieto.numberOfItems, BOUTIQUES.length)
   assert.deepEqual(tieto.itemListElement.map((e) => e.position), BOUTIQUES.map((_, i) => i + 1))
   assert.ok(BOUTIQUES.every((b) => !(b.slug in EI_LISTALLA) && b.hasPhysicalStore))
+})
+
+const linkkivirheet = (t, koti) => {
+  const juuri = sivusto(t, ['src/A.tsx'], koti)
+  return osiolinkkienVirheet(juuri, sivunTiedostot(juuri))
+}
+
+test('linkki sivulla olevaan osioon kelpaa', (t) => {
+  assert.deepEqual(linkkivirheet(t, `import { osioon } from '../lib/osiot'
+    <a href={osioon('putiikit')}>x</a>
+    <a href="#putiikit" className="text-[#DB2777]" style={{ color: '#DB2777' }}>x</a>
+    { href: etusivulla ? '#top' : '/fi/', label: 'x' }
+    <a href="https://laplandvibes.com/#sovellus">x</a>
+    <img alt={\`#\${nimi}\`} />
+    // <a href="#herkut">poistettu</a>
+    <section id="putiikit">`), [])
+})
+
+test('linkki osioon, jota sivulla ei ole, pysäyttää rakennuksen', (t) => {
+  for (const linkki of ['<a href="#herkut">', "{ name: 'Suosittelemme', href: '/fi#suosittelemme' },", "to={etusivulla ? '#herkut' : '/'}"]) {
+    const virheet = linkkivirheet(t, `<section id="putiikit">\n${linkki}`)
+    assert.equal(virheet.length, 1, linkki)
+    assert.match(virheet[0], /^src\/pages\/Koti\.tsx:2: linkki #(herkut|suosittelemme) ei osu/)
+  }
+})
+
+test('poistettu osio, jota luettelo yhä käyttää, pysäyttää rakennuksen', (t) => {
+  assert.deepEqual(linkkivirheet(t, "import { osioon } from '../lib/osiot'"), ['src/lib/osiot.ts: osiota #putiikit ei ole sivulla'])
+})
+
+test('linkkiä ei koota muuttujasta, koska kohdetta ei voi tarkistaa', (t) => {
+  for (const rivi of ['const linkki = (a) => `#${a}`', 'href={`/${kieli}/#${avain}`}', "href={'#' + avain}"]) assert.match(linkkivirheet(t, `<section id="putiikit">\n${rivi}`)[0] ?? '', /kootaan muuttujasta/, rivi)
+})
+
+test('tämän sivuston jokainen sivun sisäinen linkki osuu osioon', () => {
+  assert.deepEqual(osiolinkkienVirheet(process.cwd(), sivunTiedostot(process.cwd())), [])
+})
+
+test('index.html:n varaotsikot ovat samat kuin sivun otsikot', () => {
+  const html = readFileSync('index.html', 'utf8')
+  const vara = JSON.parse(html.match(/var T = (\{.*?\});/)[1])
+  for (const [lang] of KIELET) assert.equal(vara[{ ko: 'kr' }[lang] ?? lang.toLowerCase()], PAGE_META['/'][lang].title, lang)
+  assert.equal(html.match(/<title>([^<]*)<\/title>/)[1], PAGE_META['/'].fi.title)
 })

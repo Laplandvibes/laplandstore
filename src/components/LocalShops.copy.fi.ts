@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: 'Paikalliset yrittäjät',
   heading: 'Lapin putiikit',
   sub: '%kaikki% käsin valittua lappilaista kauppaa ja putiikkia. Koko hakemisto kuvauksineen on LaplandGiftsissä.',
-  onlineHeading: 'Toimittavat kotiin',
+  onlineHeading: 'Myös verkkokauppa',
   physicalHeading: 'Käy paikan päällä',
   physicalSub: 'Näihin mennään paikan päälle. Jos haluat ostoksen postissa, kysy suoraan liikkeestä.',
   directoryCta: 'Katso koko putiikkihakemisto',

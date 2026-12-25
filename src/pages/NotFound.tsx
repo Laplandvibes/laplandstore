@@ -1,6 +1,7 @@
 import SharedNotFound from '../shared/NotFound';
 import { useLang, LANG_PREFIX, type Lang } from '../lang';
 import { useCopy } from '../i18n/useCopy';
+import { etusivunOsioon } from '../lib/osiot';
 import enCopy, { type CopyShape } from '../components/Nav.copy.en';
 
 // Same lazy per-locale copy loader Nav.tsx uses for its own label set — reused
@@ -27,14 +28,13 @@ const cache: Partial<Record<Lang, CopyShape>> = { en: enCopy };
 // directory (bg-cream, Playfair heading, amber accent — vibe-pink is unused
 // anywhere in this site's own UI), so this uses variant='light' with the
 // site's real amber CTA colour instead of the network-default pink. Links
-// point at the home page's anchor sections (Categories/Boutiques/Story),
+// point at the home page's sections (Boutiques/Story),
 // matching the single-page + legal-pages site structure.
 export default function NotFound() {
   const { lang } = useLang();
   const t = useCopy<CopyShape>(enCopy, lang, loaders, cache);
   const prefix = LANG_PREFIX[lang];
   const homeHref = prefix ? `/${prefix}` : '/';
-  const anchor = (a: string) => (prefix ? `/${prefix}#${a}` : `/#${a}`);
 
   // landmark={false} because this site's app layout already renders the
   // page's <main>. Without it the 404 route shipped two nested landmarks --
@@ -48,9 +48,8 @@ export default function NotFound() {
       variant="light"
       accentHex="#D97706"
       links={[
-        { href: anchor('herkut'), label: t.categories },
-        { href: anchor('putiikit'), label: t.boutiques },
-        { href: anchor('tarina'), label: t.story },
+        { href: etusivunOsioon('putiikit', lang), label: t.boutiques },
+        { href: etusivunOsioon('tarina', lang), label: t.story },
       ]}
     />
   );

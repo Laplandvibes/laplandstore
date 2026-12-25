@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: 'Lokale Betriebe',
   heading: 'Boutiquen in Lappland',
   sub: '%kaikki% handverlesene Läden und Boutiquen in Lappland. Das vollständige Verzeichnis mit Beschreibungen finden Sie bei LaplandGifts.',
-  onlineHeading: 'Nach Hause liefern lassen',
+  onlineHeading: 'Auch mit Onlineshop',
   physicalHeading: 'Vor Ort besuchen',
   physicalSub: 'Diese Läden besuchen Sie vor Ort. Möchten Sie sich etwas zuschicken lassen, fragen Sie am besten direkt im Laden nach.',
   directoryCta: 'Zum vollständigen Boutiquen-Verzeichnis',

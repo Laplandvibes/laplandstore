@@ -3,7 +3,6 @@ import type { CopyShape } from './Nav.copy.en';
 
 const copy: CopyShape = {
   home: 'Inicio',
-  categories: 'Categorías',
   boutiques: 'Boutiques',
   story: 'Historia',
   cta: 'Ver boutiques',

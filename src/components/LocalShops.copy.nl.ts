@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: 'Lokale ondernemers',
   heading: 'Lapland-boutiques',
   sub: '%kaikki% winkels en boetieks in Lapland, een voor een uitgekozen. Het volledige overzicht, met beschrijvingen, staat op LaplandGifts.',
-  onlineHeading: 'Verzenden naar u',
+  onlineHeading: 'Met webwinkel',
   physicalHeading: 'Ter plaatse bezoeken',
   physicalSub: 'Naar deze winkels gaat u zelf toe. Wilt u iets laten opsturen, vraag het dan rechtstreeks aan de winkel.',
   directoryCta: 'Bekijk de volledige boetiekgids',

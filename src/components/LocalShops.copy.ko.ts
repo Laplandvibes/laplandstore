@@ -5,7 +5,7 @@ const copy: CopyShape = {
   eyebrow: '현지 사업자',
   heading: '라플란드 부티크',
   sub: '엄선한 라플란드 상점과 부티크 %kaikki%곳입니다. 설명이 담긴 전체 목록은 LaplandGifts에서 볼 수 있습니다.',
-  onlineHeading: '집으로 배송합니다',
+  onlineHeading: '온라인 구매도 가능',
   physicalHeading: '직접 방문',
   physicalSub: '아래 매장은 직접 방문하는 곳입니다. 배송을 원하시면 매장에 직접 문의하세요.',
   directoryCta: '전체 부티크 목록 보기',

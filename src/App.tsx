@@ -10,120 +10,30 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const NotFound = lazy(() => import('./pages/NotFound'))
-import { useLang, footerDict } from './lang';
+import { useLang, footerDict, type Lang } from './lang';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import LocaleHead from './components/LocaleHead';
 import { AppPromoNudge } from './components/AppPromo';
 import SkipLink from './components/SkipLink';
+import OsioonVieritys from './components/OsioonVieritys';
 import { luvuilla } from './lib/luvut';
+import { etusivunOsioon } from './lib/osiot';
 
-const FOOTER_PILLARS_FI = [
-  { name: 'Kategoriat', href: '/fi#herkut' },
-  { name: 'Suosittelemme', href: '/fi#suosittelemme' },
-  { name: 'Putiikit', href: '/fi#putiikit' },
-  { name: 'Tarina', href: '/fi#tarina' },
-  { name: 'Verkkokauppa: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Joulu Lapissa', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_EN = [
-  { name: 'Categories', href: '/#herkut' },
-  { name: 'We Recommend', href: '/#suosittelemme' },
-  { name: 'Boutiques', href: '/#putiikit' },
-  { name: 'Story', href: '/#tarina' },
-  { name: 'Online shop: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Christmas in Lapland', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_DE = [
-  { name: 'Kategorien', href: '/de#herkut' },
-  { name: 'Empfehlungen', href: '/de#suosittelemme' },
-  { name: 'Boutiquen', href: '/de#putiikit' },
-  { name: 'Geschichte', href: '/de#tarina' },
-  { name: 'Onlineshop: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Weihnachten in Lappland', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_JA = [
-  { name: 'カテゴリー', href: '/ja#herkut' },
-  { name: 'おすすめ', href: '/ja#suosittelemme' },
-  { name: 'ブティック', href: '/ja#putiikit' },
-  { name: 'ストーリー', href: '/ja#tarina' },
-  { name: 'オンラインショップ：LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'ラップランドのクリスマス', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_ES = [
-  { name: 'Categorías', href: '/es#herkut' },
-  { name: 'Recomendamos', href: '/es#suosittelemme' },
-  { name: 'Boutiques', href: '/es#putiikit' },
-  { name: 'Historia', href: '/es#tarina' },
-  { name: 'Tienda en línea: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Navidad en Laponia', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_PT = [
-  { name: 'Categorias', href: '/br#herkut' },
-  { name: 'Recomendamos', href: '/br#suosittelemme' },
-  { name: 'Boutiques', href: '/br#putiikit' },
-  { name: 'História', href: '/br#tarina' },
-  { name: 'Loja online: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Natal na Lapônia', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_ZH = [
-  { name: '分类', href: '/cn#herkut' },
-  { name: '我们的推荐', href: '/cn#suosittelemme' },
-  { name: '精品店', href: '/cn#putiikit' },
-  { name: '故事', href: '/cn#tarina' },
-  { name: '线上商店:LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: '拉普兰的圣诞节', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_KO = [
-  { name: '카테고리', href: '/kr#herkut' },
-  { name: '추천 상점', href: '/kr#suosittelemme' },
-  { name: '부티크', href: '/kr#putiikit' },
-  { name: '이야기', href: '/kr#tarina' },
-  { name: '온라인 상점: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: '라플란드의 크리스마스', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_FR = [
-  { name: 'Catégories', href: '/fr#herkut' },
-  { name: 'Nos recommandations', href: '/fr#suosittelemme' },
-  { name: 'Boutiques', href: '/fr#putiikit' },
-  { name: 'Histoire', href: '/fr#tarina' },
-  { name: 'Boutique en ligne : LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Noël en Laponie', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_IT = [
-  { name: 'Categorie', href: '/it#herkut' },
-  { name: 'Le nostre raccomandazioni', href: '/it#suosittelemme' },
-  { name: 'Boutique', href: '/it#putiikit' },
-  { name: 'Storia', href: '/it#tarina' },
-  { name: 'Negozio online: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Natale in Lapponia', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_NL = [
-  { name: 'Categorieën', href: '/nl#herkut' },
-  { name: 'Onze aanbevelingen', href: '/nl#suosittelemme' },
-  { name: 'Boutiques', href: '/nl#putiikit' },
-  { name: 'Verhaal', href: '/nl#tarina' },
-  { name: 'Webshop: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Kerst in Lapland', href: 'https://laplandchristmas.com' },
-];
-
-const FOOTER_PILLARS_SV = [
-  { name: 'Kategorier', href: '/sv#herkut' },
-  { name: 'Vi rekommenderar', href: '/sv#suosittelemme' },
-  { name: 'Butiker', href: '/sv#putiikit' },
-  { name: 'Berättelse', href: '/sv#tarina' },
-  { name: 'Webbutik: LaplandGifts', href: 'https://laplandgifts.com' },
-  { name: 'Jul i Lappland', href: 'https://laplandchristmas.com' },
-];
+/** Alaosan linkkien nimet: putiikit, tarina, laplandgifts.com ja laplandchristmas.com. */
+const FOOTER_PILLARS: Record<Lang, readonly [string, string, string, string]> = {
+  en: ['Boutiques', 'Story', 'Online shop: LaplandGifts', 'Christmas in Lapland'],
+  fi: ['Putiikit', 'Tarina', 'Verkkokauppa: LaplandGifts', 'Joulu Lapissa'],
+  de: ['Boutiquen', 'Geschichte', 'Onlineshop: LaplandGifts', 'Weihnachten in Lappland'],
+  ja: ['ブティック', 'ストーリー', 'オンラインショップ：LaplandGifts', 'ラップランドのクリスマス'],
+  es: ['Boutiques', 'Historia', 'Tienda en línea: LaplandGifts', 'Navidad en Laponia'],
+  'pt-BR': ['Boutiques', 'História', 'Loja online: LaplandGifts', 'Natal na Lapônia'],
+  'zh-CN': ['精品店', '故事', '线上商店:LaplandGifts', '拉普兰的圣诞节'],
+  ko: ['부티크', '이야기', '온라인 상점: LaplandGifts', '라플란드의 크리스마스'],
+  fr: ['Boutiques', 'Histoire', 'Boutique en ligne : LaplandGifts', 'Noël en Laponie'],
+  it: ['Boutique', 'Storia', 'Negozio online: LaplandGifts', 'Natale in Lapponia'],
+  nl: ['Boutiques', 'Verhaal', 'Webshop: LaplandGifts', 'Kerst in Lapland'],
+  sv: ['Butiker', 'Berättelse', 'Webbutik: LaplandGifts', 'Jul i Lappland'],
+};
 
 const FOOTER_NOTE_FI =
   'Sivustoa ylläpitää itsenäisesti LaPeso Oy · putiikkien tiedot luettu %luettu% · listaus on ilmainen lappilaisille yrittäjille.';
@@ -177,19 +87,13 @@ function LocaleSync({ lang }: { lang: 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR'
 
 export default function App() {
   const { lang } = useLang();
-  const pillars =
-    lang === 'fi' ? FOOTER_PILLARS_FI
-    : lang === 'de' ? FOOTER_PILLARS_DE
-    : lang === 'ja' ? FOOTER_PILLARS_JA
-    : lang === 'es' ? FOOTER_PILLARS_ES
-    : lang === 'pt-BR' ? FOOTER_PILLARS_PT
-    : lang === 'zh-CN' ? FOOTER_PILLARS_ZH
-    : lang === 'ko' ? FOOTER_PILLARS_KO
-    : lang === 'fr' ? FOOTER_PILLARS_FR
-    : lang === 'it' ? FOOTER_PILLARS_IT
-    : lang === 'nl' ? FOOTER_PILLARS_NL
-    : lang === 'sv' ? FOOTER_PILLARS_SV
-    : FOOTER_PILLARS_EN;
+  const [putiikit, tarina, gifts, joulu] = FOOTER_PILLARS[lang];
+  const pillars = [
+    { name: putiikit, href: etusivunOsioon('putiikit', lang) },
+    { name: tarina, href: etusivunOsioon('tarina', lang) },
+    { name: gifts, href: 'https://laplandgifts.com' },
+    { name: joulu, href: 'https://laplandchristmas.com' },
+  ];
   const note =
     lang === 'fi' ? FOOTER_NOTE_FI
     : lang === 'de' ? FOOTER_NOTE_DE
@@ -210,6 +114,7 @@ export default function App() {
       <LocaleAutoRedirect />
       <LocaleSync lang={lang} />
       <LocaleHead />
+      <OsioonVieritys />
       <Nav />
       <MainOrDiv>
         <Suspense fallback={<div className="min-h-screen" />}>
