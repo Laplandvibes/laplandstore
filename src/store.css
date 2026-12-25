@@ -539,3 +539,15 @@ html:lang(ja) .sk-levy h1, html:lang(ko) .sk-levy h1, html:lang(zh-CN) .sk-levy 
 .sk-ehdot { background: linear-gradient(180deg, var(--ev-jaa) 0, var(--ev-lumi) 320px); }
 .sk-ehdot-kortti { overflow-wrap: break-word; }
 .sk-ehdot-kortti h1 { font-family: var(--font-body); }
+
+/* Sovellusmainoksen fontti: jaettu osa käyttää vanhaa Bebas/DM Sans -pinoa, sivusto näyttää Schibsted Groteskin */
+.lvap, .lvap .lvap-wm, .lvap .lvap-wm *, .lvap .lvap-ntitle, .lvap .lvap-nudge { font-family: var(--font-body) !important; }
+.lvap .lvap-title, .lvap .lvap-ntitle { font-family: var(--font-heading) !important; }
+.lvap .lvap-wm.notranslate::after { font-family: var(--font-body) !important; }
+
+/* Lakisivut: jaettu teksti omassa säiliössä samaan reunaan kuin muu sivu, eikä sisäkkäistä mainia */
+.lv-legal-main { padding-bottom: clamp(30px, 4.4vw, 64px); }
+.sk-ehdot-kortti > :is(div, main) { background: transparent !important; min-height: 0 !important; padding: 0 !important; margin: 0 !important; }
+.sk-ehdot-kortti > :is(div, main) > div { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+.sk-ehdot-kortti :is(h1, h2, h3, p, li) { hyphens: auto; hyphenate-limit-chars: 12 4 4; }
+.sk-ehdot-kortti :is(p, li) { max-width: 88ch; }

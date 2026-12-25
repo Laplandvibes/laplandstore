@@ -27,6 +27,9 @@ for (const file of files(DIST)) {
   const t = page.langs[lang];
   let html = readFileSync(file, 'utf-8');
   html = html.replace(/<script[^>]*data-lv-sivu-ld[^>]*>[\s\S]*?<\/script>\s*/g, '');
+  const ogAlt = (page.hero.alt[lang] || page.hero.alt.en || '') + ' #LAPLANDSTORE';
+  html = html.replace(/(<meta\s+property="og:image:alt"[^>]*content=")[^"]*(")/i, (m, a, b) => a + ogAlt.replace(/"/g, '&quot;') + b);
+  html = html.replace(/(<meta\s+name="twitter:image:alt"[^>]*content=")[^"]*(")/i, (m, a, b) => a + ogAlt.replace(/"/g, '&quot;') + b);
   const scripts = [];
   const prefix = PFX[lang] ? `/${PFX[lang]}` : '';
   const pageUrl = `${SITE}${prefix}${logical === '/' ? '/' : logical + '/'}`;

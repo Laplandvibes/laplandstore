@@ -85,15 +85,17 @@ function FooterWithProps({ lang }: { lang: Lang }) {
   );
 }
 
-function Layout({ children }: { children: React.ReactNode }) {
+function Layout({ children, legal }: { children: React.ReactNode; legal?: boolean }) {
   const lang = useLang();
   return (
     <div className="min-h-screen flex flex-col bg-[#F1F6FC] text-[#0F172A]">
       <SkipLink />
       <Header />
-      <main id="main-content" tabIndex={-1} className="lv-light flex-1">
-        {children}
-      </main>
+      {legal ? (
+        <div id="main-content" tabIndex={-1} className="lv-light flex-1 lv-legal-main">{children}</div>
+      ) : (
+        <main id="main-content" tabIndex={-1} className="lv-light flex-1">{children}</main>
+      )}
       <FooterWithProps lang={lang} />
       <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
@@ -135,7 +137,7 @@ export default function App() {
         ))}
         {legalRoutes.map((r) => (
           <Route key={r.path} path={r.path} element={
-            <Layout>
+            <Layout legal>
               {r.page === 'privacy' ? <PrivacyPolicy /> : r.page === 'terms' ? <Terms /> : <CookiePolicy />}
             </Layout>
           } />

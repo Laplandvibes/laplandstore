@@ -136,7 +136,7 @@ export default function SisaltoSivu({ pageKey }: { pageKey: string }) {
         <OsioSisus key={o.id} o={o} idx={i + (home ? 1 : 0)} page={page} pageKey={pageKey} lang={lang} />
       ))}
       {t.verkostolinkki?.teksti && (
-        <section className="ev-osio" style={taustat(lastBg(osiot.length + (home ? 1 : 0)), 'jaa')}>
+        <section className="ev-osio" style={taustat((t.osiot.length - 1) % 2 === 0 ? 'lumi' : 'jaa', 'jaa')}>
           <div className="ev-sisus">
             <div className="sk-paneeli store-verkosto">
               <InlineText text={t.verkostolinkki.teksti} />
@@ -145,7 +145,7 @@ export default function SisaltoSivu({ pageKey }: { pageKey: string }) {
         </section>
       )}
       {(t.kysymykset ?? []).length > 0 && (
-        <section id="kysymykset" className="ev-osio" style={taustat('jaa', 'lumi')}>
+        <section id="kysymykset" className="ev-osio" style={taustat('jaa', 'jaa')}>
           <div className="ev-sisus">
             <OsionOtsikko otsikko={ui.faqTitle} />
             <Kysymykset items={(t.kysymykset ?? []).map((k) => ({ q: k.kysymys, a: <InlineText text={k.vastaus} /> }))} />
@@ -153,7 +153,7 @@ export default function SisaltoSivu({ pageKey }: { pageKey: string }) {
         </section>
       )}
       {home && (
-        <section className="ev-osio" style={taustat('lumi', 'jaa')}>
+        <section className="ev-osio" style={taustat('jaa', 'jaa')}>
           <div className="ev-sisus store-sovellus">
             <AppPromoHero />
           </div>
@@ -165,6 +165,3 @@ export default function SisaltoSivu({ pageKey }: { pageKey: string }) {
   );
 }
 
-function lastBg(n: number): 'jaa' | 'lumi' {
-  return n % 2 === 0 ? 'jaa' : 'lumi';
-}
